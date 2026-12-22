@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "bird-watcher.ijs"
+    ],
+    "test": [
+      "test.ijs"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ijs"
+    ]
+  },
+  "forked_from": [
+    "r/bird-watcher"
+  ],
+  "blurb": "Learn about insert and scan by counting the birds in your garden."
+}

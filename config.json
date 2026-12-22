@@ -92,6 +92,18 @@
           "numbers"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "bird-watcher",
+        "name": "Bird Watcher",
+        "uuid": "ee455bb7-3218-472f-8495-f71737774d15",
+        "concepts": [
+          "insert-and-scan"
+        ],
+        "prerequisites": [
+          "comparison"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -530,6 +542,11 @@
       "uuid": "2744cb28-a5f8-431f-937f-491f8a5ac32e",
       "slug": "comparison",
       "name": "Comparison"
+    },
+    {
+      "uuid": "59ff6108-54c1-47ba-b0e9-2958eb4dc47e",
+      "slug": "insert-and-scan",
+      "name": "Insert and Scan"
     }
   ],
   "key_features": [

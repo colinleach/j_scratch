@@ -81,7 +81,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Meltdown Mitigation* (`meltdown-mitigation`, existing story, from `python/meltdown-mitigation`): check whether a reactor is in a safe state.
 - **Note**: The Python tasks that choose strings by band became a status code from `0` to `2`, and checks on lists of readings.
 
-### `insert-and-scan`
+### `insert-and-scan` ✅
 
 - **Prerequisites**: `comparison`
 - **Teaches**: Adverbs, as symbols that modify a verb; `/` (insert) as in `+/`, `*/`, `*./` and `+./`; `<.` and `>.` with two arguments (lesser and larger) for `<./` and `>./`; `\` (prefix) as in `+/\` for running totals; and counting with `+/` on a comparison.

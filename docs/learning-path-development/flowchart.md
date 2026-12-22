@@ -31,6 +31,7 @@ numbers -->|comparison| comparison["meltdown-mitigation"]
 style comparison fill:#0f0
 
 comparison -->|insert-and-scan| insert-and-scan["bird-watcher"]
+style insert-and-scan fill:#0f0
 
 insert-and-scan -->|filtering| filtering["elyses-analytic-enchantments"]
 
