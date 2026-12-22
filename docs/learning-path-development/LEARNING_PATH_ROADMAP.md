@@ -97,7 +97,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Elyse's Analytic Enchantments* (`elyses-analytic-enchantments`, existing story, from `r/elyses-analytic-enchantments`): search a stack of cards, and pick out the ones wanted.
 - **Note**: A card that is not found gives the length of the stack, as `i.` does, and not `_1`.
 
-### `strings`
+### `strings` ✅
 
 - **Prerequisites**: `filtering`
 - **Teaches**: Strings as lists of characters, quotes and `''`, an atom `'a'` against a list `'ab'`, the list verbs on strings, `-:` for comparing strings, and the library verbs `toupper`, `tolower`, `dltb` and `rplc`.

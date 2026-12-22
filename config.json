@@ -116,6 +116,18 @@
           "insert-and-scan"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "log-levels",
+        "name": "Log Levels",
+        "uuid": "05c545c5-9080-4f00-a2c8-368d97d804d8",
+        "concepts": [
+          "strings"
+        ],
+        "prerequisites": [
+          "filtering"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -564,6 +576,11 @@
       "uuid": "d59db6f1-9db7-4327-9055-d84b5af078e8",
       "slug": "filtering",
       "name": "Filtering"
+    },
+    {
+      "uuid": "ba3b9e0e-c68a-4da4-9a1c-3a38904ac610",
+      "slug": "strings",
+      "name": "Strings"
     }
   ],
   "key_features": [

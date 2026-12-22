@@ -37,6 +37,7 @@ insert-and-scan -->|filtering| filtering["elyses-analytic-enchantments"]
 style filtering fill:#0f0
 
 filtering -->|strings| strings["log-levels"]
+style strings fill:#0f0
 
 strings -->|ranges| ranges["chessboard"]
 

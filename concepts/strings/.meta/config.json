@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A string is a list of characters, so the verbs for lists work on it. The standard library adds verbs for changing case, removing spaces and replacing text."
+}
