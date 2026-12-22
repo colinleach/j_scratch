@@ -195,7 +195,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
   `about.md` also covers `~:` with one argument (nub sieve), and sets of numbers, characters and rows.
 - **Concept Exercise**: *Ozan's Playlist* (`ozans-playlist`, existing story, from `r/ozans-playlist`): keep a playlist free of duplicates.
 
-### `each`
+### `each` ✅
 
 - **Prerequisites**: `boxes`
 - **Teaches**: `&.>` (each) and its library name `each`, `&>` (`every`), using them with one argument and with two, one boxed value against many, and when no `each` is needed because the verb already works item by item.

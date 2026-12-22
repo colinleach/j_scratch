@@ -260,6 +260,18 @@
           "boxes"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "little-sisters-vocab",
+        "name": "Little Sister's Vocabulary",
+        "uuid": "3fb02c81-8f23-447f-947d-bd3e4fdc81c8",
+        "concepts": [
+          "each"
+        ],
+        "prerequisites": [
+          "boxes"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -768,6 +780,11 @@
       "uuid": "bc523d62-775f-4144-b4f8-a5f66e772700",
       "slug": "sets",
       "name": "Sets"
+    },
+    {
+      "uuid": "b6ec871e-2f78-4792-a5bf-c8ac8f9073af",
+      "slug": "each",
+      "name": "Each"
     }
   ],
   "key_features": [

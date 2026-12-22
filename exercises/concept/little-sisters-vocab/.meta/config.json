@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "little-sisters-vocab.ijs"
+    ],
+    "test": [
+      "test.ijs"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ijs"
+    ]
+  },
+  "forked_from": [
+    "python/little-sisters-vocab"
+  ],
+  "blurb": "Learn about each by helping your younger sister with her vocabulary homework."
+}

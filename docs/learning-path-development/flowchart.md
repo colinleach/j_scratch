@@ -73,6 +73,7 @@ boxes -->|sets| sets["ozans-playlist"]
 style sets fill:#0f0
 
 boxes -->|each| each["little-sisters-vocab"]
+style each fill:#0f0
 
 boxes -->|cutting| cutting["phone-number-analysis"]
 

@@ -77,6 +77,7 @@ FEATURES = {
     "characters": r"\ba\.(?![.:])|\bu:",
     "formatting": r"\"[.:]",
     "sets": r"~\.",
+    "each": r"&\.?>|\b(?:each|every)\b",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.
