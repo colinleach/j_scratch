@@ -288,7 +288,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Blackjack* (`blackjack`, existing story, from `r/blackjack`): value cards and decide the first move.
 - **Note**: Several cards' names in one case need `;`, which `boxes` teaches: explain it in a sentence.
 
-### `loops`
+### `loops` ✅
 
 - **Prerequisites**: `conditionals`
 - **Teaches**: `while.`, `for.`, `for_name.` with its index, `break.` and `continue.`, and updating a local name.

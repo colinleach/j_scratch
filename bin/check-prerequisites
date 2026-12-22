@@ -87,12 +87,15 @@ FEATURES = {
     "agenda": r"@\.|`",
     "modifiers": r"\b(?:adverb|conjunction) define|\b[uv]\b",
     "select-case": r"\bselect\.|\bf?case\.",
+    "loops": r"\bwhils?t?e?\.|\bfor(?:_\w+)?\.",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.
 ALLOWED = {
     ("lucas-numbers", "ranges"): "the introduction of `power` explains `i.` with one argument",
     ("coordinate-transformation", "ranges"): "the instructions explain `|.` (reverse)",
+    ("interest-is-interesting", "ranges"): "the introduction of `loops` explains `i.` with one argument",
+    ("interest-is-interesting", "filtering"): "the introduction of `loops` explains `i.` with one argument, which looks like `i.` (index of)",
 }
 
 

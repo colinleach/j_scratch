@@ -109,6 +109,7 @@ strings -->|select-case| select-case["blackjack"]
 style select-case fill:#0f0
 
 conditionals -->|loops| loops["interest-is-interesting"]
+style loops fill:#0f0
 
 conditionals -->|recursion| recursion["pipers-pie"]
 ranges -->|recursion| recursion["pipers-pie"]

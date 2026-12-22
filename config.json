@@ -395,6 +395,18 @@
           "strings"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "interest-is-interesting",
+        "name": "Interest is Interesting",
+        "uuid": "5bd63e35-d3da-43db-b45d-f8617c55f9d2",
+        "concepts": [
+          "loops"
+        ],
+        "prerequisites": [
+          "conditionals"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -958,6 +970,11 @@
       "uuid": "c81c88dc-9559-44db-ba9e-e0480ec83325",
       "slug": "select-case",
       "name": "Select Case"
+    },
+    {
+      "uuid": "ee654cc1-f150-4a55-a183-d91956636cb3",
+      "slug": "loops",
+      "name": "Loops"
     }
   ],
   "key_features": [
