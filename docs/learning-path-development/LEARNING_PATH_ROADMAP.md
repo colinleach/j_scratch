@@ -155,7 +155,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Larry's Winning Checker* (`larrys-winning-checker`, existing story, from `common-lisp/larrys-winning-checker`): find the winner on the board of a game like tic-tac-toe.
 - **Note**: Only one task makes a board; the others check the rows, the columns, the diagonals, and several boards at once.
 
-### `infixes`
+### `infixes` ✅
 
 - **Prerequisites**: `tables`
 - **Teaches**: `\` with a left argument (infix), as in `2 -/\ y` and `3 +/\ y`, `]\` to see the windows, the number of windows, and a negative left argument for blocks that do not overlap.

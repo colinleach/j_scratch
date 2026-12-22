@@ -58,6 +58,7 @@ tables -->|rank| rank["larrys-winning-checker"]
 style rank fill:#0f0
 
 tables -->|infixes| infixes["tide-watch"]
+style infixes fill:#0f0
 
 ranges -->|characters| characters["squeaky-clean"]
 

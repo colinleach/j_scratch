@@ -200,6 +200,18 @@
           "tables"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "tide-watch",
+        "name": "Tide Watch",
+        "uuid": "65fbeb50-f99f-4ece-8738-98b3c34ca3be",
+        "concepts": [
+          "infixes"
+        ],
+        "prerequisites": [
+          "tables"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -683,6 +695,11 @@
       "uuid": "60952063-e8c5-41f1-be97-06d41a8af5c4",
       "slug": "rank",
       "name": "Rank"
+    },
+    {
+      "uuid": "66abc574-f7b1-4fbe-bd3c-b76ddac17c2a",
+      "slug": "infixes",
+      "name": "Infixes"
     }
   ],
   "key_features": [
