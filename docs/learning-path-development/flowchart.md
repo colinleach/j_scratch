@@ -102,6 +102,7 @@ composition -->|modifiers| modifiers["coordinate-transformation"]
 style modifiers fill:#0f0
 
 comparison -->|conditionals| conditionals["cars-assemble"]
+style conditionals fill:#0f0
 
 conditionals -->|select-case| select-case["blackjack"]
 strings -->|select-case| select-case["blackjack"]

@@ -370,6 +370,18 @@
           "composition"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "cars-assemble",
+        "name": "Cars, Assemble!",
+        "uuid": "134cb86f-228e-40f5-9e43-c3509166f85c",
+        "concepts": [
+          "conditionals"
+        ],
+        "prerequisites": [
+          "comparison"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -923,6 +935,11 @@
       "uuid": "615588c7-5cde-41be-aaa4-db6c44586969",
       "slug": "modifiers",
       "name": "Modifiers"
+    },
+    {
+      "uuid": "b884aff3-5ddd-45de-a331-c7d61a56f9ba",
+      "slug": "conditionals",
+      "name": "Conditionals"
     }
   ],
   "key_features": [

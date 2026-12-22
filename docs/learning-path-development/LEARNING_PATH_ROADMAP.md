@@ -272,7 +272,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: Closures become conjunctions, so `translate2d` is used as in `2 translate2d 0`.
   Saving results is `M.` (memo): mention it in `about.md` only.
 
-### `conditionals`
+### `conditionals` ✅
 
 - **Prerequisites**: `comparison`
 - **Teaches**: `if.`, `do.`, `else.`, `elseif.` and `end.`, the last sentence run giving the result, only the first atom of the test counting, an empty test being true, `=.` for local names, and `return.`.
