@@ -164,6 +164,18 @@
           "strings"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "exercism-matrix",
+        "name": "Exercism Matrix",
+        "uuid": "5b85e315-f5eb-46cb-82a8-7191666231c6",
+        "concepts": [
+          "tables"
+        ],
+        "prerequisites": [
+          "ranges"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -632,6 +644,11 @@
       "uuid": "4045b97c-73b0-497a-8d9a-99b67dc1a1f7",
       "slug": "sorting",
       "name": "Sorting"
+    },
+    {
+      "uuid": "50b04c4a-06c3-40e6-a65f-abe29bd11d81",
+      "slug": "tables",
+      "name": "Tables"
     }
   ],
   "key_features": [

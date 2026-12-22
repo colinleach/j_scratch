@@ -70,6 +70,7 @@ FEATURES = {
     "ranges": r"(?:^|[-+*%=(,#]|\|\.|\.)\s*i\.|\|\.",
     "amend": r"(?<!\})\}(?![}.:])",
     "sorting": r"[/\\]:",
+    "tables": r"\$(?![.:])|\|:|,[.:]",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.

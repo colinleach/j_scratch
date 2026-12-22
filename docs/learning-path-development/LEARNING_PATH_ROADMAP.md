@@ -130,7 +130,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: Customers are single characters in a string, since boxes are not a prerequisite.
   The in-place sort becomes two verbs: one gives the sorted list, the other the permutation.
 
-### `tables`
+### `tables` ✅
 
 - **Prerequisites**: `ranges`
 - **Teaches**: `$` (shape and reshape), tables of numbers and of characters, `i. 2 3`, `|:` (transpose), `,.` (stitch), `,` for adding rows, `|.` on rows, `+/` adding down the columns, and `{` for a row.
