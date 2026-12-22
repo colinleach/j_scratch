@@ -139,11 +139,11 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: Drawing the logo indexes a two-character string with the table.
   `|."1` needs `rank`, so flip left to right only through `|:`, if at all.
 
-### `outer-product`
+### `outer-product` ✅
 
 - **Prerequisites**: `tables`
-- **Teaches**: `/` with two arguments (table), as in `1 2 */ 3 4`, with `+`, `=`, `<:` and `,`, reading the shape of the result, and counting or totalling over the table.
-  `about.md` also covers `/~` for a table of a list with itself.
+- **Teaches**: `/` with two arguments (table), as in `1 2 */ 3 4`, with `+`, `=` and `<:`, reading the shape of the result, and counting or totalling over the table.
+  `about.md` also covers `/~` for a table of a list with itself, and why `,/` and verbs of your own need `"0`.
 - **Concept Exercise**: *Boutique Suggestions* (`boutique-suggestions`, existing story, from `julia/boutique-suggestions`): price every combination of tops and bottoms, and find the affordable ones.
 - **Note**: The Julia version uses dictionaries; here the clothes are lists of prices and of colours as single characters.
 
@@ -153,7 +153,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: The rank of a verb, cells, `"` as in `+/"1` and `|."1`, `"0` for atoms, different ranks for the two arguments as in `,"0 1`, and why some verbs already work item by item.
   `about.md` also covers `b. 0` for a verb's own ranks, frames, negative ranks, and `"_`.
 - **Concept Exercise**: *Larry's Winning Checker* (`larrys-winning-checker`, existing story, from `common-lisp/larrys-winning-checker`): find the winner on the board of a game like tic-tac-toe.
-- **Note**: Tasks that only make a board repeat `tables`: keep one, and add tasks that check every row, every column and the whole board.
+- **Note**: Only one task makes a board; the others check the rows, the columns, the diagonals, and several boards at once.
 
 ### `infixes`
 

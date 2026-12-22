@@ -52,6 +52,7 @@ ranges -->|tables| tables["exercism-matrix"]
 style tables fill:#0f0
 
 tables -->|outer-product| outer-product["boutique-suggestions"]
+style outer-product fill:#0f0
 
 tables -->|rank| rank["larrys-winning-checker"]
 

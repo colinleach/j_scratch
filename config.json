@@ -176,6 +176,18 @@
           "ranges"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "boutique-suggestions",
+        "name": "Boutique Suggestions",
+        "uuid": "b5b587d5-2db7-4749-969c-dc2b2d5a8556",
+        "concepts": [
+          "outer-product"
+        ],
+        "prerequisites": [
+          "tables"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -649,6 +661,11 @@
       "uuid": "50b04c4a-06c3-40e6-a65f-abe29bd11d81",
       "slug": "tables",
       "name": "Tables"
+    },
+    {
+      "uuid": "27e0452c-5575-4fc3-a8c1-f0e94681af6a",
+      "slug": "outer-product",
+      "name": "Outer Product"
     }
   ],
   "key_features": [
