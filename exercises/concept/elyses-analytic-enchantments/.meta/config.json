@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "elyses-analytic-enchantments.ijs"
+    ],
+    "test": [
+      "test.ijs"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ijs"
+    ]
+  },
+  "forked_from": [
+    "r/elyses-analytic-enchantments"
+  ],
+  "blurb": "Learn about filtering and searching lists by helping Elyse to analyze her stacks of cards."
+}

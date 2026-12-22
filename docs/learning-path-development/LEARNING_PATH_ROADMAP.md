@@ -89,13 +89,13 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Bird Watcher* (`bird-watcher`, existing story, from `r/bird-watcher`): total and query daily bird counts, with a running total.
 - **Note**: Leave out sorting the day names, which needs `sorting` and strings.
 
-### `filtering`
+### `filtering` ✅
 
 - **Prerequisites**: `insert-and-scan`
 - **Teaches**: `#` (copy) with a list of `0` and `1`, `e.` (member), `i.` (index of), its result when nothing is found, `I.` (indices), and an empty list.
   `about.md` also covers `#` with counts greater than 1, `i:` (last index) and `*@#`-style tests for emptiness.
 - **Concept Exercise**: *Elyse's Analytic Enchantments* (`elyses-analytic-enchantments`, existing story, from `r/elyses-analytic-enchantments`): search a stack of cards, and pick out the ones wanted.
-- **Note**: Each task is one short sentence of J, so add a task that combines filtering with a total or a count.
+- **Note**: A card that is not found gives the length of the stack, as `i.` does, and not `_1`.
 
 ### `strings`
 

@@ -34,6 +34,7 @@ comparison -->|insert-and-scan| insert-and-scan["bird-watcher"]
 style insert-and-scan fill:#0f0
 
 insert-and-scan -->|filtering| filtering["elyses-analytic-enchantments"]
+style filtering fill:#0f0
 
 filtering -->|strings| strings["log-levels"]
 

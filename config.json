@@ -104,6 +104,18 @@
           "comparison"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "elyses-analytic-enchantments",
+        "name": "Elyse's Analytic Enchantments",
+        "uuid": "82771820-bba0-4c41-9c84-0d9d0d289b21",
+        "concepts": [
+          "filtering"
+        ],
+        "prerequisites": [
+          "insert-and-scan"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -547,6 +559,11 @@
       "uuid": "59ff6108-54c1-47ba-b0e9-2958eb4dc47e",
       "slug": "insert-and-scan",
       "name": "Insert and Scan"
+    },
+    {
+      "uuid": "d59db6f1-9db7-4327-9055-d84b5af078e8",
+      "slug": "filtering",
+      "name": "Filtering"
     }
   ],
   "key_features": [

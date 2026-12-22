@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Make a mask with a comparison and use it to choose items from a list. Search a list for a value, or for the positions where it is."
+}
