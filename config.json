@@ -1153,6 +1153,11 @@
       "uuid": "2b251d89-bc26-4963-9e03-a4448aebc187",
       "slug": "polynomials",
       "name": "Polynomials"
+    },
+    {
+      "uuid": "7d4176c4-c34f-4ab4-b8fd-58953524fab9",
+      "slug": "folds",
+      "name": "Folds"
     }
   ],
   "key_features": [

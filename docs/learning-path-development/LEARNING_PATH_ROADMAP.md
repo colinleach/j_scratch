@@ -343,14 +343,14 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Prerequisites**: `comparison`
 - **Teaches**: Binary with `#:` and `#.` (antibase and base), `b.` as in `17 b.` (and), `23 b.` (or), `22 b.` (exclusive or), `26 b.` (not) and `33 b.` (shift), and names for them.
   `about.md` also covers `34 b.`, literals such as `2b101` and `16bff`, and how the numbers from 16 to 31 are chosen.
-- **Concept Exercise**: *Secrets* (`secrets`, existing story, from `julia/secrets`): shift, set, flip and clear bits.
+- **Concept Exercise**: *Secrets* (`secrets`, existing story, from `julia/secrets`): shift, set, flip and clear bits, and convert numbers to bits and back.
 
 ### `matrix-algebra` ✅
 
 - **Prerequisites**: `tables`
 - **Teaches**: `+/ . *` (matrix product), `=/~ i. n` for the identity matrix, `%.` (inverse and matrix divide), `-/ . *` (determinant), and `-:` for comparing the results.
   `about.md` also covers least squares with `%.`, and `.` with other verbs.
-- **Concept Exercise**: *Robot Revolution* (`robot-revolution`, existing story, from `julia/robot-revolution`): orient and rotate a robot.
+- **Concept Exercise**: *Robot Revolution* (`robot-revolution`, existing story, from `julia/robot-revolution`): turn a robot, combine and undo movements, and solve equations for its motors, without the trigonometry of the source.
 
 ### `randomness` ✅
 
@@ -365,16 +365,16 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Prerequisites**: `boxes`
 - **Teaches**: `require 'regex'`, `rxeq`, `rxin`, `rxfirst`, `rxall` and `rxrplc`, the common syntax of patterns, and a list of boxes as the result.
   `about.md` also covers `rxmatch`, `rxmatches`, `rxfrom` and groups, `rxapply`, and PCRE.
-- **Concept Exercise**: *Regular Chatbot* (`regular-chatbot`, existing story, from `julia/regular-chatbot`): check commands and phone numbers, and extract names and links.
-- **Note**: Emojis take several bytes, so check that the task on them works as described.
+- **Concept Exercise**: *Regular Chatbot* (`regular-chatbot`, existing story, from `julia/regular-chatbot`): check commands and phone numbers, tidy up messages, and extract names and links.
+- **Note**: The emojis in the exercise are words such as `emoji3465`; the patterns also match real ones as whole characters.
 
 ### `dates-times` ✅
 
 - **Prerequisites**: `formatting`
 - **Teaches**: `require 'dates'`, a date as a list of numbers, `todayno` and `todate`, `getdate`, `weekday`, date arithmetic with day numbers, and `6!:0` for the current time.
-  `about.md` also covers `valdate`, `tsdiff`, `isotimestamp`, and leap years.
-- **Concept Exercise**: *Booking up for Beauty* (`booking-up-for-beauty`, existing story, from `julia/booking-up-for-beauty`): parse, check and describe appointments.
-- **Note**: `types/datetime` is not in the test runner's image: use only the standard `dates` script.
+  `about.md` also covers `valdate`, `tsrep`, `tsdiff`, `isotimestamp`, and leap years.
+- **Concept Exercise**: *Booking up for Beauty* (`booking-up-for-beauty`, existing story, from `julia/booking-up-for-beauty`): parse, check, postpone and describe appointments; the names of days and months are given in the stub.
+- **Note**: `types/datetime` is not in the test runner's image, so only the standard `dates` script is used.
 
 ### `polynomials` ✅
 
@@ -382,7 +382,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: `p.` for evaluating a polynomial from its coefficients and for finding its roots, the boxed form with a multiplier and roots, and `p..` for its derivative.
 - **Concept Exercise**: None: docs only
 
-### `folds`
+### `folds` ✅
 
 - **Prerequisites**: `composition`, `loops`
 - **Teaches**: The fold conjunctions `F.`, `F..`, `F.:`, `F:`, `F:.` and `F::`, how they compare with `/` and `\`, and stopping early with `Z:`, without which `F:` and `F.` never end.
