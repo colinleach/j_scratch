@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "jitwit"
+  ],
+  "contributors": [
+    "iHiD",
+    "eNascimento178"
+  ],
+  "files": {
+    "solution": [
+      "hamming.ijs"
+    ],
+    "test": [
+      "test.ijs"
+    ],
+    "example": [
+      ".meta/example.ijs"
+    ]
+  },
+  "blurb": "Calculate the Hamming distance between two DNA strands.",
+  "source": "The Calculating Point Mutations problem at Rosalind",
+  "source_url": "https://rosalind.info/problems/hamm/"
+}

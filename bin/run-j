@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+# Run J sentences from standard input, or from a file, with the J of the test
+# runner's Docker image, and print what a J session would print.
+#
+# Usage: bin/run-j [FILE]
+#
+# Each line is executed as if typed at the console, so the value of a sentence
+# that is not an assignment is shown, and an error does not stop the run.
+# There is no network, and the only file J can see is its own installation.
+
+set -euo pipefail
+
+if (( $# > 1 )) || [[ "${1:-}" == -* ]]; then
+  echo "usage: $0 [FILE]" >&2
+  exit 1
+fi
+
+# stdbuf keeps error messages, on stderr, in order with the results.
+cat -- "${1:--}" |
+  docker run --rm -i --network none --entrypoint sh exercism/j-test-runner \
+    -c 'exec stdbuf -o0 /opt/j9.7/bin/jconsole 2>&1'

@@ -1,0 +1,48 @@
+#!/usr/bin/env bash
+# Run an exercise's tests in the real test runner (Docker), in a temporary
+# directory, and print the result of each test.
+#
+# Usage: bin/test-exercise EXERCISE_PATH [SOLUTION.ijs | --stub]
+#
+# By default the tests run against the example (practice) or exemplar (concept)
+# solution; give a file to test it instead, or --stub to test the stub.
+# Exits with 0 only if every test passed.
+
+set -euo pipefail
+
+if (( $# < 1 || $# > 2 )) || [[ ! -f "$1/.meta/config.json" ]]; then
+  cat <<END_HELP >&2
+usage: $0 EXERCISE_PATH [SOLUTION.ijs | --stub]
+
+example: $0 exercises/practice/leap
+END_HELP
+  exit 1
+fi
+
+dir=${1%/}
+config="$dir/.meta/config.json"
+target=$(jq -r '.files.solution[0]' "$config")
+
+case "${2:-}" in
+  "")     solution="$dir/$(jq -r '(.files.example // .files.exemplar)[0]' "$config")" ;;
+  --stub) solution="$dir/$target" ;;
+  *)      solution=$2 ;;
+esac
+[[ -f "$solution" ]] || { echo "error: no such file: $solution" >&2; exit 1; }
+
+testdir=$(mktemp -d)
+trap 'rm -rf "$testdir"' EXIT
+cp -r "$dir/." "$testdir"
+cat -- "$solution" > "$testdir/$target"
+
+docker run --rm --network none --mount "type=bind,src=$testdir,dst=/solution" \
+  exercism/j-test-runner "$(basename "$dir")" /solution /solution >/dev/null
+
+# An entry with no name is an error inside the unittest addon; see CLAUDE.md.
+jq -r '
+  (.tests // [])[]
+  | "\(.status)  \(.name // "(no name)")" + (if .message then "\n" + (.message | gsub("(?m)^"; "      ")) else "" end)
+' "$testdir/results.json"
+jq -r 'if .tests then empty else .message end' "$testdir/results.json"
+jq -r '"\nstatus: \(.status), \([.tests[]? | select(.status == "pass")] | length) of \(.tests // [] | length) tests passed"' "$testdir/results.json"
+jq -e '.status == "pass"' "$testdir/results.json" >/dev/null
