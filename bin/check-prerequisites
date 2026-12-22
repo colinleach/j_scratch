@@ -78,6 +78,7 @@ FEATURES = {
     "formatting": r"\"[.:]",
     "sets": r"~\.",
     "each": r"&\.?>|\b(?:each|every)\b",
+    "cutting": r";\.\s*_?\d",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.

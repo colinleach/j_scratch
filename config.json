@@ -272,6 +272,18 @@
           "boxes"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "phone-number-analysis",
+        "name": "Phone Number Analysis",
+        "uuid": "5d395b78-6363-4954-a79c-27a2ac2bb20e",
+        "concepts": [
+          "cutting"
+        ],
+        "prerequisites": [
+          "boxes"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -785,6 +797,11 @@
       "uuid": "b6ec871e-2f78-4792-a5bf-c8ac8f9073af",
       "slug": "each",
       "name": "Each"
+    },
+    {
+      "uuid": "9bcd459d-c987-400d-8014-0f4377e22e21",
+      "slug": "cutting",
+      "name": "Cutting"
     }
   ],
   "key_features": [

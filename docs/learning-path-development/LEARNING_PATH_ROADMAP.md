@@ -204,7 +204,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: Taking an adjective from a sentence can use `;:` and `{::`.
   Restoring the `y` in `happiness` needs a choice: do it with arithmetic or a lookup, not `if.`.
 
-### `cutting`
+### `cutting` ✅
 
 - **Prerequisites**: `boxes`
 - **Teaches**: `;._1` and `;._2` (cut) as in `<;._1 ',',y`, the first or last item as the separator, verbs other than `<` as in `#;._1`, and joining the pieces again.

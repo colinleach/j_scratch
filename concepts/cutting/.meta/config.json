@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Divide a string at a separator, such as a comma or the end of a line, and use a verb on each of the parts."
+}

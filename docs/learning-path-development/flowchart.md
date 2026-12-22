@@ -76,6 +76,7 @@ boxes -->|each| each["little-sisters-vocab"]
 style each fill:#0f0
 
 boxes -->|cutting| cutting["phone-number-analysis"]
+style cutting fill:#0f0
 
 sets -->|key| key["top-scorers"]
 each -->|key| key["top-scorers"]
