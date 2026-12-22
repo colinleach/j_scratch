@@ -133,6 +133,7 @@ comparison -->|bitwise-operations| bitwise-operations["secrets"]
 style bitwise-operations fill:#0f0
 
 tables -->|matrix-algebra| matrix-algebra["robot-revolution"]
+style matrix-algebra fill:#0f0
 
 formatting -->|randomness| randomness["captains-log"]
 

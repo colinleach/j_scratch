@@ -482,6 +482,18 @@
           "comparison"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "robot-revolution",
+        "name": "Robot Revolution",
+        "uuid": "74bd3606-cd09-4350-bc82-8032b1482a15",
+        "concepts": [
+          "matrix-algebra"
+        ],
+        "prerequisites": [
+          "tables"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1080,6 +1092,11 @@
       "uuid": "adb4be2a-7a58-4321-9b8c-1852c2ad333f",
       "slug": "bitwise-operations",
       "name": "Bitwise Operations"
+    },
+    {
+      "uuid": "7b945136-2377-43a5-abcc-18b110bd047c",
+      "slug": "matrix-algebra",
+      "name": "Matrix Algebra"
     }
   ],
   "key_features": [

@@ -345,7 +345,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
   `about.md` also covers `34 b.`, literals such as `2b101` and `16bff`, and how the numbers from 16 to 31 are chosen.
 - **Concept Exercise**: *Secrets* (`secrets`, existing story, from `julia/secrets`): shift, set, flip and clear bits.
 
-### `matrix-algebra`
+### `matrix-algebra` ✅
 
 - **Prerequisites**: `tables`
 - **Teaches**: `+/ . *` (matrix product), `=/~ i. n` for the identity matrix, `%.` (inverse and matrix divide), `-/ . *` (determinant), and `-:` for comparing the results.
