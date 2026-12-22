@@ -124,6 +124,7 @@ formatting -->|objects| objects["jedliks-toys"]
 style objects fill:#0f0
 
 insert-and-scan -->|rational-numbers| rational-numbers["problematic-probabilities"]
+style rational-numbers fill:#0f0
 
 numbers -->|complex-numbers| complex-numbers["tracking-turntable"]
 

@@ -91,6 +91,7 @@ FEATURES = {
     "recursion": r"\$:",
     "errors": r"13!:|\btry\.|\bassert\b",
     "objects": r"\bcoclass\b|\bconew\b|\w__\w",
+    "rational-numbers": r"\bx:|\b\d+r\d+\b|\b\d+x\b",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.

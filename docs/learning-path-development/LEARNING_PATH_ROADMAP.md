@@ -324,7 +324,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: The solution goes back to the `base` locale, and `test.ijs` has `coinsert 'base'`, so that the tests can find names there.
   J 9.7 has no `coextend` without an addon.
 
-### `rational-numbers`
+### `rational-numbers` ✅
 
 - **Prerequisites**: `insert-and-scan`
 - **Teaches**: Exact integers with the suffix `x`, fractions such as `1r3`, `x:` for converting, exact arithmetic with `+/`, and results that become inexact.

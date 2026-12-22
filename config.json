@@ -446,6 +446,18 @@
           "formatting"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "problematic-probabilities",
+        "name": "Problematic Probabilities",
+        "uuid": "eea8bd79-6d27-41f7-a625-097883bff189",
+        "concepts": [
+          "rational-numbers"
+        ],
+        "prerequisites": [
+          "insert-and-scan"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1029,6 +1041,11 @@
       "uuid": "3aed31d4-e42f-4545-adc5-32300a0859a8",
       "slug": "objects",
       "name": "Objects"
+    },
+    {
+      "uuid": "aee21023-3133-442b-97e3-d064bd6d2a71",
+      "slug": "rational-numbers",
+      "name": "Rational Numbers"
     }
   ],
   "key_features": [
