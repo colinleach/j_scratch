@@ -56,13 +56,14 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: Exchanging a card is left out: it needs `amend`.
   Removing the card at a given position is built from take, drop and append.
 
-### `booleans`
+### `booleans` ✅
 
 - **Prerequisites**: `basics`
 - **Teaches**: True and false as the numbers `1` and `0`, `*.` (and), `+.` (or), `-.` (not), both arguments always being evaluated, and parentheses with right-to-left evaluation.
   `about.md` also covers `*:` (not-and), `+:` (not-or) and `~:` as exclusive or.
 - **Concept Exercise**: *Annalyn's Infiltration* (`annalyns-infiltration`, existing story, from `julia/annalyns-infiltration`): decide which rescue actions are possible.
-- **Note**: The last task has four flags; pass them as `x` and `y`, or as a list only if that needs nothing from `lists`, which is not a prerequisite.
+- **Note**: The tasks with three and four flags are split into steps with two, since `lists` is not a prerequisite.
+  A last task, "exactly one kidnapper is awake", needs all three verbs.
 
 ### `numbers`
 

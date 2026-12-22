@@ -61,6 +61,7 @@ CONCEPT_LINK = re.compile(r"^\[(concept-[^\]]+)\]:\s*https://exercism\.org/track
 FEATURES = {
     # Not the `{{` and `}}` of a direct definition.
     "lists": r"(?<!\{)\{(?!\{)|(?<!\})\}(?!\})|[,#](?![.:])",
+    "booleans": r"[*+-]\.(?![.:])",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.

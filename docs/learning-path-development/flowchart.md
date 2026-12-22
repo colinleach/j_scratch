@@ -21,6 +21,7 @@ basics -->|lists| lists["elyses-enchantments"]
 style lists fill:#0f0
 
 basics -->|booleans| booleans["annalyns-infiltration"]
+style booleans fill:#0f0
 
 lists -->|numbers| numbers["currency-exchange"]
 
