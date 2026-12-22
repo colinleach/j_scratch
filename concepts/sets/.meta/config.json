@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Treat a list as a set: remove duplicates, look for several items at once, and find the union, the intersection and the difference of two lists."
+}

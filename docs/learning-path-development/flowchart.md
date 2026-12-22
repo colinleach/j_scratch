@@ -70,6 +70,7 @@ strings -->|boxes| boxes["tracks-on-tracks-on-tracks"]
 style boxes fill:#0f0
 
 boxes -->|sets| sets["ozans-playlist"]
+style sets fill:#0f0
 
 boxes -->|each| each["little-sisters-vocab"]
 

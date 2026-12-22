@@ -188,7 +188,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Tracks on Tracks on Tracks* (`tracks-on-tracks-on-tracks`, existing story, from `fsharp/tracks-on-tracks-on-tracks`): manage a list of programming languages to learn.
 - **Note**: An atom such as `'C'` against a list `,'C'` makes one-letter names fail to match: avoid them in the tests, and explain it in `about.md`.
 
-### `sets`
+### `sets` ✅
 
 - **Prerequisites**: `boxes`
 - **Teaches**: `~.` (nub), `-.` (less), `e.` on lists of boxes, union as `~.@,` written explicitly, intersection as `(x e. y) # x`, and comparing lists without regard to order.

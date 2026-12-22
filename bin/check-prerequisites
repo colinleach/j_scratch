@@ -76,6 +76,7 @@ FEATURES = {
     "infixes": r"(?:\d|\bx\)?)\s+[^\s\\]+\\(?![.:])",
     "characters": r"\ba\.(?![.:])|\bu:",
     "formatting": r"\"[.:]",
+    "sets": r"~\.",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.

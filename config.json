@@ -248,6 +248,18 @@
           "strings"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "ozans-playlist",
+        "name": "Ozan's Playlist",
+        "uuid": "20ee153d-3487-4c94-aece-048df60b9680",
+        "concepts": [
+          "sets"
+        ],
+        "prerequisites": [
+          "boxes"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -751,6 +763,11 @@
       "uuid": "05d9f002-b247-4065-b16a-ef90bef39fa5",
       "slug": "boxes",
       "name": "Boxes"
+    },
+    {
+      "uuid": "bc523d62-775f-4144-b4f8-a5f66e772700",
+      "slug": "sets",
+      "name": "Sets"
     }
   ],
   "key_features": [
