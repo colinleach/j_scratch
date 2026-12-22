@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Work with the codes of characters: make ranges of letters, test for kinds of characters, and change some characters of a string without a loop."
+}

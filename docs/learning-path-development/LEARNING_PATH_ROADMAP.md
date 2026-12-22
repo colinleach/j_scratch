@@ -163,7 +163,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Tide Watch* (`tide-watch`, new story): follow the changes, trends and moving averages in a harbour's tide readings.
 - **Note**: No existing story fits, so this one is new and needs an icon.
 
-### `characters`
+### `characters` ✅
 
 - **Prerequisites**: `ranges`
 - **Teaches**: `a.` (alphabet) and `a. i.` for character codes, turning codes back into characters, ranges of letters, `e.` for testing kinds of character, `-.` with two arguments (less) for removing characters, and choosing between two lists by arithmetic on a mask.

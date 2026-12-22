@@ -74,6 +74,7 @@ FEATURES = {
     "outer-product": r"\w\s*[-+*%=<>~]+[.:]?/(?![.:\\])",
     "rank": r"\"(?![.:])",
     "infixes": r"(?:\d|\bx\)?)\s+[^\s\\]+\\(?![.:])",
+    "characters": r"\ba\.(?![.:])|\bu:",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.

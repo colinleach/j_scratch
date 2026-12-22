@@ -61,6 +61,7 @@ tables -->|infixes| infixes["tide-watch"]
 style infixes fill:#0f0
 
 ranges -->|characters| characters["squeaky-clean"]
+style characters fill:#0f0
 
 strings -->|formatting| formatting["party-robot"]
 

@@ -212,6 +212,18 @@
           "tables"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "squeaky-clean",
+        "name": "Squeaky Clean",
+        "uuid": "d4b06a30-c681-4c93-a653-8e825bbc17f6",
+        "concepts": [
+          "characters"
+        ],
+        "prerequisites": [
+          "ranges"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -700,6 +712,11 @@
       "uuid": "66abc574-f7b1-4fbe-bd3c-b76ddac17c2a",
       "slug": "infixes",
       "name": "Infixes"
+    },
+    {
+      "uuid": "2790eced-a88a-4272-9527-bc25f6624070",
+      "slug": "characters",
+      "name": "Characters"
     }
   ],
   "key_features": [
