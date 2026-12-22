@@ -121,7 +121,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Magician in Training* (`magician-in-training`, existing story, from `elm/magician-in-training`): change, add and remove cards in a deck.
 - **Note**: This is where students first pack several arguments into one: `x` holds the position and the new card.
 
-### `sorting`
+### `sorting` ✅
 
 - **Prerequisites**: `strings`
 - **Teaches**: `/:~` and `\:~` (sort up and down), `/:` and `\:` with one argument (grade), and with two (sort one list by another), and using a grade as indexes.

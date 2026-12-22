@@ -152,6 +152,18 @@
           "filtering"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "ordering-ordeal",
+        "name": "Ordering Ordeal",
+        "uuid": "a913d338-07ac-4b15-880f-aa870c8be1bd",
+        "concepts": [
+          "sorting"
+        ],
+        "prerequisites": [
+          "strings"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -615,6 +627,11 @@
       "uuid": "7197d87b-d2fc-4848-a258-7829413b0fb5",
       "slug": "amend",
       "name": "Amend"
+    },
+    {
+      "uuid": "4045b97c-73b0-497a-8d9a-99b67dc1a1f7",
+      "slug": "sorting",
+      "name": "Sorting"
     }
   ],
   "key_features": [

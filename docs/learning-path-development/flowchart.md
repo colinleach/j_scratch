@@ -46,6 +46,7 @@ filtering -->|amend| amend["magician-in-training"]
 style amend fill:#0f0
 
 strings -->|sorting| sorting["ordering-ordeal"]
+style sorting fill:#0f0
 
 ranges -->|tables| tables["exercism-matrix"]
 

@@ -69,6 +69,7 @@ FEATURES = {
     "strings": r"\btoupper\b|\btolower\b|\bd(?:lt|l|t|e)b\b|\brplc\b",
     "ranges": r"(?:^|[-+*%=(,#]|\|\.|\.)\s*i\.|\|\.",
     "amend": r"(?<!\})\}(?![}.:])",
+    "sorting": r"[/\\]:",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.
