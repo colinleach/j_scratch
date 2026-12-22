@@ -99,6 +99,7 @@ composition -->|agenda| agenda["calculator-conundrum"]
 style agenda fill:#0f0
 
 composition -->|modifiers| modifiers["coordinate-transformation"]
+style modifiers fill:#0f0
 
 comparison -->|conditionals| conditionals["cars-assemble"]
 

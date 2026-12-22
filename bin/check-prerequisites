@@ -85,11 +85,13 @@ FEATURES = {
     "under": r"&\.(?!>)|\^:\s*_1|:\.",
     "power": r"\^:(?!\s*_1)",
     "agenda": r"@\.|`",
+    "modifiers": r"\b(?:adverb|conjunction) define|\b[uv]\b",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.
 ALLOWED = {
     ("lucas-numbers", "ranges"): "the introduction of `power` explains `i.` with one argument",
+    ("coordinate-transformation", "ranges"): "the instructions explain `|.` (reverse)",
 }
 
 

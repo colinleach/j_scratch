@@ -263,7 +263,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: The operator is `x`, and the two operands a list in `y`.
   Raising errors belongs to `errors`: an unknown operator gives a fixed message.
 
-### `modifiers`
+### `modifiers` ✅
 
 - **Prerequisites**: `composition`
 - **Teaches**: Writing an adverb with `u` or `m`, a conjunction with `v` or `n` as well, `{{ }}`, `adverb define` and `conjunction define`, and giving names to the verbs they produce.
