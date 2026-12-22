@@ -65,14 +65,13 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: The tasks with three and four flags are split into steps with two, since `lists` is not a prerequisite.
   A last task, "exactly one kidnapper is awake", needs all three verbs.
 
-### `numbers`
+### `numbers` ✅
 
 - **Prerequisites**: `lists`
 - **Teaches**: Integers and floating-point numbers, `_3` for a negative number, `%` (divide), `|` (residue) with the divisor on the left, `<.` (floor) and `>.` (ceiling), `^` (power), `_` for infinity, and arithmetic on whole lists: list with atom, and list with list of the same length.
   `about.md` also covers monadic `-`, `%`, `|` and `*:`, the length error, division by zero, overflow into floating point, and six-digit display.
 - **Concept Exercise**: *Currency Exchange* (`currency-exchange`, existing story, from `julia/currency-exchange`): work out exchanged values, numbers of bills and leftovers.
-- **Note**: The last task has four arguments on Julia; split it or drop one.
-  At least one task should work on a list of amounts.
+- **Note**: The last Julia task, with four arguments, is split into `add_fee` and `plan_trip`, which works on two lists.
 
 ### `comparison`
 
@@ -80,7 +79,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: `=` and `~:` (equal and not equal), `<`, `>`, `<:` and `>:`, comparison item by item giving a list of `0` and `1`, `-:` (match) for whole values, and arithmetic with the results.
   `about.md` also covers tolerant comparison, and `<:` and `>:` with one argument (decrement and increment).
 - **Concept Exercise**: *Meltdown Mitigation* (`meltdown-mitigation`, existing story, from `python/meltdown-mitigation`): check whether a reactor is in a safe state.
-- **Note**: Only the criticality task suits this concept: the other two choose strings by band, so replace them with checks on ranges and on lists of readings.
+- **Note**: The Python tasks that choose strings by band became a status code from `0` to `2`, and checks on lists of readings.
 
 ### `insert-and-scan`
 

@@ -62,6 +62,7 @@ FEATURES = {
     # Not the `{{` and `}}` of a direct definition.
     "lists": r"(?<!\{)\{(?!\{)|(?<!\})\}(?!\})|[,#](?![.:])",
     "booleans": r"[*+-]\.(?![.:])",
+    "numbers": r"%(?![.:])|\^(?![.:])|\|(?![.:])|[<>]\.",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.

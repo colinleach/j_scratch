@@ -24,6 +24,7 @@ basics -->|booleans| booleans["annalyns-infiltration"]
 style booleans fill:#0f0
 
 lists -->|numbers| numbers["currency-exchange"]
+style numbers fill:#0f0
 
 booleans -->|comparison| comparison["meltdown-mitigation"]
 numbers -->|comparison| comparison["meltdown-mitigation"]
