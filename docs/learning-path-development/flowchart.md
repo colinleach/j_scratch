@@ -1,0 +1,105 @@
+# Concept tree for the J syllabus
+
+Each box is a concept exercise, and each arrow is labelled with the concept that the exercise it points to teaches.
+An arrow comes from a prerequisite concept's exercise.
+Arrows implied by a longer path are left out: if C needs A and B, and B already needs A, only the arrow from B is drawn.
+
+Green boxes have the concept and its exercise written; white boxes are still planned.
+
+The diagram is generated from `LEARNING_PATH_ROADMAP.md`, which is the source of truth, by the `flowchart` Claude Code skill.
+Don't edit it by hand.
+
+Docs-only concepts have no exercise, so they don't appear, and arrows from them are left out: `polynomials`, `folds`.
+
+```mermaid
+graph TD
+
+start(("Start")) -->|basics| basics["lasagna"]
+
+basics -->|lists| lists["elyses-enchantments"]
+
+basics -->|booleans| booleans["annalyns-infiltration"]
+
+lists -->|numbers| numbers["currency-exchange"]
+
+booleans -->|comparison| comparison["meltdown-mitigation"]
+numbers -->|comparison| comparison["meltdown-mitigation"]
+
+comparison -->|insert-and-scan| insert-and-scan["bird-watcher"]
+
+insert-and-scan -->|filtering| filtering["elyses-analytic-enchantments"]
+
+filtering -->|strings| strings["log-levels"]
+
+strings -->|ranges| ranges["chessboard"]
+
+filtering -->|amend| amend["magician-in-training"]
+
+strings -->|sorting| sorting["ordering-ordeal"]
+
+ranges -->|tables| tables["exercism-matrix"]
+
+tables -->|outer-product| outer-product["boutique-suggestions"]
+
+tables -->|rank| rank["larrys-winning-checker"]
+
+tables -->|infixes| infixes["tide-watch"]
+
+ranges -->|characters| characters["squeaky-clean"]
+
+strings -->|formatting| formatting["party-robot"]
+
+strings -->|boxes| boxes["tracks-on-tracks-on-tracks"]
+
+boxes -->|sets| sets["ozans-playlist"]
+
+boxes -->|each| each["little-sisters-vocab"]
+
+boxes -->|cutting| cutting["phone-number-analysis"]
+
+sets -->|key| key["top-scorers"]
+each -->|key| key["top-scorers"]
+formatting -->|key| key["top-scorers"]
+
+formatting -->|composition| composition["high-school-sweetheart"]
+
+composition -->|trains| trains["joiners-journey"]
+
+composition -->|under| under["kitchen-calculator"]
+
+composition -->|power| power["lucas-numbers"]
+
+composition -->|agenda| agenda["calculator-conundrum"]
+
+composition -->|modifiers| modifiers["coordinate-transformation"]
+
+comparison -->|conditionals| conditionals["cars-assemble"]
+
+conditionals -->|select-case| select-case["blackjack"]
+strings -->|select-case| select-case["blackjack"]
+
+conditionals -->|loops| loops["interest-is-interesting"]
+
+conditionals -->|recursion| recursion["pipers-pie"]
+ranges -->|recursion| recursion["pipers-pie"]
+
+conditionals -->|errors| errors["factory-sensors"]
+strings -->|errors| errors["factory-sensors"]
+
+conditionals -->|objects| objects["jedliks-toys"]
+formatting -->|objects| objects["jedliks-toys"]
+
+insert-and-scan -->|rational-numbers| rational-numbers["problematic-probabilities"]
+
+numbers -->|complex-numbers| complex-numbers["tracking-turntable"]
+
+comparison -->|bitwise-operations| bitwise-operations["secrets"]
+
+tables -->|matrix-algebra| matrix-algebra["robot-revolution"]
+
+formatting -->|randomness| randomness["captains-log"]
+
+boxes -->|regular-expressions| regular-expressions["regular-chatbot"]
+
+formatting -->|dates-times| dates-times["booking-up-for-beauty"]
+```

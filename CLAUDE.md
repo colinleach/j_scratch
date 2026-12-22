@@ -21,8 +21,10 @@ Edit only this repository unless asked to work on another.
 
 ## Commands
 
-J is not installed on this machine: **the `jconsole` on the `PATH` is Java's**.
-The scripts below use the J 9.7 in the test runner's Docker image instead.
+J 9.7 is installed in `~/j9.7`, so start it as `~/j9.7/bin/jconsole`: **the `jconsole` on the `PATH` is Java's**.
+It is the same version as the test runner's (9.7.1), but it has every addon, and the runner has only a few (see **J** below).
+Use it for quick trials.
+The scripts below use the J in the runner's Docker image, so code that needs a missing addon fails there as it would on the website: use them for every check that counts.
 
 ```sh
 # Run J sentences from standard input or a file, as if typed at the console
@@ -52,8 +54,19 @@ python3 .claude/skills/flowchart/generate_flowchart.py [--check] [--verbose]
 
 `docker pull exercism/j-test-runner` updates the image; `bin/verify-exercises-in-docker` does this itself, then tests the exercises one after another.
 
-These upstream scripts call `jconsole`, so they do not work here without a local J: `bin/verify-exercise.sh`, `bin/verify-exercises.sh`, `bin/test_exercise.ijs` and `bin/test_generator.ijs`.
-The test generator, `tools/generator/` with a `.meta/template.ijs.tmpl` in each practice exercise, also needs the `problem-specifications` submodule, which is not checked out.
+The upstream scripts need J's `jconsole` rather than Java's, so put it first on the `PATH` for the command:
+
+```sh
+# Test the example solution of one practice exercise, or of all, with the local J
+PATH=~/j9.7/bin:$PATH bin/verify-exercise.sh <slug>
+PATH=~/j9.7/bin:$PATH bin/verify-exercises.sh
+
+# Regenerate a practice exercise's test.ijs from its template
+~/j9.7/bin/jconsole bin/test_generator.ijs <slug>
+```
+
+The test generator, `tools/generator/`, uses the `.meta/template.ijs.tmpl` of the practice exercise.
+The `problem-specifications` submodule is not checked out, so it reads the canonical data from GitHub: look at `git diff` afterwards, since that data may have changed.
 
 ## J
 
@@ -227,8 +240,7 @@ Link every mention, not only the first; define each label once per file.
 
 ## Concepts and concept exercises
 
-There is no syllabus yet: the `syllabus-design` skill comes first.
-It writes the plan, `docs/learning-path-development/LEARNING_PATH_ROADMAP.md`, where a ✅ marks the concepts already written; keep it in step with `concepts/` and `config.json`.
+The plan for the syllabus is `docs/learning-path-development/LEARNING_PATH_ROADMAP.md`, written with the `syllabus-design` skill, where a ✅ marks the concepts already written; keep it in step with `concepts/` and `config.json`.
 `docs/learning-path-development/STATUS.md` records decisions made outside the roadmap, open questions, what is known about the test runner, and deferred work; keep it up to date.
 The syllabus is strictly one concept per concept exercise.
 `lasagna` (concept `basics`) will be the first, and the model for the rest.

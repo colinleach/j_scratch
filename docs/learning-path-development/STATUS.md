@@ -7,14 +7,20 @@ It was started on 2026-12-22.
 ## Where things stand
 
 - The fork has its `CLAUDE.md`, skills and helper scripts in `bin/`, adapted from the OCaml fork.
-- There is no roadmap yet, and no concept or concept exercise.
-  The next step is the `syllabus-design` skill.
+- `LEARNING_PATH_ROADMAP.md` plans 43 concepts: 41 with an exercise, and 2 that are docs only.
+  `flowchart.md` is generated from it.
+- No concept or concept exercise is written yet.
+  The next step is the `concept-cycle` skill, starting with `basics`.
 - All 51 practice exercises pass in the test runner's image, with `bin/test-all-exercises`, as of 2026-12-22.
 
 ## Decisions
 
-None by the user yet.
-The conventions below were proposed when the fork was set up, and stand until the user changes them.
+- **Explicit first** (2026-12-22): explicit definitions come first, and forks and hooks have their own later concepts.
+- **`monad define` and `dyad define`** (2026-12-22): stubs use these, which show the valence and match the practice exercises.
+  `basics` also teaches `{{ }}`, as the short form.
+- **Arrays early** (2026-12-22): lists come right after `basics`, then `booleans` and `numbers`; `conditionals` comes much later.
+- **Syllabus** (2026-12-22): the user agreed to the concepts, their order and the stories in the roadmap.
+- **Plain `assert`** (2026-12-22): failed tests do not show the actual value, so that the test code stays easy to read.
 
 ## Conventions for concept exercises
 
@@ -28,17 +34,7 @@ The conventions below were proposed when the fork was set up, and stand until th
 
 ## Open questions
 
-- **Explicit or tacit first?**
-  Provisionally, explicit definitions come first and trains have their own later concepts.
-- **Which form of explicit definition do students meet first?**
-  `{{ }}` is newer and shorter; `monad define` is what the practice exercises use, and says which valence it is.
-  Provisionally, stubs use `monad define` and `dyad define`.
-- **How early do arrays come?**
-  In other tracks they follow `conditionals`, but almost every J verb works on whole arrays, and `if.` is rare in idiomatic J.
-- **Should a failed test show the actual value?**
-  A plain `assert` does not.
-  `('expected 2, but got ' , ": actual) assert 2 -: actual` does, but makes the test code that students see harder to read.
-  Provisionally, tests use a plain `assert`, as in the practice exercises.
+None outside the roadmap.
 
 ## The test runner
 

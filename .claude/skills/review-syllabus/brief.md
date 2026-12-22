@@ -49,7 +49,7 @@ You are given:
    Read `.docs/hints.md` as a stuck student would.
    The output is what the website shows: each test's status, name and failure message, or only an error message if your file did not load.
    To try something out, as a student would in a J session, use `{{REPO}}/bin/run-j`, which reads sentences from standard input or a file.
-   J is not on the `PATH`: the `jconsole` there is Java's.
+   Do not run `jconsole`: the one on the `PATH` is Java's.
    Note where you got stuck, what you had to guess, what was ambiguous, and which tests or error messages surprised you.
    Report how many runs it took, honestly.
 5. Now read `.meta/exemplar.ijs` and `.meta/config.json`, and compare them with your attempt.

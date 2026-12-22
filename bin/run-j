@@ -6,6 +6,7 @@
 #
 # Each line is executed as if typed at the console, so the value of a sentence
 # that is not an assignment is shown, and an error does not stop the run.
+# The run is stopped after 20 seconds, or at 1 GB of memory, in case of an infinite loop.
 # There is no network, and the only file J can see is its own installation.
 
 set -euo pipefail
@@ -17,5 +18,5 @@ fi
 
 # stdbuf keeps error messages, on stderr, in order with the results.
 cat -- "${1:--}" |
-  docker run --rm -i --network none --entrypoint sh exercism/j-test-runner \
-    -c 'exec stdbuf -o0 /opt/j9.7/bin/jconsole 2>&1'
+  docker run --rm -i --network none --memory 1g --memory-swap 1g --entrypoint sh exercism/j-test-runner \
+    -c 'exec timeout -k 2 20 stdbuf -o0 /opt/j9.7/bin/jconsole 2>&1'
