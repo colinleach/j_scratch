@@ -224,6 +224,18 @@
           "ranges"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "party-robot",
+        "name": "Party Robot",
+        "uuid": "9979057a-d8c5-4515-a9b9-da7cbb0e5b1f",
+        "concepts": [
+          "formatting"
+        ],
+        "prerequisites": [
+          "strings"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -717,6 +729,11 @@
       "uuid": "2790eced-a88a-4272-9527-bc25f6624070",
       "slug": "characters",
       "name": "Characters"
+    },
+    {
+      "uuid": "1e8cfb41-6744-4bb3-8413-eeda88555761",
+      "slug": "formatting",
+      "name": "Formatting"
     }
   ],
   "key_features": [

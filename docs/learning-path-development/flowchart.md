@@ -64,6 +64,7 @@ ranges -->|characters| characters["squeaky-clean"]
 style characters fill:#0f0
 
 strings -->|formatting| formatting["party-robot"]
+style formatting fill:#0f0
 
 strings -->|boxes| boxes["tracks-on-tracks-on-tracks"]
 

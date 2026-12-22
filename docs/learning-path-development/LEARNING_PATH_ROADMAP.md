@@ -172,7 +172,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: Greek letters take several bytes in a string, so replace that task with one on ASCII characters.
   Look for a camelCase task that needs no boxes.
 
-### `formatting`
+### `formatting` ✅
 
 - **Prerequisites**: `strings`
 - **Teaches**: `":` (format), its left argument for width and decimals as in `8j2 ": x`, joining formatted numbers to strings with `,`, `".` with a left argument for reading numbers, and `echo`.
