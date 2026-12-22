@@ -72,6 +72,7 @@ FEATURES = {
     "sorting": r"[/\\]:",
     "tables": r"\$(?![.:])|\|:|,[.:]",
     "outer-product": r"\w\s*[-+*%=<>~]+[.:]?/(?![.:])",
+    "rank": r"\"(?![.:])",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.

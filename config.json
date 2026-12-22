@@ -188,6 +188,18 @@
           "tables"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "larrys-winning-checker",
+        "name": "Larry's Winning Checker",
+        "uuid": "fa9aca0c-abd1-4c2c-b7dc-71275da4f787",
+        "concepts": [
+          "rank"
+        ],
+        "prerequisites": [
+          "tables"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -666,6 +678,11 @@
       "uuid": "27e0452c-5575-4fc3-a8c1-f0e94681af6a",
       "slug": "outer-product",
       "name": "Outer Product"
+    },
+    {
+      "uuid": "60952063-e8c5-41f1-be97-06d41a8af5c4",
+      "slug": "rank",
+      "name": "Rank"
     }
   ],
   "key_features": [

@@ -147,7 +147,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Boutique Suggestions* (`boutique-suggestions`, existing story, from `julia/boutique-suggestions`): price every combination of tops and bottoms, and find the affordable ones.
 - **Note**: The Julia version uses dictionaries; here the clothes are lists of prices and of colours as single characters.
 
-### `rank`
+### `rank` ✅
 
 - **Prerequisites**: `tables`
 - **Teaches**: The rank of a verb, cells, `"` as in `+/"1` and `|."1`, `"0` for atoms, different ranks for the two arguments as in `,"0 1`, and why some verbs already work item by item.

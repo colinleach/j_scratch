@@ -55,6 +55,7 @@ tables -->|outer-product| outer-product["boutique-suggestions"]
 style outer-product fill:#0f0
 
 tables -->|rank| rank["larrys-winning-checker"]
+style rank fill:#0f0
 
 tables -->|infixes| infixes["tide-watch"]
 
