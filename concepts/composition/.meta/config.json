@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Build new verbs from others without mentioning their arguments: fix one argument, and join verbs into a chain."
+}

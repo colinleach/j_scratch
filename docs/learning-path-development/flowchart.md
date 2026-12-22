@@ -84,6 +84,7 @@ formatting -->|key| key["top-scorers"]
 style key fill:#0f0
 
 formatting -->|composition| composition["high-school-sweetheart"]
+style composition fill:#0f0
 
 composition -->|trains| trains["joiners-journey"]
 

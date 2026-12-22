@@ -221,7 +221,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: With no dictionaries, a tally is a list of names and a list of counts.
   Keep players in order of first appearance, since `sorting` is not a prerequisite.
 
-### `composition`
+### `composition` ✅
 
 - **Prerequisites**: `formatting`
 - **Teaches**: Tacit definitions such as `total=: +/`, `@:` (at), `&` (bond) with a noun as in `10&*`, `@:` with several verbs, and reading a chain from right to left.

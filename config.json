@@ -298,6 +298,18 @@
           "formatting"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "high-school-sweetheart",
+        "name": "High School Sweetheart",
+        "uuid": "0ef1bba4-de7a-424d-9a0c-17cb090000ac",
+        "concepts": [
+          "composition"
+        ],
+        "prerequisites": [
+          "formatting"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -821,6 +833,11 @@
       "uuid": "e708f029-ffa9-4fa1-8381-737ddcc5f612",
       "slug": "key",
       "name": "Key"
+    },
+    {
+      "uuid": "d2f9680a-3380-467a-bc14-7f340c45afe7",
+      "slug": "composition",
+      "name": "Composition"
     }
   ],
   "key_features": [

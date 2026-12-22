@@ -80,6 +80,7 @@ FEATURES = {
     "each": r"&\.?>|\b(?:each|every)\b",
     "cutting": r";\.\s*_?\d",
     "key": r"/\.(?![.:])",
+    "composition": r"@:?(?![.:])|&(?![.:>])",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.
