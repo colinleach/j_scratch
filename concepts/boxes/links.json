@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://www.jsoftware.com/help/learning/02.htm",
+    "description": "Lists and Tables, in Learning J, with a section about arrays of boxes"
+  },
+  {
+    "url": "https://www.jsoftware.com/help/dictionary/d330.htm",
+    "description": "; (raze and link), in the J Dictionary"
+  },
+  {
+    "url": "https://www.jsoftware.com/help/dictionary/d523.htm",
+    "description": "{:: (map and fetch), in the J Dictionary"
+  }
+]

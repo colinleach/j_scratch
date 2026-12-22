@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "tracks-on-tracks-on-tracks.ijs"
+    ],
+    "test": [
+      "test.ijs"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ijs"
+    ]
+  },
+  "forked_from": [
+    "fsharp/tracks-on-tracks-on-tracks"
+  ],
+  "blurb": "Learn about boxes by keeping track of the programming languages that you want to learn."
+}

@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A box holds any value as a single atom. Use boxes for lists of strings, and for values of different kinds and shapes."
+}

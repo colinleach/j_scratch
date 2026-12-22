@@ -180,7 +180,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Party Robot* (`party-robot`, existing story, from `go/party-robot`): welcome guests and give directions.
 - **Note**: The directions task has five arguments on Go: give the names as `x`, and the numbers as a list in `y`.
 
-### `boxes`
+### `boxes` ✅
 
 - **Prerequisites**: `strings`
 - **Teaches**: Why strings of different lengths need boxes, `<` (box) and `>` (open), `;` (link), `;` with one argument (raze), `;:` (words), `#` and `,` on lists of boxes, comparing boxes, `{::` (fetch), and how boxes are displayed.

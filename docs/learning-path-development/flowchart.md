@@ -67,6 +67,7 @@ strings -->|formatting| formatting["party-robot"]
 style formatting fill:#0f0
 
 strings -->|boxes| boxes["tracks-on-tracks-on-tracks"]
+style boxes fill:#0f0
 
 boxes -->|sets| sets["ozans-playlist"]
 
