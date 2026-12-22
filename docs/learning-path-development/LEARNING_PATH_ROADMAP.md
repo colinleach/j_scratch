@@ -238,7 +238,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: The Factor tasks leave several values on a stack; here they return lists.
   The mean is the classic example for the introduction, so no task may ask for it.
 
-### `under`
+### `under` ✅
 
 - **Prerequisites**: `composition`
 - **Teaches**: `&.` (under), inverses with `^:_1`, primitives that have an inverse, and `:.` (obverse) for giving a verb one.

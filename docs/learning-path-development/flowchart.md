@@ -90,6 +90,7 @@ composition -->|trains| trains["joiners-journey"]
 style trains fill:#0f0
 
 composition -->|under| under["kitchen-calculator"]
+style under fill:#0f0
 
 composition -->|power| power["lucas-numbers"]
 

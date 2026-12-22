@@ -322,6 +322,18 @@
           "composition"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "kitchen-calculator",
+        "name": "Kitchen Calculator",
+        "uuid": "704dadc1-b4a3-4020-9a18-b50b58791e89",
+        "concepts": [
+          "under"
+        ],
+        "prerequisites": [
+          "composition"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -855,6 +867,11 @@
       "uuid": "42dcde07-803f-4fd6-b610-e908bf5e8354",
       "slug": "trains",
       "name": "Trains"
+    },
+    {
+      "uuid": "f88ece1e-64cb-44ab-9739-ecec7ffb4427",
+      "slug": "under",
+      "name": "Under"
     }
   ],
   "key_features": [

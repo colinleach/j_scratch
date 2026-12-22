@@ -82,6 +82,7 @@ FEATURES = {
     "key": r"/\.(?![.:])",
     "composition": r"@:?(?![.:])|&(?![.:>])",
     "trains": r"\[:|[\[\]](?![.:\\])",
+    "under": r"&\.(?!>)|\^:\s*_1|:\.",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.
