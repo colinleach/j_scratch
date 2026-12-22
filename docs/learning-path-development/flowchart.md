@@ -130,6 +130,7 @@ numbers -->|complex-numbers| complex-numbers["tracking-turntable"]
 style complex-numbers fill:#0f0
 
 comparison -->|bitwise-operations| bitwise-operations["secrets"]
+style bitwise-operations fill:#0f0
 
 tables -->|matrix-algebra| matrix-algebra["robot-revolution"]
 

@@ -470,6 +470,18 @@
           "numbers"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "secrets",
+        "name": "Secrets",
+        "uuid": "454c4575-ff0a-4f90-9a02-08a4bdd4b801",
+        "concepts": [
+          "bitwise-operations"
+        ],
+        "prerequisites": [
+          "comparison"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1063,6 +1075,11 @@
       "uuid": "9a2aecf6-679c-4a75-9b32-78afa195911a",
       "slug": "complex-numbers",
       "name": "Complex Numbers"
+    },
+    {
+      "uuid": "adb4be2a-7a58-4321-9b8c-1852c2ad333f",
+      "slug": "bitwise-operations",
+      "name": "Bitwise Operations"
     }
   ],
   "key_features": [

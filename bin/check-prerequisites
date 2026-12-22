@@ -93,6 +93,7 @@ FEATURES = {
     "objects": r"\bcoclass\b|\bconew\b|\w__\w",
     "rational-numbers": r"\bx:|\b\d+r\d+\b|\b\d+x\b",
     "complex-numbers": r"\bj\.|\br\.|\d\s*o\.",
+    "bitwise-operations": r"\b\d+ b\.|#[.:]",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.

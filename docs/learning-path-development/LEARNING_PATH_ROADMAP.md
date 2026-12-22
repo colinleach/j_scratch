@@ -338,7 +338,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
   `about.md` also covers `ad` and `ar` in literals, `o.`, and roots of negative numbers.
 - **Concept Exercise**: *Tracking Turntable* (`tracking-turntable`, existing story, from `julia/tracking-turntable`): rotate and move a point on a turntable.
 
-### `bitwise-operations`
+### `bitwise-operations` ✅
 
 - **Prerequisites**: `comparison`
 - **Teaches**: Binary with `#:` and `#.` (antibase and base), `b.` as in `17 b.` (and), `23 b.` (or), `22 b.` (exclusive or), `26 b.` (not) and `33 b.` (shift), and names for them.
