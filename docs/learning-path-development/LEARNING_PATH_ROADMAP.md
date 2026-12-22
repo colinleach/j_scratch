@@ -246,7 +246,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Kitchen Calculator* (`kitchen-calculator`, existing story, from `elixir/kitchen-calculator`): convert between cups, spoons and millilitres.
 - **Note**: The Elixir version matches on units; here each unit has its own conversion verb.
 
-### `power`
+### `power` ✅
 
 - **Prerequisites**: `composition`
 - **Teaches**: `^:n` for repeating a verb, `^:(i. n)` for keeping every step, `^:_` for repeating until nothing changes, `^:` with a test as the right argument, and giving a verb its state as a list.

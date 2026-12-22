@@ -93,6 +93,7 @@ composition -->|under| under["kitchen-calculator"]
 style under fill:#0f0
 
 composition -->|power| power["lucas-numbers"]
+style power fill:#0f0
 
 composition -->|agenda| agenda["calculator-conundrum"]
 

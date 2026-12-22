@@ -334,6 +334,18 @@
           "composition"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "lucas-numbers",
+        "name": "Lucas Numbers",
+        "uuid": "cdfb89f6-58ea-4082-abc2-362f359b6dd3",
+        "concepts": [
+          "power"
+        ],
+        "prerequisites": [
+          "composition"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -872,6 +884,11 @@
       "uuid": "f88ece1e-64cb-44ab-9739-ecec7ffb4427",
       "slug": "under",
       "name": "Under"
+    },
+    {
+      "uuid": "95e3c819-f269-42c5-b0f0-b54bea72e849",
+      "slug": "power",
+      "name": "Power"
     }
   ],
   "key_features": [
