@@ -86,6 +86,7 @@ FEATURES = {
     "power": r"\^:(?!\s*_1)",
     "agenda": r"@\.|`",
     "modifiers": r"\b(?:adverb|conjunction) define|\b[uv]\b",
+    "select-case": r"\bselect\.|\bf?case\.",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.

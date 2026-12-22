@@ -382,6 +382,19 @@
           "comparison"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "blackjack",
+        "name": "Blackjack",
+        "uuid": "16bec506-2870-44a7-8d10-bac7f0156797",
+        "concepts": [
+          "select-case"
+        ],
+        "prerequisites": [
+          "conditionals",
+          "strings"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -940,6 +953,11 @@
       "uuid": "b884aff3-5ddd-45de-a331-c7d61a56f9ba",
       "slug": "conditionals",
       "name": "Conditionals"
+    },
+    {
+      "uuid": "c81c88dc-9559-44db-ba9e-e0480ec83325",
+      "slug": "select-case",
+      "name": "Select Case"
     }
   ],
   "key_features": [

@@ -106,6 +106,7 @@ style conditionals fill:#0f0
 
 conditionals -->|select-case| select-case["blackjack"]
 strings -->|select-case| select-case["blackjack"]
+style select-case fill:#0f0
 
 conditionals -->|loops| loops["interest-is-interesting"]
 

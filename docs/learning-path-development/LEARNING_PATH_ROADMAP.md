@@ -280,7 +280,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Cars, Assemble!* (`cars-assemble`, existing story, from `julia/cars-assemble`): compute success rates and production by speed band.
 - **Note**: `=.` is also taught in `amend`, which is on another branch.
 
-### `select-case`
+### `select-case` ✅
 
 - **Prerequisites**: `conditionals`, `strings`
 - **Teaches**: `select.`, `case.`, `fcase.` and `end.`, a list of values in one case, a `case.` with no value as the default, and comparing strings.
