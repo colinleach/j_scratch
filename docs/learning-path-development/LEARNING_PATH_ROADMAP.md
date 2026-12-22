@@ -315,14 +315,14 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
   A broken sensor needs a value of its own, such as an empty list.
   Every test of an error ends with `assert 0`.
 
-### `objects`
+### `objects` ✅
 
 - **Prerequisites**: `conditionals`, `formatting`
 - **Teaches**: Locales, `coclass` and `cocurrent`, `create` and `destroy`, `conew`, `codestroy`, names ending in `__object`, and state held in `=:` names inside an object.
-  `about.md` also covers `coextend`, numbered locales, the `z` locale, and paths.
+  `about.md` also covers `coinsert`, numbered locales, the `z` locale, and paths.
 - **Concept Exercise**: *Jedlik's Toys* (`jedliks-toys`, existing story, from `go/jedliks-toys`): drive a remote-controlled car, and show its distance and battery.
-- **Note**: The solution must go back to the `base` locale, or the tests must name the class: settle this with the test runner first.
-  See the practice exercise `robot-simulator`.
+- **Note**: The solution goes back to the `base` locale, and `test.ijs` has `coinsert 'base'`, so that the tests can find names there.
+  J 9.7 has no `coextend` without an addon.
 
 ### `rational-numbers`
 

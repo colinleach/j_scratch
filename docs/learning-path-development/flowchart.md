@@ -121,6 +121,7 @@ style errors fill:#0f0
 
 conditionals -->|objects| objects["jedliks-toys"]
 formatting -->|objects| objects["jedliks-toys"]
+style objects fill:#0f0
 
 insert-and-scan -->|rational-numbers| rational-numbers["problematic-probabilities"]
 

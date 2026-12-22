@@ -90,6 +90,7 @@ FEATURES = {
     "loops": r"\bwhils?t?e?\.|\bfor(?:_\w+)?\.",
     "recursion": r"\$:",
     "errors": r"13!:|\btry\.|\bassert\b",
+    "objects": r"\bcoclass\b|\bconew\b|\w__\w",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.

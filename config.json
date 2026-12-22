@@ -433,6 +433,19 @@
           "strings"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "jedliks-toys",
+        "name": "Jedlik's Toys",
+        "uuid": "ab8f43b6-f62f-47ec-a04f-884a15806c0a",
+        "concepts": [
+          "objects"
+        ],
+        "prerequisites": [
+          "conditionals",
+          "formatting"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1011,6 +1024,11 @@
       "uuid": "3dfa6aad-81b5-4678-892b-3f2ca29cc135",
       "slug": "errors",
       "name": "Errors"
+    },
+    {
+      "uuid": "3aed31d4-e42f-4545-adc5-32300a0859a8",
+      "slug": "objects",
+      "name": "Objects"
     }
   ],
   "key_features": [

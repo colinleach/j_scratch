@@ -49,6 +49,10 @@ The rules that follow from this are under **The test runner** and **Stubs** in `
 - An error number outside J's list (as in the practice stubs) gives a result with the status `error`, no name, and an `index error` from `unittest`.
 - A test without a `Description=:`, or with a name that does not end in `_test_NN`, makes the runner itself fail: `error`, with no tests.
 - A test with an `_expect` noun passes if it raises no error at all.
+- A test that expects an `assertion failure` cannot fail, since the `assert 0` at its end raises the same error: use another kind.
+- The runner loads the tests in a locale of its own, without `base` in its path.
+  After a solution with `cocurrent 'base'`, the tests need `coinsert 'base'` to find names there, as in `jedliks-toys`.
+- A solution that never stops gives no results at all, so exercises with `^:_`, `while.` or recursion mention this in their hints.
 
 ## Deferred work
 
