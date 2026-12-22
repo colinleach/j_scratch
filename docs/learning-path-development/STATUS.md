@@ -9,8 +9,8 @@ It was started on 2026-12-22.
 - The fork has its `CLAUDE.md`, skills and helper scripts in `bin/`, adapted from the OCaml fork.
 - `LEARNING_PATH_ROADMAP.md` plans 43 concepts: 41 with an exercise, and 2 that are docs only.
   `flowchart.md` is generated from it.
-- `basics`, with the exercise `lasagna`, is written; the ✅ marks in the roadmap show what is done.
-  The next step is the `concept-cycle` skill, once for each concept.
+- All 43 concepts and all 41 concept exercises are written, as of 2026-12-22, and every exercise is still `wip`.
+  They were reviewed only by the session that wrote them, so the next step is the `review-syllabus` skill.
 - All 51 practice exercises pass in the test runner's image, with `bin/test-all-exercises`, as of 2026-12-22.
 
 ## Decisions
@@ -59,3 +59,8 @@ The rules that follow from this are under **The test runner** and **Stubs** in `
 - `task_id` needs a change to `exercism/j-test-runner`, before the syllabus is published.
 - `exercises/shared/.docs/tests.md` says that only the first test is enabled, which is not true of concept exercises.
 - The practice stubs show no per-test results while unfinished, and no practice exercise has `practices` or `prerequisites`.
+- The introductions of `boxes`, `each` and `under` use `|.` without explaining it.
+  Only `ranges` teaches it, and that is on another branch, so name it there as "`|.` (reverse)".
+- *Tide Watch* (`tide-watch`, concept `infixes`) is a new story, so it needs an icon: see the `request-exercise-icon` skill.
+- The links to the J wiki were not checked, because `code.jsoftware.com` answers scripts with a 403.
+  Click these pages under <https://code.jsoftware.com/wiki/>: `NuVoc`, and in `Vocabulary/`, `Assignment`, `Glossary`, `PartsOfSpeech`, `Valence`, `curlyrtdot`, `curlyrtco`, `fcap` and `zcapco`.
