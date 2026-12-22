@@ -494,6 +494,18 @@
           "tables"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "captains-log",
+        "name": "Captain's Log",
+        "uuid": "4d381904-7f8d-400a-ba2c-b635bfa33114",
+        "concepts": [
+          "randomness"
+        ],
+        "prerequisites": [
+          "formatting"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1097,6 +1109,11 @@
       "uuid": "7b945136-2377-43a5-abcc-18b110bd047c",
       "slug": "matrix-algebra",
       "name": "Matrix Algebra"
+    },
+    {
+      "uuid": "78715043-559f-4b93-a14a-44c0805d02e8",
+      "slug": "randomness",
+      "name": "Randomness"
     }
   ],
   "key_features": [

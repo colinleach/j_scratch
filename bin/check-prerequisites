@@ -95,6 +95,7 @@ FEATURES = {
     "complex-numbers": r"\bj\.|\br\.|\d\s*o\.",
     "bitwise-operations": r"\b\d+ b\.|#[.:]",
     "matrix-algebra": r"\s\.\s|%\.",
+    "randomness": r"\?",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.

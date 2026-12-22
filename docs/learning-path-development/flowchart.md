@@ -136,6 +136,7 @@ tables -->|matrix-algebra| matrix-algebra["robot-revolution"]
 style matrix-algebra fill:#0f0
 
 formatting -->|randomness| randomness["captains-log"]
+style randomness fill:#0f0
 
 boxes -->|regular-expressions| regular-expressions["regular-chatbot"]
 

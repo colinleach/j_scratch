@@ -352,7 +352,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
   `about.md` also covers least squares with `%.`, and `.` with other verbs.
 - **Concept Exercise**: *Robot Revolution* (`robot-revolution`, existing story, from `julia/robot-revolution`): orient and rotate a robot.
 
-### `randomness`
+### `randomness` ✅
 
 - **Prerequisites**: `formatting`
 - **Teaches**: `?` (roll) with one argument, on a number, a list and `0`, `?` with two (deal), choosing a random item, scaling a random fraction, and `?.` for a fixed seed.
