@@ -420,6 +420,19 @@
           "ranges"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "factory-sensors",
+        "name": "Factory Sensors",
+        "uuid": "8da68852-c60c-4859-a7d2-620eea4c47c1",
+        "concepts": [
+          "errors"
+        ],
+        "prerequisites": [
+          "conditionals",
+          "strings"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -993,6 +1006,11 @@
       "uuid": "b6b237eb-e175-4d6b-a633-cf62afee92c2",
       "slug": "recursion",
       "name": "Recursion"
+    },
+    {
+      "uuid": "3dfa6aad-81b5-4678-892b-3f2ca29cc135",
+      "slug": "errors",
+      "name": "Errors"
     }
   ],
   "key_features": [

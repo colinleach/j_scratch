@@ -305,7 +305,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Piper's Pie* (`pipers-pie`, existing story, from `elm/pipers-pie`): compute factorials, double factorials and an approximation of π.
 - **Note**: Inside an explicit verb, `$:` does not refer to the verb itself: use the name.
 
-### `errors`
+### `errors` ✅
 
 - **Prerequisites**: `conditionals`, `strings`
 - **Teaches**: Reading J's error messages, `13!:8` for raising an error with a number and a message, `assert.` and `assert`, `try.` and `catch.`, and finding which error it was with `13!:11`.

@@ -117,6 +117,7 @@ style recursion fill:#0f0
 
 conditionals -->|errors| errors["factory-sensors"]
 strings -->|errors| errors["factory-sensors"]
+style errors fill:#0f0
 
 conditionals -->|objects| objects["jedliks-toys"]
 formatting -->|objects| objects["jedliks-toys"]
