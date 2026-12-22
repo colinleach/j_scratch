@@ -81,6 +81,7 @@ style cutting fill:#0f0
 sets -->|key| key["top-scorers"]
 each -->|key| key["top-scorers"]
 formatting -->|key| key["top-scorers"]
+style key fill:#0f0
 
 formatting -->|composition| composition["high-school-sweetheart"]
 

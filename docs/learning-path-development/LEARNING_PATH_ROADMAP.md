@@ -212,7 +212,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Phone Number Analysis* (`phone-number-analysis`, existing story, from `csharp/phone-number-analysis`): split phone numbers, and check their parts.
 - **Note**: The C# version has two tasks and returns a tuple: here the result is three boxes, and a task on a list of phone numbers, separated by commas or line ends, is added.
 
-### `key`
+### `key` ✅
 
 - **Prerequisites**: `sets`, `each`, `formatting`
 - **Teaches**: `/.` (key) as in `x +//. y`, `#/.~` for counting, keys coming out in the order of `~.`, and a boxed key.

@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Group values by a key, and use a verb on each group: count items, or find the total for each key."
+}

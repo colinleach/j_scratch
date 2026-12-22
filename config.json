@@ -284,6 +284,20 @@
           "boxes"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "top-scorers",
+        "name": "Top Scorers",
+        "uuid": "9bd82903-affa-4c5c-aee3-af9a207925f2",
+        "concepts": [
+          "key"
+        ],
+        "prerequisites": [
+          "sets",
+          "each",
+          "formatting"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -802,6 +816,11 @@
       "uuid": "9bcd459d-c987-400d-8014-0f4377e22e21",
       "slug": "cutting",
       "name": "Cutting"
+    },
+    {
+      "uuid": "e708f029-ffa9-4fa1-8381-737ddcc5f612",
+      "slug": "key",
+      "name": "Key"
     }
   ],
   "key_features": [
