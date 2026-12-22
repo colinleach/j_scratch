@@ -88,6 +88,7 @@ FEATURES = {
     "modifiers": r"\b(?:adverb|conjunction) define|\b[uv]\b",
     "select-case": r"\bselect\.|\bf?case\.",
     "loops": r"\bwhils?t?e?\.|\bfor(?:_\w+)?\.",
+    "recursion": r"\$:",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.

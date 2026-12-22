@@ -113,6 +113,7 @@ style loops fill:#0f0
 
 conditionals -->|recursion| recursion["pipers-pie"]
 ranges -->|recursion| recursion["pipers-pie"]
+style recursion fill:#0f0
 
 conditionals -->|errors| errors["factory-sensors"]
 strings -->|errors| errors["factory-sensors"]

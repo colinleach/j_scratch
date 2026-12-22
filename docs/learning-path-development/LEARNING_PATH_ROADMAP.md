@@ -297,7 +297,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: The docs must say plainly that loops are rare in J.
   The story needs `while.`, so `for.` is taught but may not be practised.
 
-### `recursion`
+### `recursion` ✅
 
 - **Prerequisites**: `conditionals`, `ranges`
 - **Teaches**: An explicit verb that calls itself by name, base cases, recursion on a list with `{.` and `}.`, and the stack error.

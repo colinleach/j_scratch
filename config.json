@@ -407,6 +407,19 @@
           "conditionals"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "pipers-pie",
+        "name": "Piper's Pie",
+        "uuid": "d912e462-4dc6-426c-8849-a5a62c2462d0",
+        "concepts": [
+          "recursion"
+        ],
+        "prerequisites": [
+          "conditionals",
+          "ranges"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -975,6 +988,11 @@
       "uuid": "ee654cc1-f150-4a55-a183-d91956636cb3",
       "slug": "loops",
       "name": "Loops"
+    },
+    {
+      "uuid": "b6b237eb-e175-4d6b-a633-cf62afee92c2",
+      "slug": "recursion",
+      "name": "Recursion"
     }
   ],
   "key_features": [
