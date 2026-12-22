@@ -39,6 +39,7 @@ If the argument is a *noun*, use the name `m` instead of `u`:
 ```
 
 J sees from the names in the definition what you want: with `u` or `m`, `{{ }}` defines an adverb, and not a verb.
+With `v` or `n` in it, it defines a conjunction, as in the next section.
 
 ### Conjunctions
 
@@ -77,6 +78,7 @@ Modifiers are used before verbs, and from left to right.
 ```
 
 Without the parentheses, `20 15` would be a list.
+There is no error then: J only shows a verb, and no result.
 
 ### Longer definitions
 

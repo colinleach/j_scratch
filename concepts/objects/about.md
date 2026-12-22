@@ -63,7 +63,7 @@ If you forget `cocurrent 'base'` at the end, everything that follows also belong
 
 ## Objects
 
-An object is a locale with a *number* as its name, and `conew` returns this number in a box:
+An object is a locale with a *number* as its name, and `conew` returns this number in a [box][concept-boxes], which holds a value as a single atom:
 
 ```j
    clicks=: 1 conew 'counter'
@@ -97,7 +97,7 @@ Nothing in J prevents that, so it is up to you to use only the verbs that are me
 ## Lists of objects
 
 The boxes can be joined to a list.
-A `for.` loop works well with them, because its name can be used after `__`:
+A `for.` loop, from the [Loops concept][concept-loops], works well with them, because its name can be used after `__`:
 
 ```j
 increase_all=: monad define
@@ -162,6 +162,8 @@ With `f.`, it runs in the locale of this object, and not in that of the class.
   This is the best way in most cases, and the [Power concept][concept-power] shows how to repeat it.
 - Use a global name in `base`, if there will never be more than one.
 
+[concept-boxes]: https://exercism.org/tracks/j/concepts/boxes
+[concept-loops]: https://exercism.org/tracks/j/concepts/loops
 [concept-power]: https://exercism.org/tracks/j/concepts/power
 [ref-dict-locale]: https://www.jsoftware.com/help/dictionary/dx018.htm
 [ref-learning-locales]: https://www.jsoftware.com/help/learning/24.htm

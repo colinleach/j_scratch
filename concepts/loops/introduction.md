@@ -62,10 +62,26 @@ Within the loop, use it without the period.
 
 There is a second name, which ends with `_index`.
 In this example, `price_index` is the position of the item, starting at `0`.
+Here, the first item is free, the second costs its price, the third twice its price, and so on:
+
+```j
+rising_total=: monad define
+  total=. 0
+  for_price. y do.
+    total=. total + price * price_index
+  end.
+  total
+)
+```
+
+```j
+   rising_total 10 20 5
+30
+```
 
 ## Repeating a number of times
 
-`i.` with one argument makes a list of whole numbers from `0`.
+`i.` (integers), from the [Ranges concept][concept-ranges], makes a list of whole numbers from `0`.
 With it, a `for.` loop runs a certain number of times:
 
 ```j
@@ -114,3 +130,4 @@ total_until_zero=: monad define
 `return.` leaves the whole verb, also from inside a loop.
 
 [concept-conditionals]: https://exercism.org/tracks/j/concepts/conditionals
+[concept-ranges]: https://exercism.org/tracks/j/concepts/ranges

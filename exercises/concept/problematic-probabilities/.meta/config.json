@@ -16,5 +16,6 @@
   "forked_from": [
     "julia/problematic-probabilities"
   ],
+  "icon": "die",
   "blurb": "Learn about rational numbers by checking the calculations of some researchers."
 }

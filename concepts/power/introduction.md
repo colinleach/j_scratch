@@ -16,6 +16,7 @@ The number on the right of `^:` says how often:
 ```
 
 The parentheses keep `3` and `5` apart, since `3 5` would be a list.
+Without them, there is no error: J only shows the verb `double^:3 5`, and no result.
 A name does the same, so inside a definition you often do not need them:
 
 ```j
@@ -62,7 +63,8 @@ So `^:` with a test uses the verb once, or not at all:
 
 ## Until nothing changes
 
-With `_`, which means infinity, J uses the verb until the result does not change any more:
+`_` alone, without a digit after it, means infinity.
+With it, J uses the verb until the result does not change any more:
 
 ```j
    double_if_small^:_ (3)
@@ -89,3 +91,6 @@ Here, the first number counts down, and the second one adds up all the numbers o
 
 The list is called the *state*.
 At the end, take what you need from it.
+
+With a *list* of times, such a state gives a table, with one row for each time.
+Tables come later, so use a single number of times here.

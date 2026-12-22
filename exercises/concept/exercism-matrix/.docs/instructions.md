@@ -24,7 +24,7 @@ The right half is the mirror image of the left half.
 So the noun `pixels`, which is already defined for you, holds only the left half.
 It is a string of 99 characters, with the 11 rows of 9 characters one after the other.
 
-All the tables in tasks 2 to 6 are arguments with the name `y`.
+All the tables in tasks 2 to 7 are arguments with the name `y`.
 Your verbs should work for tables of other sizes too, unless a task says something else.
 
 ## 1. Define the left half of the logo

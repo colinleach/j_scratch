@@ -78,7 +78,16 @@ So put parentheses around a verb with `&` if there is an `@:` on its *left*:
 15
 ```
 
-Without them, J would try to use `@:` with the number `1`, and `@:` needs a verb.
+Without them, J tries to use `@:` with the number `1`, but `@:` needs a verb:
+
+```j
+   total @: 1&+
+|domain error, executing conj @:
+|right argument of this modifier must be a verb
+|   total    @:1&+
+```
+
+One line with this mistake stops the whole file from loading, and then there are no test results at all.
 
 At the start of a chain, it does not need them, as in `shout`.
 If you are not sure, add them: they never do any harm.

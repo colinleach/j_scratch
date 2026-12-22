@@ -53,7 +53,7 @@ _4
 
 ## Right to left
 
-In Python and JavaScript, "not" applies only to what is next to it, and "and" comes before "or".
+In Python and JavaScript, "not" comes before "and", and "and" comes before "or".
 J has neither rule: each verb takes everything on its right.
 
 ```j
@@ -110,7 +110,7 @@ It is part of the [Comparison concept][concept-comparison].
 0
 ```
 
-With one argument, `*:`, `+:`, `*.` and `+.` are verbs for arithmetic that have nothing to do with true and false, so a forgotten left argument gives a number rather than an error.
+With one argument, `*:`, `+:`, `*.` and `+.` are verbs for arithmetic that have nothing to do with true and false, so a forgotten left argument gives a strange result rather than an error.
 
 ## Lists
 

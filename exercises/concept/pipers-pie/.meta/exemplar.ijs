@@ -1,9 +1,3 @@
-NB. y: number of the last part
-sum_of_parts=: monad define
-  if. y = 0 do. pie_part 0 return. end.
-  (pie_part y) + sum_of_parts y - 1
-)
-
 NB. y: whole number
 factorial=: monad define
   if. y = 0 do. 1 return. end.
@@ -19,6 +13,12 @@ double_factorial=: monad define
 NB. y: number of the part
 pie_part=: monad define
   (factorial y) % double_factorial 1 + 2 * y
+)
+
+NB. y: number of the last part
+sum_of_parts=: monad define
+  if. y = 0 do. pie_part 0 return. end.
+  (pie_part y) + sum_of_parts y - 1
 )
 
 NB. y: number of the last part

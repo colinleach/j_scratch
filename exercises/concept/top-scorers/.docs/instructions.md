@@ -23,7 +23,7 @@ It returns a list of numbers: how many goals each player has scored.
 ## 2. Make a tally
 
 A list of numbers is not very useful without the names.
-A *tally* is a list of two boxes: the first holds a list of boxes with the names, each of them once, and the second holds the list of their goals.
+A *tally* is a list of two boxes, and has nothing to do with the verb `#` (tally): the first holds a list of boxes with the names, each of them once, and the second holds the list of their goals.
 
 Define the monad `make_tally`.
 Its argument `y` is a list with the scorers.
@@ -46,6 +46,7 @@ Define the dyad `significant_players`, whose arguments are:
 - `y`: a list with the scorers.
 
 It returns a list of boxes with the names of the players who have scored at least `x` goals.
+If there is no such player, the list is empty.
 
 ```j
    2 significant_players 'Betty' ; 'Cedd' ; 'Betty'

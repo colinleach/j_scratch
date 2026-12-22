@@ -33,7 +33,7 @@ gic
 a magic trick
 ```
 
-`i.` finds the first position of a character, and `=` compares the characters one by one:
+`i.` (index of), from the [Filtering concept][concept-filtering], finds the first position of a character, and `=` compares the characters one by one:
 
 ```j
    word i. 'g'
@@ -50,6 +50,8 @@ To ask whether two strings are the same, use `-:` (match):
    word -: 'music hall'
 0
 ```
+
+`=` cannot do this: it gives a list, or a *length error* if the strings have different lengths.
 
 A single character in quotes, such as `'a'`, is an atom.
 Two or more characters make a list, and `''` is the empty string.

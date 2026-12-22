@@ -105,6 +105,14 @@ test_count_pixels_test_13=: monad define
 )
 
 test_count_pixels_test_14=: monad define
+  Description=: 'the totals belong to the columns, and not to the rows'
+  Task=: 5
+
+  expected=. 2 2 $ 2 1 2 0
+  assert expected -: count_pixels 2 2 $ 1 1 1 0
+)
+
+test_count_pixels_test_15=: monad define
   Description=: 'count the dots in a full table'
   Task=: 5
 
@@ -112,7 +120,7 @@ test_count_pixels_test_14=: monad define
   assert expected -: count_pixels 4 4 $ 1
 )
 
-test_sticker_wall_test_15=: monad define
+test_sticker_wall_test_16=: monad define
   Description=: 'the shape of a sticker wall'
   Task=: 6
 
@@ -120,7 +128,7 @@ test_sticker_wall_test_15=: monad define
   assert expected -: $ sticker_wall i. 11 3
 )
 
-test_sticker_wall_test_16=: monad define
+test_sticker_wall_test_17=: monad define
   Description=: 'the row between the stickers'
   Task=: 6
 
@@ -128,7 +136,7 @@ test_sticker_wall_test_16=: monad define
   assert expected -: 11 { sticker_wall 11 3 $ 0
 )
 
-test_sticker_wall_test_17=: monad define
+test_sticker_wall_test_18=: monad define
   Description=: 'the top of a sticker wall'
   Task=: 6
 
@@ -136,7 +144,7 @@ test_sticker_wall_test_17=: monad define
   assert expected -: 5 6 7 8 { sticker_wall i. 11 1
 )
 
-test_sticker_wall_test_18=: monad define
+test_sticker_wall_test_19=: monad define
   Description=: 'the bottom of a sticker wall'
   Task=: 6
 
@@ -144,7 +152,7 @@ test_sticker_wall_test_18=: monad define
   assert expected -: 17 18 19 20 { sticker_wall i. 11 1
 )
 
-test_render_test_19=: monad define
+test_render_test_20=: monad define
   Description=: 'render a small table'
   Task=: 7
 
@@ -152,7 +160,7 @@ test_render_test_19=: monad define
   assert expected -: render 3 2 $ 2 0 2 2 0 2
 )
 
-test_render_test_20=: monad define
+test_render_test_21=: monad define
   Description=: 'render dots with other values'
   Task=: 7
 
@@ -160,7 +168,7 @@ test_render_test_20=: monad define
   assert expected -: render 2 3 $ 8 1 _1 0 0.5 10
 )
 
-test_render_test_21=: monad define
+test_render_test_22=: monad define
   Description=: 'render an empty image'
   Task=: 7
 

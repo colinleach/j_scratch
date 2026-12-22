@@ -12,7 +12,17 @@ The result is `1` for true or `0` for false, as in the [Booleans concept][concep
 | `<:` | less or equal    | `4 <: 4`  | `1`    |
 | `>:` | larger or equal  | `3 >: 4`  | `0`    |
 
-`<=` and `>=` do not exist in J: the second character is a colon.
+Take care: the second character is a colon.
+`<=` and `>=` do not exist in J, but they give a wrong answer instead of an error:
+
+```j
+   3 <= 5
+0
+   3 <: 5
+1
+```
+
+Comparisons ignore the tiny errors of floating-point arithmetic, so `1100 = 1000 * 1.1` is `1`.
 
 ## Combining comparisons
 

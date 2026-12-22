@@ -60,3 +60,10 @@ There is no range of characters, but you can use a list of numbers as indexes in
    (3 + i. 4) { digits
 3456
 ```
+
+To go the other way, from a character to its index, use `i.` with two arguments:
+
+```j
+   digits i. '7'
+7
+```

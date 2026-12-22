@@ -58,7 +58,6 @@ range_size=: monad define
 ```
 
 `"` needs no space on either side.
-If a list of numbers follows, use a name or parentheses, since `"1 2 3` would take all of them as the rank.
 
 ### Verbs that already work item by item
 

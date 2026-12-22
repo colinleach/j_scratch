@@ -87,7 +87,7 @@ cathorseox
 
 ## Working with boxes
 
-Boxes are atoms, so the verbs for lists work on them: `#`, `{`, `{.`, `|.`, `,`, `#` with a mask, `/:~` and others.
+Boxes are atoms, so the verbs for lists work on them: `#`, `{`, `{.`, `|.`, `,`, `#` with a mask, `/:~` from the [Sorting concept][concept-sorting], and others.
 
 Arithmetic does not look inside:
 
@@ -111,8 +111,9 @@ Two boxes are equal if their contents match, in shape as well as in value:
 2 3
 ```
 
-Forgetting the `<` gives no error, because a character can be compared with a box.
-They are just never equal:
+If you forget the `<` with `e.` or `i.`, there is no error, because a character can be compared with a box.
+They are just never equal.
+`=` pairs the letters with the boxes, so it gives a *length error*, unless there happen to be as many letters as boxes:
 
 ```j
    'horse' e. animals
@@ -121,8 +122,8 @@ They are just never equal:
 
 ### Strings with one letter
 
-`'C'` is an atom, not a list, as the [Lists concept][concept-lists] explains.
-Verbs such as `;:` and `<;._1` always give lists, so one-letter strings may not match although they look the same:
+`'C'` is an atom, not a list, as the [Strings concept][concept-strings] explains.
+Verbs such as `;:`, and `<;._1` from the [Cutting concept][concept-cutting], always give lists, so one-letter strings may not match although they look the same:
 
 ```j
    ('C' ; 'J') = ;: 'C J'
@@ -199,6 +200,8 @@ Ann is 42
 [concept-each]: https://exercism.org/tracks/j/concepts/each
 [concept-formatting]: https://exercism.org/tracks/j/concepts/formatting
 [concept-lists]: https://exercism.org/tracks/j/concepts/lists
+[concept-sorting]: https://exercism.org/tracks/j/concepts/sorting
+[concept-strings]: https://exercism.org/tracks/j/concepts/strings
 [ref-dict-ace]: https://www.jsoftware.com/help/dictionary/dadot.htm
 [ref-dict-box]: https://www.jsoftware.com/help/dictionary/d010.htm
 [ref-dict-fetch]: https://www.jsoftware.com/help/dictionary/d523.htm

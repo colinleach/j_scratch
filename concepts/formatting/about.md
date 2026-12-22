@@ -14,14 +14,12 @@ To put a number into a [string][concept-strings], you have to format it yourself
 Room 42
    ": _1.5
 _1.5
-   $ ": i. 2 3
-2 5
 ```
 
-A table gives a table of characters.
+A table, from the [Tables concept][concept-tables], gives a table of characters.
 A string stays as it is, so using `":` on something that may be a string or a number is safe.
 
-`":` shows 6 significant digits, like the session:
+`":` shows at most 6 significant digits of a floating-point number, like the session:
 
 ```j
    ": 1234567.891
@@ -57,7 +55,8 @@ The left argument has the form `width j decimals`, written without spaces:
 ****
 ```
 
-A list on the left has a format for each column, which is the way to line up a table:
+A list on the left has a format for each column, which is the way to line up a [table][concept-tables].
+Here, `2 2 $` makes a table with two rows and two columns:
 
 ```j
    prices=: 2 2 $ 10 2.5 12 0.333
@@ -75,7 +74,8 @@ Formatted numbers use J's own sign, the underscore:
 _1.50
 ```
 
-For text that people will read, replace it with a minus sign:
+For text that people will read, replace it with a minus sign.
+`rplc`, from the standard library, replaces one text with another, and `;` is part of the [Boxes concept][concept-boxes]:
 
 ```j
    (0j2 ": _1.5) rplc '_';'-'
@@ -154,7 +154,9 @@ The answer is 42
 
 On the Exercism website, you cannot see this output, but it works in a J session on your own computer.
 
+[concept-boxes]: https://exercism.org/tracks/j/concepts/boxes
 [concept-strings]: https://exercism.org/tracks/j/concepts/strings
+[concept-tables]: https://exercism.org/tracks/j/concepts/tables
 [ref-dict-format]: https://www.jsoftware.com/help/dictionary/d602.htm
 [ref-dict-format-foreign]: https://www.jsoftware.com/help/dictionary/dx008.htm
 [ref-dict-numbers]: https://www.jsoftware.com/help/dictionary/d601.htm

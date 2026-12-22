@@ -89,7 +89,7 @@ test_remove_suffix_ness_test_11=: monad define
 )
 
 test_remove_suffix_ness_test_12=: monad define
-  Description=: 'one word that ends in ness'
+  Description=: 'only one word, with an i before the suffix'
   Task=: 4
 
   expected=. , < 'happy'

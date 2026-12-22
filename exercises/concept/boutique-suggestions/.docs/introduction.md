@@ -49,7 +49,7 @@ So this counts, for each number on the right, how many numbers on the left are s
 1 2 3
 ```
 
-To work on all the numbers of a table at once, turn it into a list with `,`:
+To work on all the numbers of a table at once, turn it into a list with `,` (ravel):
 
 ```j
    , 100 200 +/ 1 2 3
@@ -63,6 +63,8 @@ A table of `0` and `1` can choose items from another table of the same shape, if
    table=: 2 2 $ 7 8 9 5
    (, mask) # , table
 7 9 5
+   -. , mask
+0 1 0 0
 ```
 
 [concept-insert-and-scan]: https://exercism.org/tracks/j/concepts/insert-and-scan

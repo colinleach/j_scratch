@@ -59,6 +59,9 @@ CONCEPT_LINK = re.compile(r"^\[(concept-[^\]]+)\]:\s*https://exercism\.org/track
 #     "conditionals": r"\b(?:if|select)\.",
 #     "boxes": r"[<>](?![.:])",
 FEATURES = {
+    # `<` with one argument is left out, since it looks like "less than".
+    "boxes": r";(?![.])|\{::",
+    "conditionals": r"\bif\.",
     # Not the `{{` and `}}` of a direct definition.
     "lists": r"(?<!\{)\{(?!\{)|(?<!\})\}(?!\})|[,#](?![.:])",
     "booleans": r"[*+-]\.(?![.:])",
@@ -104,9 +107,8 @@ FEATURES = {
 ALLOWED = {
     ("lucas-numbers", "ranges"): "the introduction of `power` explains `i.` with one argument",
     ("coordinate-transformation", "ranges"): "the instructions explain `|.` (reverse)",
-    ("interest-is-interesting", "ranges"): "the introduction of `loops` explains `i.` with one argument",
-    ("interest-is-interesting", "filtering"): "the introduction of `loops` explains `i.` with one argument, which looks like `i.` (index of)",
-    ("tracking-turntable", "booleans"): "the introduction of `complex-numbers` explains `+.` with one argument",
+    ("blackjack", "boxes"): "the introduction of `select-case` explains `;` between values",
+    ("booking-up-for-beauty", "boxes"): "the stub gives `day_name` and `month_name` ready to use",
 }
 
 

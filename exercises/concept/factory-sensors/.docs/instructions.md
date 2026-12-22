@@ -3,6 +3,9 @@
 Elena is the new quality manager of a newspaper factory.
 She has found out that technicians do a lot of checks by hand, and she asks you to write some code that watches the machines.
 
+Some tests expect an error of a certain kind, which is named in the line above the test.
+If such a test stops at `assert 0`, your verb did not raise an error.
+
 ## 1. Check the humidity
 
 A sensor measures the humidity of the production room, in percent.

@@ -124,7 +124,7 @@ A name given with `=.` there is lost as soon as the file has been loaded, so the
 
 ## Several names at once
 
-If the part on the left of `=.` or `=:` is a string with several names, each item gets a name of its own:
+If the part on the left of `=.` or `=:` is a [string][concept-strings] with several names, each item gets a name of its own:
 
 ```j
    'width height'=: 3 4
@@ -150,11 +150,12 @@ between=: dyad define
 |   'low high'    =:1 2 3
 ```
 
-A list holds values of one kind, so this does not work for a mixture of numbers and strings.
+A list holds values of one kind, so this does not work for a mixture of numbers and [strings][concept-strings].
 For that you need boxes, from the [Boxes concept][concept-boxes], which can be unpacked in the same way.
 
 [concept-boxes]: https://exercism.org/tracks/j/concepts/boxes
 [concept-lists]: https://exercism.org/tracks/j/concepts/lists
+[concept-strings]: https://exercism.org/tracks/j/concepts/strings
 [concept-tables]: https://exercism.org/tracks/j/concepts/tables
 [ref-dict-amend]: https://www.jsoftware.com/help/dictionary/d530n.htm
 [ref-dict-indices]: https://www.jsoftware.com/help/dictionary/dicapdot.htm

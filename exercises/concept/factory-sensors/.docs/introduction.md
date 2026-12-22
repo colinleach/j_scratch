@@ -16,6 +16,7 @@ Your own verbs can do the same, and they can also deal with errors in other verb
 
 The first line says what kind of error it is.
 The last line shows the sentence, with a wide space in front of the part that could not run.
+After an error inside a verb, J may add the line `Press ENTER to inspect`, which you can ignore.
 
 These are some common kinds, with their numbers:
 

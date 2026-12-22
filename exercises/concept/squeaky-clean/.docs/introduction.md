@@ -73,4 +73,14 @@ heooo
 
 Here `3` is added to the code of each `l`, and `0` to all the others.
 
+To change the character *after* each match, move the list of `0` and `1` one place to the right.
+Add a `0` in front, and leave out the last item:
+
+```j
+   0 , 1 0 0 1
+0 1 0 0 1
+   }: 0 , 1 0 0 1
+0 1 0 0
+```
+
 [concept-ranges]: https://exercism.org/tracks/j/concepts/ranges

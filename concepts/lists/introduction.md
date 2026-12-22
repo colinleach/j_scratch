@@ -40,6 +40,13 @@ A negative index counts from the end, so `_1` is the last item:
 9
 ```
 
+With a list of indexes, `{` picks several items, in the order of the indexes:
+
+```j
+   3 0 { queue
+9 12
+```
+
 An index outside the list is an *index error*.
 
 ## The two ends of a list
@@ -55,7 +62,8 @@ Four verbs with one argument work on the ends of a list:
 
 The `.` or `:` is part of the verb's name, so there is no space before it.
 
-With a number on the left, `{.` and `}.` are two other verbs.
+In J, one symbol can stand for one verb with one argument, and for another with two.
+With a number on the left, `{.` and `}.` do something else:
 `{.` (take) keeps that many items from the start, and `}.` (drop) leaves out that many:
 
 ```j
@@ -103,7 +111,20 @@ Each returns a new value, and the old list stays as it was:
 ## Short lists
 
 `7` is an atom, so a list with only one item needs another way to write it: `, 7`, with nothing on the left of the `,`.
-Both are shown as `7`, but they are not the same value, and the tests can tell them apart.
+Both are shown as `7`, but they are not the same value, and the tests can tell them apart:
+
+```j
+   , 7
+7
+```
+
+`{. 7 8` is an atom, but `1 {. 7 8` is a list with one item.
 
 A list can also be empty.
 It is written as two quotes, `''`, and J shows it as a blank line.
+It has no items:
+
+```j
+   # ''
+0
+```

@@ -3,7 +3,8 @@
 ## Each
 
 A verb does not look inside a box by itself.
-Turning a list of boxes around gives the boxes in another order, but the words in them stay the same:
+`|.` (reverse) puts the items of a list in the opposite order.
+Turning a list of boxes around with it gives the boxes in another order, but the words in them stay the same:
 
 ```j
    animals=: 'cat' ; 'horse' ; 'ox'
@@ -13,7 +14,7 @@ Turning a list of boxes around gives the boxes in another order, but the words i
 └──┴─────┴───┘
 ```
 
-### Each
+### Every box, one at a time
 
 With `&.>` after a verb, J does three things for each box: it opens the box, uses the verb on the content, and puts the result into a box again.
 
@@ -25,7 +26,7 @@ With `&.>` after a verb, J does three things for each box: it opens the box, use
 ```
 
 The standard library has the name `each` for `&.>`.
-It needs spaces around it:
+Since it is a name, it needs a space between it and another name:
 
 ```j
    |. each animals
@@ -68,6 +69,16 @@ A single box is used for all of them:
 └────┴──────┴───┘
 ```
 
+If you forget the box, J uses the letters one by one.
+That is a *length error*, or a wrong answer without an error if there happen to be as many letters as boxes:
+
+```j
+   'un' ,&.> 'happy' ; 'kind'
+┌──────┬─────┐
+│uhappy│nkind│
+└──────┴─────┘
+```
+
 Numbers do not need a box.
 Here, one item is dropped from the end of each word:
 
@@ -76,6 +87,15 @@ Here, one item is dropped from the end of each word:
 ┌──┬────┬─┐
 │ca│hors│o│
 └──┴────┴─┘
+```
+
+With a list of numbers, there is one for each box:
+
+```j
+   1 2 1 }.&.> animals
+┌──┬───┬─┐
+│at│rse│x│
+└──┴───┴─┘
 ```
 
 ### Your own verbs

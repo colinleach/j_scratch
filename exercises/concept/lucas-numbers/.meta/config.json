@@ -16,5 +16,6 @@
   "forked_from": [
     "elixir/lucas-numbers"
   ],
+  "icon": "fibonacci-iterator",
   "blurb": "Learn about power by calculating a sequence of numbers."
 }

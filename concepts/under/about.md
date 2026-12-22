@@ -72,8 +72,8 @@ An inverse may also give a different value, if several arguments have the same r
 [`f&.g y`][ref-dict-under] is the same as `g^:_1 f g y`:
 
 ```j
-   to_minutes=: 60&*
-   (15&+)&.to_minutes 1.5
+   hours_to_minutes=: 60&*
+   (15&+)&.hours_to_minutes 1.5
 1.75
    |.&.": 1234
 4321

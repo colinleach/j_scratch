@@ -78,7 +78,7 @@ In J, it is always the same at the beginning of a session.
 So a program gives the same results in every run, unless you change it.
 
 `9!:0 ''` shows how the generator was started, and `9!:1` sets another seed.
-Here, `z` only keeps the empty result from being shown:
+Here, `z` only keeps the empty result from being shown, and `]` separates the two numbers, since `1 42` would be a list:
 
 ```j
    z=: 9!:1 ] 42

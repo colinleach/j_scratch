@@ -11,14 +11,15 @@ To run the tests, follow these steps:
 Alternatively, you can run the tests with a single command:
 
 ```shell
-jconsole -js "load 'hello-world.ijs'" "echo unittest 'test.ijs'" "exit 0"
+jconsole -js "load 'hello-world.ijs'" "load 'general/unittest'" "echo unittest 'test.ijs'" "exit 0"
 ```
 
 ## Skipped tests
 
-At first, only the initial test will be enabled.
+In concept exercises, all the tests are enabled.
+In practice exercises, only the initial test is enabled at first.
 This approach encourages you to solve the exercise step by step.
-Each test includes a noun above its definition, with a name ending in `_ignore`.
+Each test there includes a noun above its definition, with a name ending in `_ignore`.
 To run the test, change its value to 0.
 
 ### Example

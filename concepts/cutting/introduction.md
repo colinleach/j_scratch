@@ -42,7 +42,15 @@ This is the right one for text in which every part *ends* with the separator, su
 ```
 
 The standard library has the name `LF` for the line feed, the character at the end of each line.
-`<;._2 text` gives the lines of a text in boxes, if the last line ends with `LF` too.
+`<;._2` gives the lines of a text in boxes, if the last line ends with `LF` too:
+
+```j
+   text=: 'one' , LF , 'two' , LF
+   <;._2 text
+┌───┬───┐
+│one│two│
+└───┴───┘
+```
 
 ## Other verbs
 

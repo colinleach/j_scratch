@@ -1,11 +1,11 @@
 # About
 
-Many questions about a list are really questions about neighbours: how much did a value change, is it higher than the one before, what is the average of the last few?
+Many questions about a list are really questions about neighbors: how much did a value change, is it higher than the one before, what is the average of the last few?
 In J, the adverb `\` answers them without a loop.
 
 ## Infix
 
-With a number on the left, [`\` (infix)][ref-dict-infix] uses a verb on every group of neighbours of that length:
+With a number on the left, [`\` (infix)][ref-dict-infix] uses a verb on every group of neighbors of that length:
 
 ```j
    prices=: 5 8 6 9 7
@@ -29,7 +29,7 @@ If the list is too short for even one window, the result is empty:
 
 With only one argument, `+/\ y` is prefix, from the [Insert and Scan concept][concept-insert-and-scan], where the groups grow.
 
-## Neighbours
+## Neighbors
 
 `2 -/\ y` gives the earlier item minus the later one, since `-/ 5 8` is `5 - 8`.
 Usually you want it the other way round.
@@ -44,18 +44,19 @@ _3 2 _3 2
 3 _2 3 _2
 ```
 
-Comparing neighbours answers questions about the whole list:
+Comparing neighbors answers questions about the whole list:
 
 ```j
    *./ 2 <:/\ prices
 0
    +/ 2 </\ prices
 2
-   1 1 2 2 2 5 {~ I. 1 , 2 ~:/\ 1 1 2 2 2 5
+   list=: 1 1 2 2 2 5
+   (1 , 2 ~:/\ list) # list
 1 2 5
 ```
 
-The first one asks whether the list is sorted, the second counts how often the price went up, and the third keeps only the first of equal neighbours.
+The first one asks whether the list is sorted, the second counts how often the price went up, and the third keeps only the first of equal neighbors.
 
 ## Moving averages
 
@@ -117,7 +118,7 @@ These are the totals of the list with one item left out each time.
 
 ## Tables
 
-On a table, the windows are groups of neighbouring *rows*:
+On a table, the windows are groups of neighboring *rows*:
 
 ```j
    2 +/\ i. 3 4

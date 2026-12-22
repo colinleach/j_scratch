@@ -85,8 +85,8 @@ test_then_test_11=: monad define
   Description=: 'three steps'
   Task=: 4
 
-  expected=. _5 _9
-  assert expected -: ((1&+) then - then -:) 9 17
+  expected=. 23 39
+  assert expected -: ((1&+) then (2&*) then (3&+)) 9 17
 )
 
 test_on_swapped_test_12=: monad define

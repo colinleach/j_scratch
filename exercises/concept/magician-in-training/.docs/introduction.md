@@ -22,7 +22,7 @@ The index can also be negative, to count from the end:
 ```
 
 Keep the parentheses around the index and the `}`.
-Without them, J would read `100 2` as a list.
+Without them, J would read `100 2` as a list, and you would get a *rank error*.
 
 Like other verbs, amend does not change the original list:
 
@@ -44,38 +44,20 @@ With a list of values too, the first value goes to the first index, and so on:
 ```
 
 The index can be calculated.
+If the index is in parentheses itself, the `}` can stand outside them.
 Here, every number below 10 becomes 10, with the help of `I.` from the [Filtering concept][concept-filtering]:
 
 ```j
-   10 ((I. queue < 10)}) queue
+   10 (I. queue < 10)} queue
 12 10 30 10
 ```
-
-### Local names
-
-A definition can have several lines.
-`=.` gives a name to a value inside a definition, and the name is forgotten when the verb has finished:
-
-```j
-range_size=: monad define
-  largest=. >./ y
-  smallest=. <./ y
-  largest - smallest
-)
-```
-
-```j
-   range_size queue
-23
-```
-
-Use `=.` inside definitions, and `=:` outside them.
 
 ### More than two arguments
 
 A verb has at most two arguments, `x` and `y`.
 To pass more values, put them into a list.
-Several names in quotes, separated by spaces, then give each item its own name:
+`=.`, from the [Basics concept][concept-basics], can then give each item its own local name.
+Write the names in quotes, separated by spaces:
 
 ```j
 between=: dyad define
@@ -91,5 +73,6 @@ between=: dyad define
 
 The number of names has to be the same as the number of items.
 
+[concept-basics]: https://exercism.org/tracks/j/concepts/basics
 [concept-filtering]: https://exercism.org/tracks/j/concepts/filtering
 [concept-lists]: https://exercism.org/tracks/j/concepts/lists

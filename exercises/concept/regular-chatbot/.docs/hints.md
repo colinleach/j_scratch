@@ -5,12 +5,14 @@
 - The [Regular Expressions concept][concept-regular-expressions] has a table of patterns, and shows the verbs that use them.
 - At [regex101][web-regex101], you can try a pattern, and see what each part of it means.
 - Keep the line with `require 'regex'` at the top of your solution.
+- If there are no test results at all, one of your patterns probably has a mistake.
+  Try each pattern in a J session, which shows the place of the mistake.
 
 ## 1. Recognize a command
 
 - One sign stands for the beginning of the text.
 - The end of a word has a sign of its own.
-- The beginning of a pattern can say that uppercase and lowercase letters are the same.
+- The beginning of a pattern can say that capital and small letters are the same.
 
 ## 2. Remove the emojis
 

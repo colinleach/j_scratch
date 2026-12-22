@@ -53,7 +53,7 @@ If you enter the name of a train, J shows the train again.
 ```
 
 This is a *foreign*, one of the services that J offers under a number.
-Its argument is the name, as a string in a box.
+Its argument is the name, as a string in a box, from the [Boxes concept][concept-boxes].
 
 ## The arguments themselves
 
@@ -67,14 +67,12 @@ With two arguments, they return one of them, and with one argument, both return 
 abccba
 ```
 
-Together with `~`, a hook can swap its parts, which saves the `]`:
+A hook often saves the `]`:
 
 ```j
    (] % +/) 1 2 5
 0.125 0.25 0.625
    (% +/) 1 2 5
-0.125 0.25 0.625
-   (+/ %~ ]) 1 2 5
 0.125 0.25 0.625
 ```
 
@@ -156,7 +154,6 @@ So `(+/ % #)\` needs its parentheses, to make moving averages as in the [Infixes
 | `% +/`        | the share of each item in the total           |
 | `-: \|.`      | is it a palindrome?                           |
 | `= <.`        | is it a whole number?                         |
-| `~. ; #/.~`   | the different items, and how often they occur |
 
 ```j
    (-: |.) 'level'
@@ -174,6 +171,7 @@ If you have to count verbs to understand one, give names to the parts, or use an
 - if there are several `[`, `]` and `@:` in one line;
 - if the reader is new to J.
 
+[concept-boxes]: https://exercism.org/tracks/j/concepts/boxes
 [concept-infixes]: https://exercism.org/tracks/j/concepts/infixes
 [ref-dict-cap]: https://www.jsoftware.com/help/dictionary/d502.htm
 [ref-dict-trains]: https://www.jsoftware.com/help/dictionary/dictf.htm

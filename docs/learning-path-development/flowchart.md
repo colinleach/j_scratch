@@ -109,10 +109,11 @@ strings -->|select-case| select-case["blackjack"]
 style select-case fill:#0f0
 
 conditionals -->|loops| loops["interest-is-interesting"]
+ranges -->|loops| loops["interest-is-interesting"]
 style loops fill:#0f0
 
 conditionals -->|recursion| recursion["pipers-pie"]
-ranges -->|recursion| recursion["pipers-pie"]
+insert-and-scan -->|recursion| recursion["pipers-pie"]
 style recursion fill:#0f0
 
 conditionals -->|errors| errors["factory-sensors"]
@@ -126,7 +127,7 @@ style objects fill:#0f0
 insert-and-scan -->|rational-numbers| rational-numbers["problematic-probabilities"]
 style rational-numbers fill:#0f0
 
-numbers -->|complex-numbers| complex-numbers["tracking-turntable"]
+comparison -->|complex-numbers| complex-numbers["tracking-turntable"]
 style complex-numbers fill:#0f0
 
 comparison -->|bitwise-operations| bitwise-operations["secrets"]

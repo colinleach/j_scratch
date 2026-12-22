@@ -47,7 +47,8 @@ With `0` as the width, the string is just as long as it needs to be:
 ## Filling up with zeros
 
 J has no format for this, but the verbs for [lists][concept-lists] can do it.
-Put enough zeros in front, and take the characters that you need from the end:
+Put enough zeros in front, and take the characters that you need from the end.
+With a negative number on the left, `{.` (take) takes items from the end:
 
 ```j
    '0000' , ": 42
@@ -58,7 +59,7 @@ Put enough zeros in front, and take the characters that you need from the end:
 
 ## Strings to numbers
 
-`".` with a left argument reads numbers from a string.
+`".` (numbers) with a left argument reads numbers from a string.
 The left argument is the value to use for anything that is not a number:
 
 ```j

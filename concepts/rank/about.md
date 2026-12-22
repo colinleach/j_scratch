@@ -115,6 +115,8 @@ And here every atom goes with the whole list:
 9 1 2 3
 ```
 
+The parentheses keep the list away from the rank, since `"0 1 1 2 3` would take all the numbers as the rank.
+
 A single number after `"` counts for both sides.
 `"0` is useful with [outer products][concept-outer-product], to make your own verb work on single numbers.
 

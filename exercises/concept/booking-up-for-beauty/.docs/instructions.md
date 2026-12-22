@@ -10,6 +10,8 @@ The stub has two verbs that are ready to use:
 - `day_name` returns the name of a day of the week, from `0` for Sunday to `6` for Saturday;
 - `month_name` returns the name of a month, from `1` for January to `12` for December.
 
+You do not need to understand how they work.
+
 ## 1. Read an appointment
 
 The customers write the date in the way that is usual in the United States, with the month first.

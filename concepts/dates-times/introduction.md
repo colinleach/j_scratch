@@ -77,3 +77,4 @@ This is a Friday.
 
 All these verbs need a date with exactly three numbers.
 If there is a time as well, take the first three with `{.`.
+Otherwise, you get a *length error*.

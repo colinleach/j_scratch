@@ -1,7 +1,8 @@
 # About
 
 A date is a list of three numbers, and with a time, it is a list of six.
-They go from the largest unit to the smallest, so that a list of dates can be sorted without any changes.
+They go from the largest unit to the smallest, so that a [table][concept-tables] of dates can be [sorted][concept-sorting] without any changes.
+Here, `3 3 $` makes a table with three rows, and `/:~` sorts them:
 
 ```j
    require 'dates'
@@ -26,6 +27,7 @@ With a string as the argument, it fills in the current time.
 ## Day numbers
 
 `todayno` counts the days from January 1, 1800, which has the number 0.
+Earlier dates also get the number 0, without an error, so the verbs in this concept are wrong for them.
 It works for a whole table of dates as well:
 
 ```j
@@ -58,8 +60,8 @@ The length of every month and the leap years are taken into account:
 0
 ```
 
-`getdate` ignores the order if only one order is possible, so `getdate '07/25/2026'` is also July 25.
-That is convenient, but it can hide a mistake: `07/08/2026` is read without an error too, but as another day.
+With the wrong order, `getdate '07/25/2026'` gives an empty list, because there is no month 25.
+But `07/08/2026` is read without an error, as another day.
 
 ## Checking a date
 
@@ -97,7 +99,7 @@ Use it to calculate with times, as `todayno` does for dates:
 1.5
 ```
 
-It counts every month as 30 days, so the result is not exact.
+It counts every month as a twelfth of a year, and every other day as 1/365, so the result is not exact.
 
 ## Showing a date
 
@@ -138,5 +140,7 @@ The script knows nothing about time zones or daylight saving time.
 Keep times in UTC if they come from different places.
 
 [concept-formatting]: https://exercism.org/tracks/j/concepts/formatting
+[concept-sorting]: https://exercism.org/tracks/j/concepts/sorting
+[concept-tables]: https://exercism.org/tracks/j/concepts/tables
 [ref-dict-time]: https://www.jsoftware.com/help/dictionary/dx006.htm
 [wiki-iso]: https://en.wikipedia.org/wiki/ISO_8601

@@ -8,7 +8,7 @@
 ## 1. Add a prefix
 
 - The prefix is the same for all the words, so it needs to be in a single box.
-- [Under][ref-dict-under] together with open does the rest.
+- [`&.>`][ref-dict-under] works with two arguments as well: see the [Each concept][concept-each].
 
 ## 2. Count the letters
 

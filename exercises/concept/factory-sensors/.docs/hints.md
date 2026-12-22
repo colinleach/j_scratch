@@ -14,7 +14,9 @@
 ## 2. Check the temperature
 
 - Look for the broken sensor first.
-  How many items does an empty list have?
+  A comparison with an empty list gives an empty list, and `if.` treats that as true.
+- How many items does an empty list have?
+  The tally of a single number is `1`.
 - Each of the two errors has its own number.
 
 ## 3. Report the humidity

@@ -80,7 +80,8 @@ If a root is there more than once, it is repeated:
 └─┴─────┘
 ```
 
-The roots are usually not exact, so do not compare them with `=` if they could be `0`.
+The roots are usually not exact.
+`=` allows a tiny difference, but not when one side is `0`, so a root that should be `0` may not be equal to it.
 
 ## Derivatives and integrals
 
@@ -116,7 +117,8 @@ To multiply them, multiply all the pairs of coefficients, and add up those that 
 1 3 5 3
 ```
 
-Here, `+//.` adds up each diagonal, and the result is `1 + 3x + 5x² + 3x³`.
+Here, `/.` with one argument is *oblique*, which uses a verb on each diagonal; with two arguments, it is another verb, key.
+So `+//.` adds up each diagonal, and the result is `1 + 3x + 5x² + 3x³`.
 The table comes from the [Outer Product concept][concept-outer-product].
 
 ## Fitting a curve

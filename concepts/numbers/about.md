@@ -71,7 +71,8 @@ The conjugate meaning of `+` matters only for complex numbers, and not-and belon
 ## Division and remainder
 
 `%` always divides exactly, as `/` does in Python and JavaScript.
-In C and Java, `7 / 2` is `3`; in J, use `<.` for that:
+In C and Java, `7 / 2` is `3`; in J, use `<.` for that.
+For negative numbers, `<.` rounds down, while C and Java round towards zero:
 
 ```j
    7 % 2

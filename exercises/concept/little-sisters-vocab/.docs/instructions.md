@@ -71,6 +71,7 @@ Define the dyad `make_verb`, whose arguments are:
 - `x`: the index of an adjective in the sentence, which may be negative to count from the end;
 - `y`: a string with a sentence.
   It has only letters and spaces, and a period at the end.
+  The period is not part of the last word.
 
 It returns a string, without a box: the adjective, with `en` at the end.
 

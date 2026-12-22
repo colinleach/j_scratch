@@ -17,6 +17,7 @@
 ## 3. Generate the sequence
 
 - This time, the state can be the whole list so far.
+- Do not use a list of times here, but a single number.
 - Write a verb that adds one number at the end of a list, and [repeat][ref-dict-power] it.
 - Think about the smallest arguments: how many numbers are there before the first step?
 

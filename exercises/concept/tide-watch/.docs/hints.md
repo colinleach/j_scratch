@@ -2,7 +2,7 @@
 
 ## General
 
-- The [Infixes concept][concept-infixes] shows how to use a verb on every group of neighbours.
+- The [Infixes concept][concept-infixes] shows how to use a verb on every group of neighbors.
 - Use `]\` with a number on the left to look at the groups.
 
 ## 1. Find the changes
@@ -12,7 +12,7 @@
 
 ## 2. See when the water rises
 
-- A comparison between two neighbours is enough.
+- A comparison between two neighbors is enough.
 
 ## 3. Smooth the readings
 

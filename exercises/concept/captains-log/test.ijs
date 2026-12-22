@@ -1,5 +1,10 @@
 load 'captains-log.ijs'
 
+NB. How far is each number from the nearest whole number?
+from_whole=: monad define
+  | y - <. 0.5 + y
+)
+
 test_random_planet_test_01=: monad define
   Description=: 'a planet is a single character'
   Task=: 1
@@ -60,7 +65,7 @@ test_random_stardate_test_07=: monad define
 
   results=. {{ random_stardate '' }}"0 i. 1000
   assert 990 < # ~. results
-  assert 900 < +/ 0.001 < | (- <.@(0.5&+)) 10 * results
+  assert 900 < +/ 0.001 < from_whole 10 * results
 )
 
 test_rounded_stardate_test_08=: monad define
@@ -68,7 +73,7 @@ test_rounded_stardate_test_08=: monad define
   Task=: 4
 
   results=. {{ rounded_stardate '' }}"0 i. 1000
-  assert *./ 1e_6 > | (- <.@(0.5&+)) 10 * results
+  assert *./ 1e_6 > from_whole 10 * results
   assert 800 < # ~. results
 )
 
@@ -103,7 +108,6 @@ test_pick_starships_test_12=: monad define
   Description=: 'no starship comes twice'
   Task=: 5
 
-  ships=. 5011 1228 7039 3978 1476
   assert *./ {{ 4 = # ~. 4 pick_starships 5011 1228 7039 3978 1476 }}"0 i. 1000
 )
 

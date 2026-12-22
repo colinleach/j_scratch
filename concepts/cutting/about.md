@@ -59,7 +59,7 @@ Two separators next to each other have an empty part between them:
 ```
 
 That is right for a table of data, where a field may be empty.
-For words with several spaces between them, remove the empty parts, or remove the extra spaces first with `deb`:
+For words with several spaces between them, remove the empty parts, or remove the extra spaces first with `deb`, from the [Strings concept][concept-strings]:
 
 ```j
    <;._1 ' ' , deb '  the   quick fox '
@@ -81,10 +81,11 @@ A text file usually has a line feed, `LF`, after every line, so `<;._2` cuts it 
 ```
 
 Files from Windows have `CR` before each `LF`.
-`text -. CR` removes these.
+`text -. CR` removes these, with `-.` (less) from the [Sets concept][concept-sets].
 
 If the verb returns lists, the results are the rows of a table, filled up where necessary.
-`];._2` is a common way to write a table of characters in a script:
+`];._2` is a common way to write a table of characters in a script.
+`]` returns its argument unchanged, so each part becomes a row:
 
 ```j
    ];._2 '3 1 4,2 7 1,'
@@ -176,4 +177,6 @@ red-green-blue
 
 [concept-each]: https://exercism.org/tracks/j/concepts/each
 [concept-formatting]: https://exercism.org/tracks/j/concepts/formatting
+[concept-sets]: https://exercism.org/tracks/j/concepts/sets
+[concept-strings]: https://exercism.org/tracks/j/concepts/strings
 [ref-dict-cut]: https://www.jsoftware.com/help/dictionary/d331.htm

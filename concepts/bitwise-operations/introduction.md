@@ -26,7 +26,7 @@ For a fixed number of bits, put a `2` for each of them on the left:
 
 ## Combining two numbers
 
-`b.` with a number on its left makes a verb that compares two numbers bit by bit:
+`b.` with a number on its left makes a verb that combines two numbers bit by bit:
 
 | Verb    | Name           | A bit of the result is `1` if        |
 | ------- | -------------- | ------------------------------------ |
@@ -51,16 +51,17 @@ These numbers are hard to remember, so give the verbs a name:
 Write the numbers under each other to see why:
 
 ```text
-12        1 1 0 0
-10        1 0 1 0
-and       1 0 0 0
-or        1 1 1 0
-exclusive 0 1 1 0
+12           1 1 0 0
+10           1 0 1 0
+and          1 0 0 0
+or           1 1 1 0
+exclusive or 0 1 1 0
 ```
 
 Without a name, the verb needs parentheses, as in `12 (17 b.) 10`.
 
-The second number is often called a *mask*, because it chooses the bits that something happens to.
+One of the two numbers is often called a *mask*, because it chooses the bits that something happens to.
+The order of the arguments does not matter for these three verbs.
 
 ## Turning all the bits around
 
@@ -94,6 +95,16 @@ The number of places is on the left: positive numbers move the bits to the left,
    _1 shift 5
 2
 ```
+
+If the number of places has a name, change its sign with `-`, as in the [Numbers concept][concept-numbers]:
+
+```j
+   places=: 2
+   (- places) shift 20
+5
+```
+
+The `_` belongs only to a written number: `_places` is an *ill-formed number*, and stops the whole file from loading.
 
 The new places are filled with `0`, and bits that fall off at the end are lost.
 

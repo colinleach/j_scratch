@@ -108,7 +108,7 @@ test_delete_tracks_test_14=: monad define
   Description=: 'delete every track'
   Task=: 4
 
-  expected=. 0 $ a:
+  expected=. ''
   assert expected -: ('Andromeda - Weyes Blood' ; 'Tired - Adele') delete_tracks 'Tired - Adele' ; 'Andromeda - Weyes Blood'
 )
 
@@ -132,7 +132,7 @@ test_common_tracks_test_17=: monad define
   Description=: 'no common tracks'
   Task=: 5
 
-  expected=. 0 $ a:
+  expected=. ''
   assert expected -: ('Karma - Taylor Swift' ; 'Tired - Adele') common_tracks 'Selma - Bijelo Dugme' ; 'Andromeda - Weyes Blood'
 )
 
@@ -164,7 +164,7 @@ test_tracks_to_swap_test_21=: monad define
   Description=: 'nothing to swap'
   Task=: 6
 
-  expected=. 0 $ a:
+  expected=. ''
   assert expected -: ('Karma - Taylor Swift' ; 'Tired - Adele') tracks_to_swap 'Tired - Adele' ; 'Karma - Taylor Swift'
 )
 

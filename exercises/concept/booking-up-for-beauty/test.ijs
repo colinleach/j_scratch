@@ -160,7 +160,15 @@ test_postpone_test_20=: monad define
   assert expected -: 0 postpone 2023 3 29 15 0
 )
 
-test_describe_test_21=: monad define
+test_postpone_test_21=: monad define
+  Description=: 'a negative number of days'
+  Task=: 5
+
+  expected=. 2023 2 28 9 30
+  assert expected -: _1 postpone 2023 3 1 9 30
+)
+
+test_describe_test_22=: monad define
   Description=: 'zeros in the time'
   Task=: 6
 
@@ -168,7 +176,7 @@ test_describe_test_21=: monad define
   assert expected -: describe 2023 3 29 9 5
 )
 
-test_describe_test_22=: monad define
+test_describe_test_23=: monad define
   Description=: 'two digits in the time'
   Task=: 6
 
@@ -176,7 +184,7 @@ test_describe_test_22=: monad define
   assert expected -: describe 2024 2 29 15 30
 )
 
-test_describe_test_23=: monad define
+test_describe_test_24=: monad define
   Description=: 'the first day of a year'
   Task=: 6
 
@@ -184,7 +192,7 @@ test_describe_test_23=: monad define
   assert expected -: describe 2000 1 1 0 0
 )
 
-test_anniversary_test_24=: monad define
+test_anniversary_test_25=: monad define
   Description=: 'the anniversary in this year'
   Task=: 7
 

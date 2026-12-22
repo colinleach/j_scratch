@@ -40,7 +40,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 ### `basics` ✅
 
 - **Prerequisites**: None
-- **Teaches**: Naming values with `=:`, `+`, `-` and `*`, evaluation from right to left without precedence, nouns and verbs, defining a verb with `monad define` or `dyad define` ended by `)`, `{{ }}` as the short form, `y` and `x`, a monad as a verb with one argument and a dyad as a verb with two, `NB.` comments, and `snake_case` names.
+- **Teaches**: Naming values with `=:`, `+`, `-` and `*`, evaluation from right to left without precedence, nouns and verbs, defining a verb with `monad define` or `dyad define` ended by `)`, `{{ }}` as the short form, `=.` for local names, `y` and `x`, a monad as a verb with one argument and a dyad as a verb with two, `NB.` comments, and `snake_case` names.
   It also says what `13!:8` in the stub means: only that the verb is not written yet.
 - **Concept Exercise**: *Lasagna* (`lasagna`, existing story, from `julia/lasagna`): compute preparation, remaining and total cooking times with simple verbs.
 - **Note**: The expected oven time is a noun, whose stub is a wrong placeholder value.
@@ -49,9 +49,9 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 ### `lists` ✅
 
 - **Prerequisites**: `basics`
-- **Teaches**: List literals such as `1 2 3`, an atom against a list, `#` (tally), `{` (from) with indexes that start at 0 and negative ones that count from the end, `{.` and `}.` (head and behead; take and drop), `{:` and `}:` (tail and curtail), and `,` (append).
+- **Teaches**: List literals such as `1 2 3`, an atom against a list, `#` (tally), `{` (from) with indexes that start at 0 and negative ones that count from the end, a list of indexes, `{.` and `}.` (head and behead; take and drop), `{:` and `}:` (tail and curtail), and `,` (append).
   Also `, 7` (ravel) for a list of one item and `''` for an empty one, which the tests use.
-  `about.md` also covers the index error, a list of indexes, and overtaking.
+  `about.md` also covers the index error and overtaking.
 - **Concept Exercise**: *Elyse's Enchantments* (`elyses-enchantments`, existing story, from `r/elyses-enchantments`): look up, add and remove cards in a stack.
 - **Note**: Exchanging a card is left out: it needs `amend`.
   Removing the card at a given position is built from take, drop and append.
@@ -68,8 +68,8 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 ### `numbers` ✅
 
 - **Prerequisites**: `lists`
-- **Teaches**: Integers and floating-point numbers, `_3` for a negative number, `%` (divide), `|` (residue) with the divisor on the left, `<.` (floor) and `>.` (ceiling), `^` (power), `_` for infinity, and arithmetic on whole lists: list with atom, and list with list of the same length.
-  `about.md` also covers monadic `-`, `%`, `|` and `*:`, the length error, division by zero, overflow into floating point, and six-digit display.
+- **Teaches**: Integers and floating-point numbers, `_3` for a negative number, `-` with one argument (negate), `%` (divide), `|` (residue) with the divisor on the left, `<.` (floor) and `>.` (ceiling), `^` (power), `_` for infinity, and arithmetic on whole lists: list with atom, and list with list of the same length.
+  `about.md` also covers monadic `%`, `|` and `*:`, the length error, division by zero, overflow into floating point, and six-digit display.
 - **Concept Exercise**: *Currency Exchange* (`currency-exchange`, existing story, from `julia/currency-exchange`): work out exchanged values, numbers of bills and leftovers.
 - **Note**: The last Julia task, with four arguments, is split into `add_fee` and `plan_trip`, which works on two lists.
 
@@ -116,7 +116,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 ### `amend` ✅
 
 - **Prerequisites**: `filtering`
-- **Teaches**: `}` (amend) as in `9 (1}) list`, amending several positions at once, the original list being unchanged, `=.` for local names, and unpacking a list of arguments with `'position card'=. x`.
+- **Teaches**: `}` (amend) as in `9 (1}) list`, amending several positions at once, the original list being unchanged, and unpacking a list of arguments with `'position card'=. x`.
   `about.md` also covers in-place amendment, `list=: ...`, and amending with a mask.
 - **Concept Exercise**: *Magician in Training* (`magician-in-training`, existing story, from `elm/magician-in-training`): change, add and remove cards in a deck.
 - **Note**: This is where students first pack several arguments into one: `x` holds the position and the new card.
@@ -133,7 +133,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 ### `tables` ✅
 
 - **Prerequisites**: `ranges`
-- **Teaches**: `$` (shape and reshape), tables of numbers and of characters, `i. 2 3`, `|:` (transpose), `,.` (stitch), `,` for adding rows, `|.` on rows, `+/` adding down the columns, and `{` for a row.
+- **Teaches**: `$` (shape and reshape), tables of numbers and of characters, `i. 2 3`, `|:` (transpose), `,.` (stitch), `,` for adding rows, `|.` on rows, `+/` adding down the columns, `{` for a row, how a list and a table combine, and `,` (ravel).
   `about.md` also covers `,:` (laminate), arrays of three or more dimensions, and tables padding short rows.
 - **Concept Exercise**: *Exercism Matrix* (`exercism-matrix`, existing story, from `julia/exercism-matrix`): build, transform and draw a pixel logo.
 - **Note**: Drawing the logo indexes a two-character string with the table.
@@ -145,7 +145,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: `/` with two arguments (table), as in `1 2 */ 3 4`, with `+`, `=` and `<:`, reading the shape of the result, and counting or totalling over the table.
   `about.md` also covers `/~` for a table of a list with itself, and why `,/` and verbs of your own need `"0`.
 - **Concept Exercise**: *Boutique Suggestions* (`boutique-suggestions`, existing story, from `julia/boutique-suggestions`): price every combination of tops and bottoms, and find the affordable ones.
-- **Note**: The Julia version uses dictionaries; here the clothes are lists of prices and of colours as single characters.
+- **Note**: The Julia version uses dictionaries; here the clothes are lists of prices and of colors as single characters.
 
 ### `rank` ✅
 
@@ -275,10 +275,10 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 ### `conditionals` ✅
 
 - **Prerequisites**: `comparison`
-- **Teaches**: `if.`, `do.`, `else.`, `elseif.` and `end.`, the last sentence run giving the result, only the first atom of the test counting, an empty test being true, `=.` for local names, and `return.`.
+- **Teaches**: `if.`, `do.`, `else.`, `elseif.` and `end.`, the last sentence run giving the result, only the first atom of the test counting, an empty test being true, changing a local name, and `return.`.
   `about.md` also covers `*.` not short-circuiting where nested `if.`s do, `if.` with lists, and the choice by arithmetic or indexing that J programmers often prefer.
 - **Concept Exercise**: *Cars, Assemble!* (`cars-assemble`, existing story, from `julia/cars-assemble`): compute success rates and production by speed band.
-- **Note**: `=.` is also taught in `amend`, which is on another branch.
+- **Note**: `=.` itself is taught in `basics`.
 
 ### `select-case` ✅
 
@@ -290,7 +290,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 
 ### `loops` ✅
 
-- **Prerequisites**: `conditionals`
+- **Prerequisites**: `conditionals`, `ranges`
 - **Teaches**: `while.`, `for.`, `for_name.` with its index, `break.` and `continue.`, and updating a local name.
   `about.md` also covers `whilst.`, and which whole-array form replaces each common loop.
 - **Concept Exercise**: *Interest is Interesting* (`interest-is-interesting`, existing story, from `csharp/interest-is-interesting`): compute interest, and the years needed to reach a balance.
@@ -299,7 +299,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 
 ### `recursion` ✅
 
-- **Prerequisites**: `conditionals`, `ranges`
+- **Prerequisites**: `conditionals`, `insert-and-scan`
 - **Teaches**: An explicit verb that calls itself by name, base cases, recursion on a list with `{.` and `}.`, and the stack error.
   `about.md` also covers `$:` in tacit verbs, `M.` (memo), and `!` for the factorial.
 - **Concept Exercise**: *Piper's Pie* (`pipers-pie`, existing story, from `elm/pipers-pie`): compute factorials, double factorials and an approximation of π.
@@ -333,7 +333,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 
 ### `complex-numbers` ✅
 
-- **Prerequisites**: `numbers`
+- **Prerequisites**: `comparison`
 - **Teaches**: Literals such as `3j4`, arithmetic, `+.` (real and imaginary parts) and `*.` (length and angle) with one argument, `|` (magnitude), `+` (conjugate), `j.` for making one from parts, and `r.` for one from an angle.
   `about.md` also covers `ad` and `ar` in literals, `o.`, and roots of negative numbers.
 - **Concept Exercise**: *Tracking Turntable* (`tracking-turntable`, existing story, from `julia/tracking-turntable`): rotate and move a point on a turntable.

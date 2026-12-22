@@ -53,7 +53,7 @@ For now, you only need to know how to write such a list.
 ### Everything else
 
 A `case.` with nothing before the `do.` is for all the other values.
-It has to be the last one:
+Put it last, since J does not look at the cases after it:
 
 ```j
 wheels=: monad define
@@ -70,7 +70,7 @@ wheels=: monad define
 0
 ```
 
-Without it, the verb has no useful result if nothing fits.
+Without it, the result is an empty value if nothing fits, and J shows nothing.
 
 ### Numbers
 
@@ -92,6 +92,9 @@ days_in_month=: monad define
    days_in_month 12
 31
 ```
+
+The `;` is necessary here too.
+`case. 4 6 9 11 do.` is accepted without an error, but it compares `y` with the whole list, so it never fits a single number.
 
 There is no short way to write "from 4 to 20" in a `case.`.
 For ranges, use `if.`, from the [Conditionals concept][concept-conditionals].

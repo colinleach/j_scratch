@@ -119,9 +119,14 @@ The result has as many numbers as the product of the two lengths, so a table of 
 For example, two lists with 100 000 numbers would give a table of 10 000 000 000 numbers.
 To look values up, `i.` and `e.`, from the [Filtering concept][concept-filtering], are much faster than a table of comparisons.
 
+## Polynomials
+
+Multiplying two polynomials also starts with such a table, as the [Polynomials concept][concept-polynomials] shows.
+
 [concept-filtering]: https://exercism.org/tracks/j/concepts/filtering
 [concept-insert-and-scan]: https://exercism.org/tracks/j/concepts/insert-and-scan
 [concept-matrix-algebra]: https://exercism.org/tracks/j/concepts/matrix-algebra
+[concept-polynomials]: https://exercism.org/tracks/j/concepts/polynomials
 [concept-rank]: https://exercism.org/tracks/j/concepts/rank
 [concept-sorting]: https://exercism.org/tracks/j/concepts/sorting
 [ref-dict-table]: https://www.jsoftware.com/help/dictionary/d420.htm

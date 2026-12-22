@@ -3,7 +3,7 @@
 [Recursion][wiki-recursion] means that a verb uses itself for a smaller part of the same problem.
 
 In J, it is less common than in languages such as Haskell or Scheme, because operations on whole lists do most of the work.
-It is still the best way for data with parts inside parts, such as boxes in boxes, and for problems that are split into two or more smaller ones.
+It is still the best way for data with parts inside parts, such as [boxes][concept-boxes] in boxes, and for problems that are split into two or more smaller ones.
 
 ## Base case and recursive case
 
@@ -67,6 +67,9 @@ It needs a way to stop, which is usually `@.`, from the [Agenda concept][concept
 120
 ```
 
+In words: if `y` is `0`, `1:` returns `1`; otherwise, `(* $:@<:)` multiplies `y` by the factorial of `y - 1`.
+`*` with one argument is `0` for zero and `1` for a positive number, and `<:` subtracts 1.
+
 In an explicit definition, use the name of the verb.
 `$:` would not mean what you expect there.
 
@@ -76,7 +79,7 @@ Each call that has not finished needs some memory.
 J gives a *stack error* if there are too many, usually after some thousands of calls.
 
 Some languages, such as Scheme, do not need more memory if the recursive call is the very last step, which is called *tail recursion*.
-J does not do this, so for many steps use a loop, or `^:` from the [Power concept][concept-power].
+J does not do this, so for many steps use a loop, from the [Loops concept][concept-loops], or `^:` from the [Power concept][concept-power].
 
 ## A second argument
 
@@ -112,6 +115,8 @@ Many recursive definitions in mathematics have a primitive in J:
 With only one argument, `+.` means something else.
 
 [concept-agenda]: https://exercism.org/tracks/j/concepts/agenda
+[concept-boxes]: https://exercism.org/tracks/j/concepts/boxes
+[concept-loops]: https://exercism.org/tracks/j/concepts/loops
 [concept-power]: https://exercism.org/tracks/j/concepts/power
 [ref-dict-self]: https://www.jsoftware.com/help/dictionary/d212.htm
 [wiki-fibonacci]: https://en.wikipedia.org/wiki/Fibonacci_sequence

@@ -12,7 +12,7 @@ operation_index=: monad define
 
 NB. x: operation,  y: two numbers
 compute=: dyad define
-  (0 { y) (+`*`% @. (operation_index x)) 1 { y
+  (0 { y) (+`*`%@.(operation_index x)) 1 { y
 )
 
 NB. x: operation,  y: two numbers
@@ -31,4 +31,4 @@ problem=: dyad define
 )
 
 NB. x: operation,  y: two numbers
-calculate=: show`division_by_zero`unknown @. problem
+calculate=: show`division_by_zero`unknown@.problem

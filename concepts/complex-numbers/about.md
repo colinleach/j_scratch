@@ -1,6 +1,6 @@
 # About
 
-[Complex numbers][wiki-complex] extend the ordinary numbers, so that every polynomial has a root, and `_1` has a square root:
+[Complex numbers][wiki-complex] extend the ordinary numbers, so that every polynomial, as in the [Polynomials concept][concept-polynomials], has a root, and `_1` has a square root:
 
 ```j
    %: _1
@@ -127,6 +127,8 @@ As a whole, the number is close enough to `_3`.
 But if you take it apart, the imaginary part alone is not equal to `0`.
 Compare the distance with a small number instead, as in `1e_9 > | a - b`.
 
+To turn many points at once, or points in three dimensions, use a matrix, as in the [Matrix Algebra concept][concept-matrix-algebra].
+
 Complex numbers have no order, so `<` and `>` are a *domain error*:
 
 ```j
@@ -136,6 +138,8 @@ Complex numbers have no order, so `<` and `>` are a *domain error*:
 ```
 
 [concept-booleans]: https://exercism.org/tracks/j/concepts/booleans
+[concept-matrix-algebra]: https://exercism.org/tracks/j/concepts/matrix-algebra
+[concept-polynomials]: https://exercism.org/tracks/j/concepts/polynomials
 [concept-tables]: https://exercism.org/tracks/j/concepts/tables
 [ref-dict-angle]: https://www.jsoftware.com/help/dictionary/drdot.htm
 [ref-dict-circle]: https://www.jsoftware.com/help/dictionary/dodot.htm

@@ -1,7 +1,7 @@
 # About
 
 A *matrix* is a table of numbers.
-J has no special type for it, but it has verbs from [linear algebra][wiki-matrix], and these are some of the shortest programs for it in any language.
+J has no special type for it, but it has short verbs for much of [linear algebra][wiki-matrix].
 
 ## The matrix product
 
@@ -47,7 +47,7 @@ This table says which places can be reached from which others in one step:
 The result has the places that can be reached in exactly two steps.
 Here it is only from the first to the last.
 
-A space is needed before the `.`, or it would become a part of the name before it: `/.` is another primitive.
+A space is needed before the `.`, or it would become a part of the symbol before it: `/.` is another primitive.
 
 ## The identity matrix
 
@@ -113,7 +113,21 @@ _2
 ```
 
 If it is `0`, there is no inverse.
+`%.` may raise an error, or give a result full of `_.`, which means "not a number":
+
+```j
+   %. 1 + i. 3 3
+_. _. _.
+_. _. _.
+_. _. _.
+```
+
 With ordinary numbers, a tiny error can make it nearly `0` instead, and the inverse is then very large and useless.
+
+## Related concepts
+
+For points in a plane, [complex numbers][concept-complex-numbers] are a shorter way to turn and move them.
+Matrix divide can also find the coefficients of a [polynomial][concept-polynomials] from some of its points.
 
 ## Comparing results
 
@@ -128,7 +142,9 @@ Then check that all the differences are small:
 1
 ```
 
+[concept-complex-numbers]: https://exercism.org/tracks/j/concepts/complex-numbers
 [concept-outer-product]: https://exercism.org/tracks/j/concepts/outer-product
+[concept-polynomials]: https://exercism.org/tracks/j/concepts/polynomials
 [concept-rational-numbers]: https://exercism.org/tracks/j/concepts/rational-numbers
 [ref-dict-dot]: https://www.jsoftware.com/help/dictionary/d300.htm
 [ref-dict-matrix-divide]: https://www.jsoftware.com/help/dictionary/d131.htm

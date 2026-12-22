@@ -47,6 +47,9 @@ It removes from the left side everything that is also on the right side:
 
 It does not matter that `kiwi` is not in the basket.
 
+To remove a single string, put it into a box: `basket -. < 'pear'`.
+Without the `<`, J looks for the letters of `'pear'`, and removes nothing.
+
 ### Putting sets together
 
 The *union* of two sets has everything that is in at least one of them.

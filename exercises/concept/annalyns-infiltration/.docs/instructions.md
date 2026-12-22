@@ -105,7 +105,7 @@ Define the dyad `can_distract_kidnapper`, whose arguments are:
 - `y`: whether the archer is awake.
 
 It returns `1` if exactly one kidnapper is awake, and `0` otherwise.
-Use only the verbs from this concept.
+Try it with only the verbs from this concept.
 
 ```j
    1 can_distract_kidnapper 0

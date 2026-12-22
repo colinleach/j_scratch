@@ -220,6 +220,7 @@ test_test_drive_test_23=: monad define
   Description=: 'no object is left over'
   Task=: 6
 
+  NB. conl 1 lists all the objects
   before=. # conl 1
   test_drive 5 2
   expected=. 1

@@ -53,7 +53,8 @@ This is what the primitive adverb `~` does.
 ## Modifiers without `x` or `y`
 
 If neither `x` nor `y` is in the definition, there is no new verb to wait for.
-J evaluates the definition at once, and the result can be anything, usually a tacit verb:
+J evaluates the definition at once, and the result can be anything, usually a tacit verb.
+This example uses `&.>` from the [Each concept][concept-each], and `;` from the [Boxes concept][concept-boxes]:
 
 ```j
    on_each=: {{ u&.> }}
@@ -85,7 +86,7 @@ The argument on the left of a modifier is *everything* that belongs together on 
    double=: 2&*
    double twice twice 5
 80
-   (double @: >:) twice 5
+   (double @: (1&+)) twice 5
 26
 ```
 
@@ -123,7 +124,7 @@ If the verb is called again with the same argument, it returns the old result.
 ```
 
 This is worth it only for verbs that take a long time, or that call themselves many times.
-It works for arguments that are single integers.
+It works for other arguments too, but remembers the results only for single integers.
 
 ## When to write a modifier
 
@@ -132,6 +133,8 @@ It works for arguments that are single integers.
 
 For one fixed value, a bond such as `3&*` is enough, as in the [Composition concept][concept-composition].
 
+[concept-boxes]: https://exercism.org/tracks/j/concepts/boxes
 [concept-composition]: https://exercism.org/tracks/j/concepts/composition
+[concept-each]: https://exercism.org/tracks/j/concepts/each
 [ref-dict-memo]: https://www.jsoftware.com/help/dictionary/dmcapdot.htm
 [ref-learning-operators]: https://www.jsoftware.com/help/learning/13.htm

@@ -16,5 +16,6 @@
   "forked_from": [
     "elm/top-scorers"
   ],
+  "icon": "football-match-reports",
   "blurb": "Learn about key by keeping the statistics of a football club."
 }

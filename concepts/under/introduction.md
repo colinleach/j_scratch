@@ -8,18 +8,19 @@ J knows how to undo many of its verbs.
 `^:_1` after a verb gives its *inverse*, the verb that undoes it:
 
 ```j
-   to_minutes=: 60&*
-   to_minutes 2
+   hours_to_minutes=: 60&*
+   hours_to_minutes 2
 120
-   to_minutes^:_1 (120)
+   hours_to_minutes^:_1 (120)
 2
 ```
 
 The parentheses keep `_1` and `120` apart, since `_1 120` would be a list.
+Without them, there is no error: J only shows the verb `hours_to_minutes^:_1 120`, and no result.
 If you give the inverse a name, you do not need them:
 
 ```j
-   to_hours=: to_minutes^:_1
+   to_hours=: hours_to_minutes^:_1
    to_hours 90
 1.5
 ```
@@ -46,7 +47,7 @@ You convert to minutes, add 15, and convert back to hours.
 `&.` (under) does all this:
 
 ```j
-   add_quarter=: (15&+)&.to_minutes
+   add_quarter=: (15&+)&.hours_to_minutes
    add_quarter 1.5
 1.75
 ```
@@ -55,7 +56,8 @@ You convert to minutes, add 15, and convert back to hours.
 You can read it as "`f`, under the conversion `g`".
 
 This is useful for more than numbers.
-`":` (format) turns a number into a string, and its inverse makes a number again:
+`":` (format) turns a number into a string, and its inverse makes a number again.
+Between the two, `|.` (reverse) puts the digits in the opposite order:
 
 ```j
    |.&.": 1234

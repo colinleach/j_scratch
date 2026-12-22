@@ -13,7 +13,8 @@ This is the chart for the conversions:
 | 1 US teaspoon    | 5           |
 
 The stub has explicit definitions, because it has to raise errors.
-For the verbs in tasks 1 to 6, replace the whole definition, from the name to the closing parenthesis, since J can find the inverse only of a tacit verb.
+For the verbs in tasks 1 to 5, replace the whole definition, from the name to the closing parenthesis, since J cannot find the inverse of an explicit verb.
+In task 6, you give the inverse yourself.
 
 ## 1. Convert to milliliters
 

@@ -28,7 +28,7 @@ ticket_price=: monad define
 
 All these words end with a period, and they work only inside a definition.
 
-The result of the verb is the result of the last sentence that J has run.
+The result of the verb is the result of the last sentence that J has run, not counting the tests.
 Here, that is either `5` or `12`.
 
 ### More than two cases
@@ -59,10 +59,9 @@ ticket_price=: monad define
 J looks at the tests from top to bottom, and uses the first one that is true.
 So `y < 18` does not have to say that `y` is at least `6`.
 
-### Local names
+### Changing a local name
 
-`=.` gives a name to a value inside a definition.
-The name is *local*: it is forgotten when the verb has finished.
+An `if.` can also change a local name, which is made with `=.`, as in the [Basics concept][concept-basics]:
 
 ```j
 family_price=: monad define
@@ -86,8 +85,6 @@ If the test is not true, and there is no `else.`, nothing happens.
 
 The last line, with only the name, makes `price` the result.
 Always end like this after an `if.` that only changes a local name.
-
-Use `=.` inside definitions, and `=:` outside them.
 
 ### Leaving early
 
@@ -128,3 +125,6 @@ is_large=: monad define
 ```
 
 So `if.` does not work item by item, as arithmetic does.
+
+An empty list counts as true.
+If `y` can be empty, test for that first, with `0 = # y`.

@@ -26,7 +26,7 @@
 
 - Look at the example in task 3: the result says which order is made first, second, and so on.
 - Now you need the opposite: for order 0, order 1, and so on, where is it in that list?
-- You can search in the list, or you can [grade][ref-dict-grade-up] it.
+- The answer is itself a grade: what do you get if you [grade][ref-dict-grade-up] that list?
 - J counts from 0, but customers count from 1.
 
 ## 6. Restore the original order

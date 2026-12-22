@@ -1,7 +1,7 @@
 # Introduction
 
 You know `\` (prefix) from the [Insert and Scan concept][concept-insert-and-scan], where `+/\ y` gives a running total.
-With a number on the left, `\` is *infix*: it uses a verb on every group of that many neighbours.
+With a number on the left, `\` is *infix*: it uses a verb on every group of that many neighbors.
 
 ```j
    prices=: 5 8 6 9 7
@@ -31,13 +31,15 @@ If something goes wrong, look at the windows first.
 
 ## Differences
 
-With `-/`, you get the difference between neighbours.
+With `-/`, you get the difference between neighbors.
 Take care with the direction: it is the *earlier* item minus the later one.
 
 ```j
    2 -/\ prices
 _3 2 _3 2
 ```
+
+To turn it round, change the sign of the result.
 
 Comparisons are useful in the same way:
 
@@ -77,6 +79,15 @@ With a negative number on the left, the groups do not overlap:
 ```
 
 If there are not enough items for the last block, it is shorter.
+`]\` then fills up the last row with zeros, but a verb such as `+/` gets only the items that are really there:
+
+```j
+   _2 ]\ 1 2 3
+1 2
+3 0
+   _2 >./\ _1 _2 _3
+_1 _3
+```
 
 [concept-insert-and-scan]: https://exercism.org/tracks/j/concepts/insert-and-scan
 [concept-tables]: https://exercism.org/tracks/j/concepts/tables

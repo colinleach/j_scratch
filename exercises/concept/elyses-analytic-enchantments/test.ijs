@@ -176,7 +176,15 @@ test_total_above_test_22=: monad define
   assert expected -: 10 total_above 9 7 3 6 10
 )
 
-test_cards_for_trick_test_23=: monad define
+test_total_above_test_23=: monad define
+  Description=: 'total for an empty stack'
+  Task=: 7
+
+  expected=. 0
+  assert expected -: 5 total_above ''
+)
+
+test_cards_for_trick_test_24=: monad define
   Description=: 'two of three cards are there'
   Task=: 8
 
@@ -184,7 +192,7 @@ test_cards_for_trick_test_23=: monad define
   assert expected -: 2 9 5 cards_for_trick 9 7 3 2 2
 )
 
-test_cards_for_trick_test_24=: monad define
+test_cards_for_trick_test_25=: monad define
   Description=: 'all the cards are there'
   Task=: 8
 
@@ -192,7 +200,7 @@ test_cards_for_trick_test_24=: monad define
   assert expected -: 3 7 9 cards_for_trick 9 7 3 2 2
 )
 
-test_cards_for_trick_test_25=: monad define
+test_cards_for_trick_test_26=: monad define
   Description=: 'none of the cards is there'
   Task=: 8
 

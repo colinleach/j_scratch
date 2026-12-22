@@ -11,7 +11,7 @@
 Alternatively, you can run the tests with a single command:
 
 ```shell
-jconsole -js "load 'hello-world.ijs'" "echo unittest 'test.ijs'" "exit 0"
+jconsole -js "load 'hello-world.ijs'" "load 'general/unittest'" "echo unittest 'test.ijs'" "exit 0"
 ```
 
 ## J console session
@@ -44,7 +44,7 @@ After changing your solution, load it again and rerun the tests.
 You can run the tests with a single command in the terminal using the `-js` flag:
 
 ```shell
-jconsole -js "load 'hamming.ijs'" "echo unittest 'test.ijs'" "exit 0"
+jconsole -js "load 'hamming.ijs'" "load 'general/unittest'" "echo unittest 'test.ijs'" "exit 0"
 ```
 
 Each argument is a J sentence, and they are executed in order.

@@ -93,6 +93,15 @@ Sometimes you want one verb after another in a train, as with `@:`.
 
 This is `+/ 2 * y`, and means the same as `+/ @: (2&*)`.
 
+If you forget the `[:`, you have a hook, which gives a different answer but no error:
+
+```j
+   (+/ 2&*) 1 2 3
+3 5 7
+4 6 8
+5 7 9
+```
+
 ## A noun in a fork
 
 The left part of a fork may also be a noun, which stays the same for every argument:

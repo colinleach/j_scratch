@@ -16,5 +16,6 @@
   "forked_from": [
     "julia/robot-revolution"
   ],
+  "icon": "recycling-robot",
   "blurb": "Learn about matrix algebra by turning and moving a robot."
 }

@@ -46,7 +46,8 @@ Keep this in mind when you choose the arguments of your own verbs.
 
 ## At
 
-[`@:` (at)][ref-dict-at] uses the verb on its right first, and then the verb on its left:
+[`@:` (at)][ref-dict-at] uses the verb on its right first, and then the verb on its left.
+Here, `*:` (square) comes first:
 
 ```j
    sum_of_squares=: +/ @: *:
@@ -72,7 +73,7 @@ Leaving out the `@:` does not give an error, but means something else:
 ```
 
 Two verbs next to each other are a *hook*, from the [Trains concept][concept-trains].
-But outside a definition, `+/ *: 1 2 3` gives `14`, because there the verbs are used on a noun one after the other.
+But in an ordinary sentence, without the parentheses, `+/ *: 1 2 3` gives `14`, because there the verbs are used on a noun one after the other.
 This is why you cannot take a sentence, remove the `y`, and always have a correct tacit verb.
 
 ## Atop

@@ -73,7 +73,7 @@ test_significant_players_test_09=: monad define
 )
 
 test_significant_players_test_10=: monad define
-  Description=: 'every player has one goal'
+  Description=: 'every player has at least one goal'
   Task=: 3
 
   expected=. 'Mario' ; 'Cedd'
@@ -84,7 +84,7 @@ test_significant_players_test_11=: monad define
   Description=: 'no player has enough goals'
   Task=: 3
 
-  expected=. 0 $ a:
+  expected=. ''
   assert expected -: 4 significant_players 'Mario' ; 'Cedd' ; 'Mario'
 )
 

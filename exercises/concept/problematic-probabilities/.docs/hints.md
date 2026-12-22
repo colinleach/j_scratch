@@ -27,6 +27,8 @@
 
 - For 3 dice, the result is `6 * 6 * 6`.
 - Which of the two numbers has to be exact before you calculate?
+- The result should be an *extended* number.
+  If it is *rational*, you made it exact only after calculating.
 
 ## 6. Write a report
 

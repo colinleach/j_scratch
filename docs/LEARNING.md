@@ -1,5 +1,7 @@
 # Learning J
 
+On Exercism, the concepts of the J track are the place to start: each one introduces a small part of the language, with an exercise for it.
+
 A great starting point for learning J is the article [J notation as a tool of thought][j-notation] by [Hillel Wayne][hillel-wayne-blog].
 
 ## NuVoc
@@ -12,8 +14,8 @@ It is a highly concise and information dense overview of the J primitives and la
 - [J Primer][j-primer-link] a tour of `J` and great starting point that avoids being overly concise and focused on the complex aspects of the language.
 - [Learning J][learning-j-link] a more in depth tour of `J` suitable for beginners as well as experienced programmers.
 - [J For C Programmers][j-for-c-link] a more detailed introduction to `J` assuming familiarity with `C`.
-- [At Play With J][at-play-link] A compilation of 41 articles originally published in Vector magazine by Eugene McDonnell. It's a painless well-motivated way into J for the novice.
-- [Fifty Shades of J][fifty-shades-link] A collection of 50 essays published at the J-ottings column in Vector magazine. It will look some J's basic features in detail and present ways to make them even more useful and interesting.
+- [At Play With J][at-play-link] A compilation of 41 articles originally published in Vector magazine by Eugene McDonnell. It is a painless well-motivated way into J for the novice.
+- [Fifty Shades of J][fifty-shades-link] A collection of 50 essays published at the J-ottings column in Vector magazine. It looks at some of J's basic features in detail, and presents ways to make them even more useful and interesting.
 - [J Phrases][j-phrases-link] a collection of `J` sentences and phrases. Helpful for learning `J` idioms, developing `J` reading comprehension, and looking up approaches to common tasks.
 - [J Dictionary][j-dictionary-link] `J` through sessions, covering a good breadth of the language.
 

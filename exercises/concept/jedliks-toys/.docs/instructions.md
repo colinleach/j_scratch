@@ -23,10 +23,10 @@ It gives the new car these four values:
 What it returns does not matter.
 
 ```j
-   car=: 5 2 conew 'car'
-   speed__car
+   toy=: 5 2 conew 'car'
+   speed__toy
 5
-   battery__car
+   battery__toy
 100
 ```
 
@@ -41,11 +41,11 @@ If the battery has less left than the battery drain, the car does not move, and 
 What it returns does not matter, so this example does not show it.
 
 ```text
-   car=: 5 2 conew 'car'
-   drive__car ''
-   distance__car
+   toy=: 5 2 conew 'car'
+   drive__toy ''
+   distance__toy
 5
-   battery__car
+   battery__toy
 98
 ```
 
@@ -58,8 +58,8 @@ Its argument `y` is always an empty list, and is not used.
 It returns a string with the distance that the car has driven.
 
 ```j
-   car=: 5 2 conew 'car'
-   display_distance__car ''
+   toy=: 5 2 conew 'car'
+   display_distance__toy ''
 Driven 0 meters
 ```
 
@@ -70,8 +70,8 @@ Its argument `y` is always an empty list, and is not used.
 It returns a string with the charge of the battery.
 
 ```j
-   car=: 5 2 conew 'car'
-   display_battery__car ''
+   toy=: 5 2 conew 'car'
+   display_battery__toy ''
 Battery at 100%
 ```
 
@@ -83,10 +83,10 @@ It returns `1` if the car can drive this far from now on, with what is left in i
 The car itself does not change.
 
 ```j
-   car=: 5 2 conew 'car'
-   can_finish__car 100
+   toy=: 5 2 conew 'car'
+   can_finish__toy 100
 1
-   can_finish__car 300
+   can_finish__toy 300
 0
 ```
 

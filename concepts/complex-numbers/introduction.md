@@ -43,7 +43,7 @@ With one argument, `+.` (real and imaginary) gives a list with the two parts:
 3 4
 ```
 
-`|` (magnitude) with one argument gives the length of the way from `0` to the point:
+`|` (magnitude) with one argument gives the distance from `0` to the point:
 
 ```j
    | 3j4
@@ -66,6 +66,7 @@ There is another way to describe a point: how far away it is, and in which direc
 
 The angle is in *radians*, and it is measured from the right, against the direction of a clock.
 Half a turn is π, which is written `1p1` in J, so a quarter turn is `0.5p1`, or `1.5708`.
+That is the angle of a point straight up, such as `0j2`.
 
 `r.` (angle) makes the point with a certain angle and the length `1`:
 
@@ -99,4 +100,5 @@ Angles are not exact, so you will often see a very small number where you expect
 _3j3.67394e_16
 ```
 
-This is `_3`, apart from a tiny error.
+`3.67394e_16` means 3.67394 times 10 to the power of `_16`, which is almost `0`.
+So this is `_3`, apart from a tiny error.

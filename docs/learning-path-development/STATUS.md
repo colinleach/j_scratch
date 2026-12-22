@@ -10,7 +10,8 @@ It was started on 2026-12-22.
 - `LEARNING_PATH_ROADMAP.md` plans 43 concepts: 41 with an exercise, and 2 that are docs only.
   `flowchart.md` is generated from it.
 - All 43 concepts and all 41 concept exercises are written, as of 2026-12-22, and every exercise is still `wip`.
-  They were reviewed only by the session that wrote them, so the next step is the `review-syllabus` skill.
+  `syllabus-review.md` is the report of the `review-syllabus` skill, with what was done about each finding.
+  What is left before a launch is under **Deferred work**.
 - All 51 practice exercises pass in the test runner's image, with `bin/test-all-exercises`, as of 2026-12-22.
 
 ## Decisions
@@ -20,6 +21,9 @@ It was started on 2026-12-22.
   `basics` also teaches `{{ }}`, as the short form.
 - **Arrays early** (2026-12-22): lists come right after `basics`, then `booleans` and `numbers`; `conditionals` comes much later.
 - **Syllabus** (2026-12-22): the user agreed to the concepts, their order and the stories in the roadmap.
+- **Review findings** (2026-12-22): the user asked for all the findings of the syllabus review to be applied.
+  So `basics` now teaches `=.`, `numbers` teaches `-` with one argument, `lists` teaches a list of indexes, and `tables` teaches `,` (ravel).
+  New prerequisites: `ranges` for `loops`, `insert-and-scan` instead of `ranges` for `recursion`, and `comparison` instead of `numbers` for `complex-numbers`.
 - **Plain `assert`** (2026-12-22): failed tests do not show the actual value, so that the test code stays easy to read.
 
 ## Conventions for concept exercises
@@ -52,15 +56,16 @@ The rules that follow from this are under **The test runner** and **Stubs** in `
 - A test that expects an `assertion failure` cannot fail, since the `assert 0` at its end raises the same error: use another kind.
 - The runner loads the tests in a locale of its own, without `base` in its path.
   After a solution with `cocurrent 'base'`, the tests need `coinsert 'base'` to find names there, as in `jedliks-toys`.
+- An invalid regular expression raises an error number that `unittest` does not know, so the whole run is an `error`, with no tests and no mention of the pattern.
+  The introduction of `regular-expressions` and the hints of `regular-chatbot` warn about this.
 - A solution that never stops gives no results at all, so exercises with `^:_`, `while.` or recursion mention this in their hints.
 
 ## Deferred work
 
 - `task_id` needs a change to `exercism/j-test-runner`, before the syllabus is published.
-- `exercises/shared/.docs/tests.md` says that only the first test is enabled, which is not true of concept exercises.
+- Before a launch, change the 41 exercises from `wip`, and set `status.concept_exercises` to `true` in `config.json`.
+- `README.md` says that the track is not launched, but `config.json` has `active: true`.
 - The practice stubs show no per-test results while unfinished, and no practice exercise has `practices` or `prerequisites`.
-- The introductions of `boxes`, `each` and `under` use `|.` without explaining it.
-  Only `ranges` teaches it, and that is on another branch, so name it there as "`|.` (reverse)".
 - *Tide Watch* (`tide-watch`, concept `infixes`) is a new story, so it needs an icon: see the `request-exercise-icon` skill.
 - The links to the J wiki were not checked, because `code.jsoftware.com` answers scripts with a 403.
   Click these pages under <https://code.jsoftware.com/wiki/>: `NuVoc`, and in `Vocabulary/`, `Assignment`, `Glossary`, `PartsOfSpeech`, `Valence`, `curlyrtdot`, `curlyrtco`, `fcap` and `zcapco`.

@@ -108,8 +108,10 @@ If the values are of different kinds, use [boxes][concept-boxes].
 - For a step that does not depend on the one before, work on the whole list at once.
 - For running totals and similar things, `/\` from the [Insert and Scan concept][concept-insert-and-scan] is enough.
 - If a step has many parts, or has to stop in the middle, a loop from the [Loops concept][concept-loops] may be easier to read.
+- If each step takes the next item of a list, see the [Folds concept][concept-folds].
 
 [concept-boxes]: https://exercism.org/tracks/j/concepts/boxes
+[concept-folds]: https://exercism.org/tracks/j/concepts/folds
 [concept-insert-and-scan]: https://exercism.org/tracks/j/concepts/insert-and-scan
 [concept-loops]: https://exercism.org/tracks/j/concepts/loops
 [concept-tables]: https://exercism.org/tracks/j/concepts/tables

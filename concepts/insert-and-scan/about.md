@@ -8,7 +8,8 @@ In languages such as Python and JavaScript, the closest thing is a higher-order 
 ## Insert
 
 [`/` (insert)][ref-dict-insert] puts a verb between the items of a list.
-Other languages call this *reduce* or [*fold*][wiki-fold]:
+Other languages call this *reduce* or [*fold*][wiki-fold].
+The [Folds concept][concept-folds] has more general folds:
 
 ```j
    +/ 3 1 4 2
@@ -127,8 +128,8 @@ The first result is for the whole list, the next for the list without its first 
 10 7 6 2
 ```
 
-Adding up from the left with `+/\` is very fast, even for a long list.
-For a verb where the order matters, such as `-`, J has to start again for each part, and `-/\` becomes slow.
+J has fast code for the common verbs, so `+/\` and `>./\` are quick even for a long list.
+With a verb of your own, J has to start again for each part, which becomes slow for a long list.
 
 With a number on the left, `\` has a different meaning, which the [Infixes concept][concept-infixes] covers.
 With two arguments, so does `/`: see the [Outer Product concept][concept-outer-product].
@@ -153,6 +154,7 @@ The new verb can have a name, without `monad define` or `{{ }}`:
 The [Composition concept][concept-composition] says more about definitions like this one.
 
 [concept-composition]: https://exercism.org/tracks/j/concepts/composition
+[concept-folds]: https://exercism.org/tracks/j/concepts/folds
 [concept-infixes]: https://exercism.org/tracks/j/concepts/infixes
 [concept-outer-product]: https://exercism.org/tracks/j/concepts/outer-product
 [ref-dict-insert]: https://www.jsoftware.com/help/dictionary/d420.htm

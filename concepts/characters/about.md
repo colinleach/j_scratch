@@ -111,7 +111,7 @@ To *keep* only certain characters, use `e.` as a mask, or use `-.` twice:
 
 `-.` works on lists of any kind, and the [Sets concept][concept-sets] uses it for boxes.
 
-## Looking at the neighbours
+## Looking at the neighbors
 
 Sometimes the change depends on the character before.
 Moving a mask by one place puts the answer about each character next to the one after it:
@@ -120,7 +120,7 @@ Moving a mask by one place puts the answer about each character next to the one 
    text=: 'to be or not'
    ' ' = text
 0 0 1 0 0 1 0 0 1 0 0 0
-   start=: 1 , }: ' ' = text
+   start=: }: 1 , ' ' = text
    start # text
 tbon
 ```

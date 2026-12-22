@@ -85,6 +85,7 @@ Define the dyad `move_out`, whose arguments are:
 - `y`: a position, a complex number that is not the center.
 
 It returns the position that is further away from the center by this distance, in the same direction.
+If the distance is negative, the position moves towards the center.
 
 ```j
    5 move_out 3j4

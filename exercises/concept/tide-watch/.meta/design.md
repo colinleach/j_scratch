@@ -2,7 +2,7 @@
 
 ## Goal
 
-Teach the `infixes` concept: using a verb on every group of neighbours in a list.
+Teach the `infixes` concept: using a verb on every group of neighbors in a list.
 
 ## Learning objectives
 

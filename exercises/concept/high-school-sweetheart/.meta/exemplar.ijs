@@ -8,7 +8,7 @@ NB. y: name
 initial=: ,&'.' @: toupper @: first_letter
 
 NB. y: number from 0 to 1
-percentage=: ,&'%' @: (0&":) @: (100&*)
+percentage=: ,&'%' @: (0j0&":) @: (100&*)
 
 NB. x, y: names
 couple=: dyad define

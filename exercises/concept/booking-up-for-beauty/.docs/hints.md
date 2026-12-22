@@ -9,6 +9,7 @@
 ## 1. Read an appointment
 
 - The string always has the same form, so you know which characters belong to the date.
+- The `:` is not part of a number, so read the hour and the minute separately.
 - The [Formatting concept][concept-formatting] shows how to read a number from a string.
 
 ## 2. Check if an appointment has passed

@@ -25,7 +25,7 @@ The standard library defines the adverbs `each` as `&.>`, and `every` as `&>`:
 3 5 2
 ```
 
-These need spaces around them, because they are names.
+Because they are names, they need a space between them and another name, as in `# every animals`.
 
 ## Every
 

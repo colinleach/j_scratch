@@ -33,6 +33,7 @@
 
 - What is the index of F# in the list?
 - The [Booleans concept][concept-booleans] shows how to combine the conditions.
+- J always calculates both sides of `*.` and `+.`, so picking the second item is an error if there is only one language.
 
 ## 7. Order the stickers
 

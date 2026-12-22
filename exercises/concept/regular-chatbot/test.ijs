@@ -177,6 +177,14 @@ test_find_websites_test_22=: monad define
 )
 
 test_find_websites_test_23=: monad define
+  Description=: 'a website with a digit and a capital letter'
+  Task=: 5
+
+  expected=. , <'Web2.example.org'
+  assert expected -: find_websites 'Try Web2.example.org today'
+)
+
+test_find_websites_test_24=: monad define
   Description=: 'a dot at the end of a sentence'
   Task=: 5
 
@@ -184,7 +192,7 @@ test_find_websites_test_23=: monad define
   assert expected -: find_websites 'My favorite is jsoftware.com.'
 )
 
-test_find_websites_test_24=: monad define
+test_find_websites_test_25=: monad define
   Description=: 'no website'
   Task=: 5
 
@@ -192,7 +200,7 @@ test_find_websites_test_24=: monad define
   assert expected -: # find_websites 'I do not know any. Sorry.'
 )
 
-test_greet_test_25=: monad define
+test_greet_test_26=: monad define
   Description=: 'greet John'
   Task=: 6
 
@@ -200,7 +208,7 @@ test_greet_test_25=: monad define
   assert expected -: greet 'Smith, John'
 )
 
-test_greet_test_26=: monad define
+test_greet_test_27=: monad define
   Description=: 'greet Ada'
   Task=: 6
 

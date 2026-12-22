@@ -404,7 +404,8 @@
           "loops"
         ],
         "prerequisites": [
-          "conditionals"
+          "conditionals",
+          "ranges"
         ],
         "status": "wip"
       },
@@ -417,7 +418,7 @@
         ],
         "prerequisites": [
           "conditionals",
-          "ranges"
+          "insert-and-scan"
         ],
         "status": "wip"
       },
@@ -467,7 +468,7 @@
           "complex-numbers"
         ],
         "prerequisites": [
-          "numbers"
+          "comparison"
         ],
         "status": "wip"
       },

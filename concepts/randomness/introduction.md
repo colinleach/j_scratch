@@ -74,7 +74,12 @@ This is like taking cards from a pack: no number comes twice.
 You cannot take more numbers than there are, so `4 ? 3` is an error.
 
 Such numbers can be used as indexes too.
-Then you get several items from different places in the list.
+With a list of indexes on its left, `{` picks several items:
+
+```j
+   2 0 { 'RGB'
+BR
+```
 
 ## The same numbers again
 

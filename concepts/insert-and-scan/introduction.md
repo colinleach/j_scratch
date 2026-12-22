@@ -67,7 +67,8 @@ So with a comparison, `+/` counts the items for which the comparison is true:
 
 ## Scan
 
-`\` (prefix) uses the verb on the first item, then on the first two items, then on the first three, and so on.
+`\` (prefix), which many other languages call *scan*, uses the verb on the first item, then on the first two items, then on the first three, and so on.
+Like `/`, it works with other verbs too.
 With `+/`, it gives the running total:
 
 ```j

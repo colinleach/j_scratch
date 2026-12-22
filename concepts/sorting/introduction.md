@@ -32,7 +32,8 @@ They do not give the sorted items, but the *indexes* of the items, in sorted ord
 ```
 
 The smallest item is at index 3, the next one at index 1, and so on.
-So if you pick the items at these indexes, you get the sorted list:
+So if you pick the items at these indexes, you get the sorted list.
+`{` accepts a whole list of indexes:
 
 ```j
    (/: prices) { prices
@@ -61,3 +62,6 @@ DBCA
    products \: prices
 ACBD
 ```
+
+Now you can see what the `~` in `/:~` does.
+It is an adverb that uses the same list on both sides, so `/:~ prices` means `prices /: prices`.

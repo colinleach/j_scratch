@@ -28,10 +28,14 @@ Its arguments are in the opposite order from `%`, with the divisor on the left:
 3.5
    2 | 7
 1
+   2 | 7.5
+1.5
 ```
 
+As the last example shows, the numbers do not have to be whole.
+
 `<.` (floor) rounds down to a whole number, and `>.` (ceiling) rounds up.
-Here they have one argument.
+Both take one argument here; with two, they are different verbs.
 
 As always, evaluation goes from right to left, so `<.` rounds the result of everything on its right:
 
@@ -41,6 +45,21 @@ As always, evaluation goes from right to left, so `<.` rounds the result of ever
    100 * 1 + 0.5
 150
 ```
+
+## Changing the sign
+
+`-` with one argument changes the sign of a value.
+You need it for a value with a name, since the `_` of `_3` is a part of the number, and not a verb:
+
+```j
+   depth=: 3
+   - depth
+_3
+   (- depth) + 10
+7
+```
+
+Do not write `_depth` or `_x`: that is an *ill-formed number*, and a file with this error does not load at all.
 
 ## Whole lists at once
 
@@ -63,7 +82,13 @@ With two lists of the same length, the first items go together, then the second 
 
 Lists of different lengths are a *length error*.
 
-A verb that you define with these verbs works on lists as well, and you do not have to do anything special.
+A verb that you define with these verbs works on lists as well, and you do not have to do anything special:
+
+```j
+   half=: {{ y % 2 }}
+   half 10 20 30
+5 10 15
+```
 
 [concept-basics]: https://exercism.org/tracks/j/concepts/basics
 [concept-lists]: https://exercism.org/tracks/j/concepts/lists

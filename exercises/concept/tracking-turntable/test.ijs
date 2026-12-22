@@ -77,7 +77,15 @@ test_from_angle_test_09=: monad define
   assert expected is_close 2 from_angle _0.25p1
 )
 
-test_distance_test_10=: monad define
+test_from_angle_test_10=: monad define
+  Description=: 'an angle of 0.5'
+  Task=: 3
+
+  expected=. 1.755165123781j0.958851077208
+  assert expected is_close 2 from_angle 0.5
+)
+
+test_distance_test_11=: monad define
   Description=: 'the distance between two positions'
   Task=: 4
 
@@ -85,7 +93,7 @@ test_distance_test_10=: monad define
   assert expected is_close 1j1 distance 4j5
 )
 
-test_distance_test_11=: monad define
+test_distance_test_12=: monad define
   Description=: 'the distance from the center'
   Task=: 4
 
@@ -93,7 +101,7 @@ test_distance_test_11=: monad define
   assert expected is_close 0 distance _5j12
 )
 
-test_distance_test_12=: monad define
+test_distance_test_13=: monad define
   Description=: 'the same position'
   Task=: 4
 
@@ -101,7 +109,7 @@ test_distance_test_12=: monad define
   assert expected is_close 2j3 distance 2j3
 )
 
-test_rotate_test_13=: monad define
+test_rotate_test_14=: monad define
   Description=: 'half a turn from the top'
   Task=: 5
 
@@ -109,7 +117,7 @@ test_rotate_test_13=: monad define
   assert expected is_close 1p1 rotate 0j1
 )
 
-test_rotate_test_14=: monad define
+test_rotate_test_15=: monad define
   Description=: 'a quarter turn with the clock'
   Task=: 5
 
@@ -117,7 +125,7 @@ test_rotate_test_14=: monad define
   assert expected is_close _0.5p1 rotate 1j1
 )
 
-test_rotate_test_15=: monad define
+test_rotate_test_16=: monad define
   Description=: 'no turn'
   Task=: 5
 
@@ -125,7 +133,15 @@ test_rotate_test_15=: monad define
   assert expected is_close 0 rotate 2j3
 )
 
-test_move_out_test_16=: monad define
+test_rotate_test_17=: monad define
+  Description=: 'turn a little'
+  Task=: 5
+
+  expected=. 1.275739585177j1.836433639099
+  assert expected is_close 0.5 rotate 2j1
+)
+
+test_move_out_test_18=: monad define
   Description=: 'move out from the top'
   Task=: 6
 
@@ -133,7 +149,7 @@ test_move_out_test_16=: monad define
   assert expected is_close 1 move_out 0j1
 )
 
-test_move_out_test_17=: monad define
+test_move_out_test_19=: monad define
   Description=: 'move out from 3j4'
   Task=: 6
 
@@ -141,7 +157,7 @@ test_move_out_test_17=: monad define
   assert expected is_close 5 move_out 3j4
 )
 
-test_move_out_test_18=: monad define
+test_move_out_test_20=: monad define
   Description=: 'move towards the center'
   Task=: 6
 
@@ -149,7 +165,7 @@ test_move_out_test_18=: monad define
   assert expected is_close _5 move_out 6j8
 )
 
-test_move_out_test_19=: monad define
+test_move_out_test_21=: monad define
   Description=: 'move out in a negative direction'
   Task=: 6
 
@@ -157,7 +173,7 @@ test_move_out_test_19=: monad define
   assert expected is_close 5 move_out _3j_4
 )
 
-test_find_song_test_20=: monad define
+test_find_song_test_22=: monad define
   Description=: 'move out and turn with the clock'
   Task=: 7
 
@@ -165,7 +181,7 @@ test_find_song_test_20=: monad define
   assert expected is_close 3 _0.5p1 find_song 0j1
 )
 
-test_find_song_test_21=: monad define
+test_find_song_test_23=: monad define
   Description=: 'only turn'
   Task=: 7
 
@@ -173,10 +189,18 @@ test_find_song_test_21=: monad define
   assert expected is_close 0 0.75p1 find_song ((%: 2) j. %: 2)
 )
 
-test_find_song_test_22=: monad define
+test_find_song_test_24=: monad define
   Description=: 'only move out'
   Task=: 7
 
   expected=. 6j8
   assert expected is_close 5 0 find_song 3j4
+)
+
+test_find_song_test_25=: monad define
+  Description=: 'move out and turn at the same time'
+  Task=: 7
+
+  expected=. 1.430091062509j9.897213726748
+  assert expected is_close 5 0.5 find_song 3j4
 )

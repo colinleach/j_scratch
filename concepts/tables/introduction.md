@@ -42,6 +42,8 @@ So all the verbs for [lists][concept-lists] work on whole rows:
 0 1 2 3
 ```
 
+With a list of indexes, `{` picks several rows, in the order of the indexes.
+
 `+/` puts a `+` between the rows, so it gives the total of each column:
 
 ```j
@@ -99,6 +101,31 @@ Arithmetic and comparisons work on every number of a table:
 ```
 
 Two tables of the same shape go together number by number.
+
+With a list and a table, each item of the list goes with a whole *row*, and not with a column:
+
+```j
+   10 100 * seats
+  0  10  20  30
+400 500 600 700
+```
+
+If there are not as many items as rows, you get a *length error*.
+To give each item its own column, first make a table of the list with `$`, so that every row is that list:
+
+```j
+   seats * 2 4 $ 0 1 10 100
+0 1 20 300
+0 5 60 700
+```
+
+`,` with one argument is called *ravel*.
+It makes a list of all the numbers, row by row:
+
+```j
+   , seats
+0 1 2 3 4 5 6 7
+```
 
 A table can also hold indexes.
 The result of `{` then has the same shape as the table:

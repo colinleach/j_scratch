@@ -31,7 +31,8 @@
 
 ## 6. Find the diagonals
 
-- If you turn the board back into a list of 9 characters, which indexes are on each diagonal?
+- `,` (ravel), from the [Tables concept][concept-tables], turns the board back into a list of 9 characters.
+- In that list, which indexes are on each diagonal?
 - A table of indexes gives a table of characters.
 
 ## 7. Check the whole board

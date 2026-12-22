@@ -71,6 +71,8 @@ Only a quote has to be doubled, as in every J string.
 
 A pattern with a mistake is an error, and J shows where the problem is.
 
+`^` and `$` also match at the beginning and the end of each line in a text with several lines, and `.` does not match a line feed.
+
 ## Groups
 
 Parentheses make a *group*, and `rxmatch` finds it as well as the whole match.
@@ -107,7 +109,8 @@ In other languages, the new text can contain a group, such as `$1` or `\1`.
 
 ## Text that is not English
 
-The patterns see whole characters, and not bytes, so accents and emojis are no problem:
+The patterns see whole characters, and not bytes, so accents and emojis are no problem.
+Positions, as in `rxindex`, are still counted in bytes:
 
 ```j
    '^.$' rxeq 'é'
@@ -120,7 +123,7 @@ The patterns see whole characters, and not bytes, so accents and emojis are no p
 └──┴──┘
 ```
 
-But `\w` matches only the letters of the English alphabet:
+But of the letters, `\w` matches only those of the English alphabet:
 
 ```j
    '\w+' rxfirst 'élan'
@@ -138,13 +141,14 @@ lan
 
 Simple tasks often do not need a pattern:
 
-- `E.` finds a fixed string in a text.
-- `rplc` replaces a fixed string.
+- `E.`, from the [Strings concept][concept-strings], finds a fixed string in a text.
+- `rplc`, from the same concept, replaces a fixed string.
 - `;:` (words) splits a sentence, and `<;._1` cuts a string at a certain character, as in the [Cutting concept][concept-cutting].
 
 Patterns are the better choice if the *form* of the text is known, but not the text itself.
 
 [concept-cutting]: https://exercism.org/tracks/j/concepts/cutting
+[concept-strings]: https://exercism.org/tracks/j/concepts/strings
 [web-pcre]: https://www.pcre.org/current/doc/html/pcre2syntax.html
 [web-regex101]: https://regex101.com/
 [wiki-regex]: https://en.wikipedia.org/wiki/Regular_expression

@@ -68,8 +68,7 @@ With a name that already has a value, there is no error, but the value does not 
 A *value error* means that a name has no value.
 The name is misspelled, or was not defined before it was used.
 
-There is also `=.`, which defines a name for use inside one verb only.
-The [Amend concept][concept-amend] covers it.
+There is also `=.`, which defines a local name, for use inside one verb only.
 
 ## Arithmetic
 
@@ -200,8 +199,7 @@ Forgetting `monad define` or `{{ }}` gives no error at first:
 ```
 
 Outside a definition, `y` has no special meaning, and J accepts the line because `y` might be a verb that you define later.
-If a value error names `y`, look for a missing `{{ }}`.
-If it names `x`, the cause may also be `monad define` where you need `dyad define`.
+If a value error names `x` or `y`, look for a missing `{{ }}`.
 
 ## One symbol, two verbs
 
@@ -228,6 +226,7 @@ Using the other one is a *valence error*:
 ```
 
 The usual cause is an argument missing on the left.
+If the message says *no dyadic valence*, you probably wrote `monad define` where you need `dyad define`.
 
 ## Comments
 

@@ -26,7 +26,7 @@ The most useful are `<:` (decrement) and `>:` (increment), which subtract and ad
 6
 ```
 
-So if you forget the left argument, you get a number rather than an error.
+So if you forget the left argument of `<:` or `>:`, you get a number rather than an error.
 
 ## Combining comparisons
 

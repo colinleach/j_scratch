@@ -7,7 +7,7 @@ She loves the creative part of the game, but she does not like to think of rando
 
 Help Mary by writing some verbs that make random data for the captain's log.
 
-The results are random, so your numbers will be different from those in the examples, which are therefore not shown as J code.
+The results are random, so your numbers will be different from those in the examples.
 
 ## 1. Find a random planet
 
@@ -45,7 +45,7 @@ In the first season, the stardates are between 41000 and 42000, and they are not
 
 Define the monad `random_stardate`.
 Its argument `y` is always an empty list, and is not used.
-It returns a random fraction from 41000 up to 42000.
+It returns a random fraction from 41000 up to, but not including, 42000.
 
 ```text
    random_stardate ''

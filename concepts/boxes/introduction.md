@@ -5,7 +5,7 @@ The answer is a *box*, which holds any value as a single atom.
 
 ## Making boxes
 
-`;` (link) puts each of its arguments into a box, and joins the boxes into a list:
+`;` (link) puts its arguments into boxes, unless the one on the right is boxed already, and joins them into a list:
 
 ```j
    animals=: 'cat' ; 'horse' ; 'ox'
@@ -26,6 +26,9 @@ The answer is a *box*, which holds any value as a single atom.
 └───┘
 ```
 
+`< 'cat'` is an atom, and `, < 'cat'` is a list with one box, as in the [Lists concept][concept-lists].
+Both look the same.
+
 `;:` (words) cuts a sentence into words, and puts each word into a box:
 
 ```j
@@ -34,6 +37,8 @@ The answer is a *box*, which holds any value as a single atom.
 │the│quick│fox│
 └───┴─────┴───┘
 ```
+
+It follows J's own rules for words, so punctuation can give surprises: a period at the end of a word stays there.
 
 ## Opening boxes
 
@@ -65,7 +70,7 @@ cathorseox
 
 ## Lists of boxes
 
-The verbs for [lists][concept-lists], such as `#`, `{.`, `|.` and `,`, work on boxes too, because each box is one item.
+The verbs for [lists][concept-lists], such as `#`, `{.` and `,`, work on boxes too, because each box is one item.
 
 Take care when you join: a box can only be joined with other boxes.
 So put a string into a box first:
@@ -91,8 +96,8 @@ Again, both sides have to be boxes:
 2
 ```
 
-Without the `<`, the answer is wrong, but there is no error.
-J would look for the five letters of `'horse'` by themselves.
+Without the `<`, `e.` and `i.` give a wrong answer, but no error, since J looks for the five letters of `'horse'` by themselves.
+`=` usually gives a *length error*.
 
 [concept-lists]: https://exercism.org/tracks/j/concepts/lists
 [concept-strings]: https://exercism.org/tracks/j/concepts/strings

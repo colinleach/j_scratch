@@ -39,7 +39,8 @@ ACBD
 ```
 
 The right argument can be calculated, to sort by something other than the items themselves.
-Here is a list sorted by the distance from 20:
+Here is a list sorted by the distance from 20.
+`|` (magnitude) with one argument leaves out the sign of a number:
 
 ```j
    prices /: | prices - 20
@@ -94,7 +95,8 @@ Items that are equal stay in the order that they had, for sorting up and for sor
 ```
 
 So `\:~ list` is not made by reversing `/:~ list`.
-For numbers you cannot see the difference, but when you sort one list by another, you can:
+For numbers you cannot see the difference, but when you sort one list by another, you can.
+`|.` (reverse) puts the items of a list in the opposite order:
 
 ```j
    'abcd' \: 2 1 2 1
@@ -148,7 +150,7 @@ AaAbnn
 
 ## Tables and boxes
 
-A table is sorted by its rows, which stay together.
+A table, from the [Tables concept][concept-tables], is sorted by its rows, which stay together.
 The first column decides, and the next one is used only where the first is equal:
 
 ```j
@@ -158,7 +160,6 @@ The first column decides, and the next one is used only where the first is equal
 2 1
 ```
 
-The [Tables concept][concept-tables] introduces such tables.
 Lists of words need the [Boxes concept][concept-boxes], and are sorted by the same verbs.
 
 [concept-boxes]: https://exercism.org/tracks/j/concepts/boxes

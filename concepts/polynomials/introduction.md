@@ -38,6 +38,13 @@ The result has two boxes, which are places that can each hold a value of any sha
 The first holds the last coefficient, and the second the list of roots.
 So `6 - 5x + x²` is the same as `1 × (x - 3) × (x - 2)`.
 
+`{:` takes the last box, and `>` opens it, to get only the roots:
+
+```j
+   > {: p. poly
+3 2
+```
+
 Going back is just as easy, with the same verb:
 
 ```j
@@ -54,4 +61,4 @@ Going back is just as easy, with the same verb:
 _5 2
 ```
 
-This is `_5 + 2x`.
+This is `-5 + 2x`.

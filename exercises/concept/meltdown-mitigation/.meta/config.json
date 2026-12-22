@@ -16,5 +16,6 @@
   "forked_from": [
     "python/meltdown-mitigation"
   ],
+  "icon": "circular-buffer",
   "blurb": "Learn about comparisons by keeping a nuclear reactor in a safe state."
 }

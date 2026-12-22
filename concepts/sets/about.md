@@ -24,7 +24,7 @@ The lists keep their order, which is often useful.
 misp
 ```
 
-On a table, the items are the rows:
+On a table, from the [Tables concept][concept-tables], the items are the rows:
 
 ```j
    ~. 4 2 $ 1 2 3 4 1 2 5 6
@@ -139,6 +139,7 @@ To count how often each item occurs, instead of only removing the duplicates, se
 [concept-boxes]: https://exercism.org/tracks/j/concepts/boxes
 [concept-key]: https://exercism.org/tracks/j/concepts/key
 [concept-sorting]: https://exercism.org/tracks/j/concepts/sorting
+[concept-tables]: https://exercism.org/tracks/j/concepts/tables
 [concept-trains]: https://exercism.org/tracks/j/concepts/trains
 [ref-dict-less]: https://www.jsoftware.com/help/dictionary/d121.htm
 [ref-dict-member]: https://www.jsoftware.com/help/dictionary/dedot.htm

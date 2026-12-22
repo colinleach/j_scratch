@@ -11,7 +11,7 @@ It is called a *gerund*, after the word for forms such as "running", which are n
 
 ```j
    operations=: +`-`*
-   $ operations
+   # operations
 3
    operations
 ┌─┬─┬─┐
@@ -94,6 +94,8 @@ With agenda to stop it, a verb can call itself:
 ```
 
 `*` with one argument is `0` for zero, and `1` for a positive number.
+`1:` always returns `1`, and `<:` subtracts 1.
+Two verbs in parentheses are a hook, from the [Trains concept][concept-trains], so `(* $:@<:) y` is `y * factorial y - 1`.
 The [Recursion concept][concept-recursion] explains this in detail.
 
 ## Other uses of gerunds
@@ -120,5 +122,6 @@ The [Conditionals concept][concept-conditionals] introduces `if.`, for explicit 
 [concept-conditionals]: https://exercism.org/tracks/j/concepts/conditionals
 [concept-rank]: https://exercism.org/tracks/j/concepts/rank
 [concept-recursion]: https://exercism.org/tracks/j/concepts/recursion
+[concept-trains]: https://exercism.org/tracks/j/concepts/trains
 [ref-dict-agenda]: https://www.jsoftware.com/help/dictionary/d621.htm
 [ref-dict-tie]: https://www.jsoftware.com/help/dictionary/d610.htm

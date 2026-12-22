@@ -25,10 +25,11 @@ Usually a comparison makes the list of `0` and `1`, which is called a *mask*:
 ```
 
 The mask is the left argument, so it needs parentheses.
+Without them, you get a *length error*.
 Its length has to be the same as the length of the list.
 
 If no item is chosen, the result is an empty list.
-Its total and its tally are both 0:
+Its total is 0:
 
 ```j
    +/ (queue > 100) # queue
@@ -62,6 +63,8 @@ Here the list is on the left:
    queue i. 30
 2
 ```
+
+Take care with the order of the arguments: `7 i. queue` is not an error, but it does not search `queue`.
 
 If the value is not there, the result is the length of the list, which is one more than the last index:
 

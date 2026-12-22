@@ -85,7 +85,7 @@ If it is `1`, the left argument says what to do:
 
 | Code | Effect inside `v`                                           |
 | ---- | ----------------------------------------------------------- |
-| `_2` | stop now, and forget this step                              |
+| `_2` | stop now, and forget this step; an error at the first item  |
 | `_1` | forget this step, but go on with the next item              |
 | `0`  | finish this step, but leave its result out, and go on       |
 | `1`  | finish this step, and stop after it                         |

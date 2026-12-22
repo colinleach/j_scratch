@@ -48,7 +48,8 @@ One character in quotes is an atom, but two or more make a list:
 ```
 
 So `'a'` is not a string with one character: that is `, 'a'`.
-The [Lists concept][concept-lists] explains this difference, which causes trouble only with [`-:` (match)][ref-dict-match] and with boxes.
+The [Lists concept][concept-lists] explains this difference, which matters for [`-:` (match)][ref-dict-match] and for boxes.
+It also matters for verbs that work item by item: `'a' = 'banana'` compares `'a'` with every character, but `(, 'a') = 'banana'` is a *length error*.
 
 `''` is the empty string.
 It also matches an empty list of numbers.

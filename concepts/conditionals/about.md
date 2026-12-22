@@ -107,7 +107,7 @@ So this test does not protect the second part from the case that the first part 
 starts_with_five=: {{ if. (0 < # y) *. 5 = {. y do. 'yes' else. 'no' end. }}
 ```
 
-Here it does no harm, since `{.` of an empty list gives `0`, but with other verbs you get an error.
+Here it does no harm, since `{.` of an empty list gives a fill value (`0`, or a space for `''`), but with other verbs you get an error.
 If the second test must not run, use an `if.` inside another `if.`, or `return.` before it.
 
 ## Local and global names

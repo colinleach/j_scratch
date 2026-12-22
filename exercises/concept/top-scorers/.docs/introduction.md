@@ -7,7 +7,7 @@ Many questions are about groups: how much did each customer spend, or how often 
 
 ### Groups
 
-`/.` takes a verb on its left.
+`/.` is an adverb, so it takes a verb on its left.
 The left argument holds the *keys*, and the right argument the values that belong to them, in the same order.
 Values with the same key form a group, and the verb is used on each group.
 

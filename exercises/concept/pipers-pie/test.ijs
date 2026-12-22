@@ -132,6 +132,7 @@ test_pipers_pi_test_17=: monad define
   Description=: 'enough parts for all the digits'
   Task=: 4
 
+  NB. 1p1 is pi
   expected=. 1p1
   assert expected -: pipers_pi 60
 )

@@ -132,6 +132,7 @@ test_final_ratio_test_17=: monad define
   Description=: 'start with 1'
   Task=: 6
 
+  NB. %: is the square root
   expected=. (1 + %: 5) % 2
   assert expected -: final_ratio 1
 )
@@ -140,6 +141,7 @@ test_final_ratio_test_18=: monad define
   Description=: 'start with a large ratio'
   Task=: 6
 
+  NB. %: is the square root
   expected=. (1 + %: 5) % 2
   assert expected -: final_ratio 1000
 )

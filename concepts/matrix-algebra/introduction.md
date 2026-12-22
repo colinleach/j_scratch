@@ -20,6 +20,7 @@ For each number of the result, a row of `a` is multiplied by a column of `b`, an
 The first one is `(1 * 5) + 2 * 7`, which is `19`.
 
 The space before the `.` is necessary, since `/.` means something else.
+Without it, there is often no error, but a wrong result.
 
 It is useful to give the matrix product a name:
 
@@ -59,6 +60,7 @@ Multiplying by it changes nothing.
 ```
 
 `=/~` compares each number of a list with each number of the same list.
+This `/` is not insert: with two arguments, it makes a table of all the pairs, and the `~` uses the same list for both.
 Here, the list is `0 1 2`.
 
 ## The inverse
@@ -76,7 +78,8 @@ _1  2
 ```
 
 With two arguments, `%.` (matrix divide) solves equations.
-`y %. m` finds the list that gives `y` if `m` is multiplied by it:
+`y %. m` finds the value `z` for which `m mp z` is `y`.
+`y` can be a list or a table:
 
 ```j
    10 7 %. m
@@ -98,7 +101,9 @@ So 3 and 4 solve the two equations `(2 * p) + 1 * q` is `10` and `(1 * p) + 1 * 
 0
 ```
 
-If it is `0`, the matrix has no inverse, and `%.` raises an error.
+If it is `0`, the matrix has no inverse.
+`%.` then usually raises an error, but for some larger matrices the result is full of `_.` instead, which means "not a number".
+So check the determinant first.
 
 ## Comparing matrices
 

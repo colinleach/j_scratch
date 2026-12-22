@@ -71,6 +71,9 @@ count: 0
 ```
 
 Each object has a `count` of its own.
+`clicks` itself is only a reference to the object, which J shows as a number in a box.
+
+The name of an object cannot have an underscore in it: `show__my_clicks` would be an *ill-formed name*.
 
 A verb always needs an argument, so `''` is used if there is nothing to say.
 

@@ -23,7 +23,8 @@ In a verb with several lines, the message also gives the name of the verb.
 ## Numbers
 
 Every kind of error has a number, and `9!:8` gives the list of their names.
-Counting starts at 1, so the number is one more than the index:
+Counting starts at 1, so the number is one more than the index.
+Each name is in a box, from the [Boxes concept][concept-boxes]:
 
 ```j
    2 11 { 9!:8 ''
@@ -118,6 +119,8 @@ careful=: monad define
    careful 7
 0
 ```
+
+`careful 'a'` raises the *domain error* again, with the old message inside the new one.
 
 ## Adverse
 

@@ -30,7 +30,7 @@ It gets each of them as the word `emoji`, followed by a number of one or more di
 Define the monad `remove_emojis`.
 Its argument `y` is a message, a string.
 It returns the message without any emojis.
-Everything else stays as it is, also the spaces.
+Everything else stays as it is, including the spaces.
 
 ```j
    remove_emojis 'I love games emoji3465 a lot'

@@ -6,7 +6,7 @@ Many languages have them, with nearly the same patterns.
 In J, they come from a script in the standard library, so a solution that uses them starts with this line:
 
 ```j
-   require 'regex'
+require 'regex'
 ```
 
 The pattern is always a string on the left, and the text to search is on the right.
@@ -33,7 +33,19 @@ The pattern is always a string on the left, and the text to search is on the rig
 Some characters have a meaning in a pattern, such as `.`, `+`, `(` and `)`.
 Put a `\` in front of one of them to search for the character itself, as in `\.`.
 
-If a pattern starts with `(?i)`, there is no difference between uppercase and lowercase letters.
+If a pattern has a mistake, such as a missing `)`, the tests stop with an error, and there are no results for any task.
+So try each pattern in a J session first, where J shows the place of the mistake with a `^`:
+
+```j
+   '(+34)' rxeq '(+34)'
+|quantifier does not follow a repeatable item at offset 1
+(+34)
+ ^
+: regerror
+|   m     13!:8[12
+```
+
+If a pattern starts with `(?i)`, there is no difference between capital and small letters.
 
 ## Yes or no
 
@@ -69,6 +81,15 @@ They can have different lengths, so the result is a list of boxes:
 └──┴──┘
    # '\d+' rxall 'no numbers'
 0
+```
+
+If the pattern has a group, you still get the whole match, and not only the group:
+
+```j
+   '(ab)+' rxall 'ab abab'
+┌──┬────┐
+│ab│abab│
+└──┴────┘
 ```
 
 ## Replacing

@@ -9,6 +9,7 @@ In the examples, a line that starts with three spaces is what you type in a J se
 5
 ```
 
+A line that only gives a name to something has no answer.
 Code without the three spaces belongs in a file.
 
 ## Nouns and names
@@ -26,7 +27,7 @@ A piece of data, such as the number `5`, is called a *noun*.
 
 Take care to type the colon: `=` alone does not define a name.
 
-Names are written in lower case, with underscores between words, as in `tile_count`.
+By convention, names on this track are in lower case, with underscores between words, as in `tile_count`.
 
 ## Verbs
 
@@ -43,7 +44,8 @@ _3
 ## Right to left
 
 J has no rule that multiplication comes before addition.
-Instead, each verb takes everything on its right as its right argument:
+Instead, each verb takes everything on its right as its right argument.
+On the left, it takes only the nearest value:
 
 ```j
    2 * 3 + 4
@@ -126,6 +128,26 @@ J sees from the use of `x` that this one is a dyad:
 area=: {{ x * y }}
 ```
 
+## Local names
+
+A definition can have several lines.
+Inside it, `=.` gives a name to a value, and the name is *local*: it is forgotten when the verb has finished.
+
+```j
+framed_area=: dyad define
+  width=. x + double border
+  height=. y + double border
+  width * height
+)
+```
+
+```j
+   10 framed_area 20
+336
+```
+
+Use `=.` inside definitions, and `=:` outside them.
+
 ## Comments
 
 A comment starts with `NB.` and runs to the end of the line:
@@ -148,4 +170,5 @@ The line in the middle stops the verb with an error, and the text in quotes is t
 Replace that line with your own code.
 You do not need to know how the rest of it, `13!:8 (21)`, works.
 
-In the tests, `-:` checks that two values are the same.
+In the tests, `expected=. 40` is a local name for the right answer, `-:` checks that two values are the same, and `assert` makes the test fail if they are not.
+A failed test does not show the value that your verb returned, so call the verb in a J session to see it.

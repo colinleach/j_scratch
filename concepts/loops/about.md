@@ -50,7 +50,8 @@ On the Exercism website, the tests end with a timeout.
 
 [`for_name.`][ref-dict-for] goes through the *items* of an array.
 For a table, these are the rows.
-For a list of boxes, each item is still a box, which has to be opened with `>`:
+For a list of [boxes][concept-boxes], each item is still a box, which has to be opened with `>`.
+Here, `;` puts the names into boxes:
 
 ```j
 greet_all=: monad define
@@ -91,7 +92,7 @@ find_five=: monad define
 3
 ```
 
-This is what `y i. 5` gives as well.
+This is what `y i. 5` gives as well, with `i.` (index of) from the [Filtering concept][concept-filtering].
 
 ## The result
 
@@ -126,8 +127,12 @@ In J, you can use power, or simply the formula:
 
 The last line gives the balance for every year at once.
 
+A loop that goes through a list and changes a value at each step can also be a fold, from the [Folds concept][concept-folds].
+
+[concept-boxes]: https://exercism.org/tracks/j/concepts/boxes
 [concept-each]: https://exercism.org/tracks/j/concepts/each
 [concept-filtering]: https://exercism.org/tracks/j/concepts/filtering
+[concept-folds]: https://exercism.org/tracks/j/concepts/folds
 [concept-infixes]: https://exercism.org/tracks/j/concepts/infixes
 [concept-insert-and-scan]: https://exercism.org/tracks/j/concepts/insert-and-scan
 [concept-key]: https://exercism.org/tracks/j/concepts/key

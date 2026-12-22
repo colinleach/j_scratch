@@ -16,7 +16,7 @@ A backquote, `` ` `` (tie), between verbs makes a list of verbs, which is called
 └─┴─┴─┘
 ```
 
-J keeps the verbs in boxes, but you never have to open these.
+J draws a frame around each verb, which you can ignore.
 
 ### Choosing one
 
@@ -30,14 +30,14 @@ The result is the verb with this index, which you can use at once:
 30
 ```
 
-As with `^:`, the parentheses around `3` keep the two numbers apart.
+The parentheses around `3` keep the two numbers apart, since `0 3` would be a list.
 
 Usually the index is not a fixed number, but is calculated.
 `i.` (index of) finds the position of a character, for example:
 
 ```j
 operate=: dyad define
-  10 (+`-`*@.('asm' i. x)) y
+  10 +`-`*@.('asm' i. x) y
 )
 ```
 
@@ -57,7 +57,7 @@ It gets the same arguments as the chosen verb will get, and returns the index:
    halve=: %&2
    up=: {{ 1 + 3 * y }}
    is_odd=: 2&|
-   next=: halve`up @. is_odd
+   next=: halve`up@.is_odd
    next 6
 3
    next 7
@@ -89,11 +89,18 @@ A gerund holds only verbs, and not strings or numbers.
    small=: 'small'"_
    medium=: 'medium'"_
    large=: 'large'"_
-   size=: small`medium`large @. size_index
+   size=: small`medium`large@.size_index
    size 5
 small
    size 500
 large
+```
+
+Such a verb works with one argument or with two:
+
+```j
+   3 small 4
+small
 ```
 
 ### Everything else
