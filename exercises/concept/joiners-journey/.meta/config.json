@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "joiners-journey.ijs"
+    ],
+    "test": [
+      "test.ijs"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ijs"
+    ]
+  },
+  "forked_from": [
+    "factor/joiners-journey"
+  ],
+  "blurb": "Learn about trains by calculating the lengths of boards in a furniture workshop."
+}

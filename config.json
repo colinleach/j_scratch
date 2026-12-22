@@ -310,6 +310,18 @@
           "formatting"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "joiners-journey",
+        "name": "Joiner's Journey",
+        "uuid": "6e829e04-2473-4daf-84d2-adf199677ea4",
+        "concepts": [
+          "trains"
+        ],
+        "prerequisites": [
+          "composition"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -838,6 +850,11 @@
       "uuid": "d2f9680a-3380-467a-bc14-7f340c45afe7",
       "slug": "composition",
       "name": "Composition"
+    },
+    {
+      "uuid": "42dcde07-803f-4fd6-b610-e908bf5e8354",
+      "slug": "trains",
+      "name": "Trains"
     }
   ],
   "key_features": [

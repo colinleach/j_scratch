@@ -229,7 +229,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *High School Sweetheart* (`high-school-sweetheart`, existing story, from `julia/high-school-sweetheart`): turn two names into initials in a heart.
 - **Note**: This is the first tacit code in the syllabus, apart from primitives with adverbs.
 
-### `trains`
+### `trains` ✅
 
 - **Prerequisites**: `composition`
 - **Teaches**: The fork, as in `+/ % #`, with one argument and with two, `[` and `]`, the hook, longer trains read as nested forks, `[:` (cap), and a noun at the left of a fork.
