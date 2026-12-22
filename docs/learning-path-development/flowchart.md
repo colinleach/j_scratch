@@ -43,6 +43,7 @@ strings -->|ranges| ranges["chessboard"]
 style ranges fill:#0f0
 
 filtering -->|amend| amend["magician-in-training"]
+style amend fill:#0f0
 
 strings -->|sorting| sorting["ordering-ordeal"]
 

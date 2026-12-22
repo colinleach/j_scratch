@@ -140,6 +140,18 @@
           "strings"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "magician-in-training",
+        "name": "Magician in Training",
+        "uuid": "0203c862-1bf5-4013-aaa1-796836952d9a",
+        "concepts": [
+          "amend"
+        ],
+        "prerequisites": [
+          "filtering"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -598,6 +610,11 @@
       "uuid": "1f181410-7637-45be-bde8-226e503b72c0",
       "slug": "ranges",
       "name": "Ranges"
+    },
+    {
+      "uuid": "7197d87b-d2fc-4848-a258-7829413b0fb5",
+      "slug": "amend",
+      "name": "Amend"
     }
   ],
   "key_features": [

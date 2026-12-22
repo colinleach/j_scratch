@@ -113,7 +113,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
   `about.md` also covers `i:` (steps) and `|.` with two arguments (rotate).
 - **Concept Exercise**: *Chessboard* (`chessboard`, existing story, from `julia/chessboard`): define the ranks and files of a chessboard.
 
-### `amend`
+### `amend` ✅
 
 - **Prerequisites**: `filtering`
 - **Teaches**: `}` (amend) as in `9 (1}) list`, amending several positions at once, the original list being unchanged, `=.` for local names, and unpacking a list of arguments with `'position card'=. x`.
