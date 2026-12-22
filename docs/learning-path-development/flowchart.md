@@ -40,6 +40,7 @@ filtering -->|strings| strings["log-levels"]
 style strings fill:#0f0
 
 strings -->|ranges| ranges["chessboard"]
+style ranges fill:#0f0
 
 filtering -->|amend| amend["magician-in-training"]
 

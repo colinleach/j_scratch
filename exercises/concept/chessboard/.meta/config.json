@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "chessboard.ijs"
+    ],
+    "test": [
+      "test.ijs"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ijs"
+    ]
+  },
+  "forked_from": [
+    "julia/chessboard"
+  ],
+  "blurb": "Learn about ranges by labelling the squares of a chessboard."
+}

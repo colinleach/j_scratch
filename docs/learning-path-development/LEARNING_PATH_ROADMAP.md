@@ -106,7 +106,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: The level is found with `i.` and take or drop.
   `rplc` takes a boxed pair, which `boxes` teaches later: show it as a fixed pattern in `about.md` only.
 
-### `ranges`
+### `ranges` ✅
 
 - **Prerequisites**: `strings`
 - **Teaches**: `i.` with one argument (integers), arithmetic on the result to change its start and step, `|.` (reverse), a negative argument to `i.`, and using a range to index a string.

@@ -67,6 +67,7 @@ FEATURES = {
     "insert-and-scan": r"[/\\](?![.:])",
     "filtering": r"\b[eiI][.:]|\)\s*#(?![.:])",
     "strings": r"\btoupper\b|\btolower\b|\bd(?:lt|l|t|e)b\b|\brplc\b",
+    "ranges": r"(?:^|[-+*%=(,#]|\|\.|\.)\s*i\.|\|\.",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.

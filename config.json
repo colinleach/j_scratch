@@ -128,6 +128,18 @@
           "filtering"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "chessboard",
+        "name": "Chessboard",
+        "uuid": "ca021453-898e-47f1-9029-8a4027f50876",
+        "concepts": [
+          "ranges"
+        ],
+        "prerequisites": [
+          "strings"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -581,6 +593,11 @@
       "uuid": "ba3b9e0e-c68a-4da4-9a1c-3a38904ac610",
       "slug": "strings",
       "name": "Strings"
+    },
+    {
+      "uuid": "1f181410-7637-45be-bde8-226e503b72c0",
+      "slug": "ranges",
+      "name": "Ranges"
     }
   ],
   "key_features": [
