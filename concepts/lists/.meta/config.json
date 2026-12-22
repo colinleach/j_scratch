@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A list holds several values in order. Count its items, pick them by index, take or drop items at either end, and join lists together."
+}

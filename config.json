@@ -43,6 +43,18 @@
         ],
         "prerequisites": [],
         "status": "wip"
+      },
+      {
+        "slug": "elyses-enchantments",
+        "name": "Elyse's Enchantments",
+        "uuid": "de5b472b-aa6b-46eb-864c-f33e7b5dc7a5",
+        "concepts": [
+          "lists"
+        ],
+        "prerequisites": [
+          "basics"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -461,6 +473,11 @@
       "uuid": "4c997f32-a3b2-4e57-8757-4271448887a6",
       "slug": "basics",
       "name": "Basics"
+    },
+    {
+      "uuid": "8e2a2d9b-3034-4d6f-86c0-9cd29ccaf2bb",
+      "slug": "lists",
+      "name": "Lists"
     }
   ],
   "key_features": [

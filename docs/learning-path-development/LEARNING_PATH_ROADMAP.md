@@ -46,14 +46,15 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: The expected oven time is a noun, whose stub is a wrong placeholder value.
   Say that a J monad has nothing to do with Haskell's.
 
-### `lists`
+### `lists` ✅
 
 - **Prerequisites**: `basics`
 - **Teaches**: List literals such as `1 2 3`, an atom against a list, `#` (tally), `{` (from) with indexes that start at 0 and negative ones that count from the end, `{.` and `}.` (head and behead; take and drop), `{:` and `}:` (tail and curtail), and `,` (append).
-  `about.md` also covers `,` (ravel) for making a list of one item, and the index error.
+  Also `, 7` (ravel) for a list of one item and `''` for an empty one, which the tests use.
+  `about.md` also covers the index error, a list of indexes, and overtaking.
 - **Concept Exercise**: *Elyse's Enchantments* (`elyses-enchantments`, existing story, from `r/elyses-enchantments`): look up, add and remove cards in a stack.
 - **Note**: Exchanging a card is left out: it needs `amend`.
-  Inserting or removing at a given position is built from take, drop and append, if it is kept.
+  Removing the card at a given position is built from take, drop and append.
 
 ### `booleans`
 
