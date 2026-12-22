@@ -73,7 +73,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Currency Exchange* (`currency-exchange`, existing story, from `julia/currency-exchange`): work out exchanged values, numbers of bills and leftovers.
 - **Note**: The last Julia task, with four arguments, is split into `add_fee` and `plan_trip`, which works on two lists.
 
-### `comparison`
+### `comparison` ✅
 
 - **Prerequisites**: `booleans`, `numbers`
 - **Teaches**: `=` and `~:` (equal and not equal), `<`, `>`, `<:` and `>:`, comparison item by item giving a list of `0` and `1`, `-:` (match) for whole values, and arithmetic with the results.

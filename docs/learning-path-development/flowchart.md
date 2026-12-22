@@ -28,6 +28,7 @@ style numbers fill:#0f0
 
 booleans -->|comparison| comparison["meltdown-mitigation"]
 numbers -->|comparison| comparison["meltdown-mitigation"]
+style comparison fill:#0f0
 
 comparison -->|insert-and-scan| insert-and-scan["bird-watcher"]
 

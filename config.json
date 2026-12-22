@@ -79,6 +79,19 @@
           "lists"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "meltdown-mitigation",
+        "name": "Meltdown Mitigation",
+        "uuid": "bca1e916-9a29-4fa8-ba47-5f0ebbcffded",
+        "concepts": [
+          "comparison"
+        ],
+        "prerequisites": [
+          "booleans",
+          "numbers"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -512,6 +525,11 @@
       "uuid": "76479ae8-8852-4b6a-9ff5-ba41990dd813",
       "slug": "numbers",
       "name": "Numbers"
+    },
+    {
+      "uuid": "2744cb28-a5f8-431f-937f-491f8a5ac32e",
+      "slug": "comparison",
+      "name": "Comparison"
     }
   ],
   "key_features": [

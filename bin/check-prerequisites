@@ -63,6 +63,7 @@ FEATURES = {
     "lists": r"(?<!\{)\{(?!\{)|(?<!\})\}(?!\})|[,#](?![.:])",
     "booleans": r"[*+-]\.(?![.:])",
     "numbers": r"%(?![.:])|\^(?![.:])|\|(?![.:])|[<>]\.",
+    "comparison": r"(?<![=~])=(?![.:])|~:|-:|[<>](?![.])",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.

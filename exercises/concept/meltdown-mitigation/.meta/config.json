@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "meltdown-mitigation.ijs"
+    ],
+    "test": [
+      "test.ijs"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ijs"
+    ]
+  },
+  "forked_from": [
+    "python/meltdown-mitigation"
+  ],
+  "blurb": "Learn about comparisons by keeping a nuclear reactor in a safe state."
+}
