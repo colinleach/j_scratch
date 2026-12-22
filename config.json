@@ -346,6 +346,18 @@
           "composition"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "calculator-conundrum",
+        "name": "Calculator Conundrum",
+        "uuid": "3d1dbec3-d28e-4945-91b4-69db542a3f4a",
+        "concepts": [
+          "agenda"
+        ],
+        "prerequisites": [
+          "composition"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -889,6 +901,11 @@
       "uuid": "95e3c819-f269-42c5-b0f0-b54bea72e849",
       "slug": "power",
       "name": "Power"
+    },
+    {
+      "uuid": "07281413-3af5-4149-b659-b91c9d7189ca",
+      "slug": "agenda",
+      "name": "Agenda"
     }
   ],
   "key_features": [

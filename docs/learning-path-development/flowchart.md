@@ -96,6 +96,7 @@ composition -->|power| power["lucas-numbers"]
 style power fill:#0f0
 
 composition -->|agenda| agenda["calculator-conundrum"]
+style agenda fill:#0f0
 
 composition -->|modifiers| modifiers["coordinate-transformation"]
 

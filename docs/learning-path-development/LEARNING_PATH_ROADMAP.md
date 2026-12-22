@@ -254,7 +254,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Lucas Numbers* (`lucas-numbers`, existing story, from `elixir/lucas-numbers`): generate a sequence like the Fibonacci numbers.
 - **Note**: Checking for bad arguments belongs to `errors`, so replace that task with one that uses `^:_` or a list of counts.
 
-### `agenda`
+### `agenda` ✅
 
 - **Prerequisites**: `composition`
 - **Teaches**: A gerund, made with `` ` ``, as a list of verbs, `@.` (agenda) for choosing one, an index calculated with a comparison or with `i.`, constant verbs such as `0:` and `'text'"_`, and a last case for everything else.

@@ -72,7 +72,7 @@ FEATURES = {
     "sorting": r"[/\\]:",
     "tables": r"\$(?![.:])|\|:|,[.:]",
     "outer-product": r"\w\s*[-+*%=<>~]+[.:]?/(?![.:/\\])",
-    "rank": r"\"(?![.:])",
+    "rank": r"\"(?![.:_])",
     "infixes": r"(?:\d|\bx\)?)\s+[^\s\\]+\\(?![.:])",
     "characters": r"\ba\.(?![.:])|\bu:",
     "formatting": r"\"[.:]",
@@ -84,6 +84,7 @@ FEATURES = {
     "trains": r"\[:|[\[\]](?![.:\\])",
     "under": r"&\.(?!>)|\^:\s*_1|:\.",
     "power": r"\^:(?!\s*_1)",
+    "agenda": r"@\.|`",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.
