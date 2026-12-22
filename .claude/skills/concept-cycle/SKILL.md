@@ -1,6 +1,6 @@
 ---
 name: concept-cycle
-description: Do the next concept in the J syllabus end to end without stopping between steps - write the concept's docs and its concept exercise, review both, apply every finding - then stop for the user to commit. Use when asked to do the next concept, run the cycle, or do a concept end to end.
+description: Do the next concept in the J syllabus end to end without stopping between steps - write the concept's docs and its concept exercise, review both, apply every finding, commit and push - then stop and report. Use when asked to do the next concept, run the cycle, or do a concept end to end.
 ---
 
 # Concept cycle
@@ -14,7 +14,7 @@ Each cycle writes one concept, its docs and its exercise together, so that what 
 ## Before starting
 
 1. Run `git status`.
-   If the working tree has uncommitted changes from an earlier cycle, stop: the user commits each cycle before the next one starts.
+   If the working tree has uncommitted changes from an earlier cycle, stop: each cycle is committed before the next one starts.
    Untracked files the user is working on, outside `concepts/`, `exercises/` and `config.json`, can be left alone.
 2. Find the concept to do.
    If the roadmap does not exist yet, stop: run `syllabus-design` with the user first.
@@ -62,14 +62,19 @@ Stop, report what has been done so far, and ask the user, if:
 ## Finish
 
 1. Run the `flowchart` skill, to regenerate `docs/learning-path-development/flowchart.md` from the roadmap.
-2. Update the progress note in memory: the exercise is written, reviewed and findings applied, uncommitted; and the next concept in the roadmap.
-3. Write one report with these sections:
+2. Update the progress note in memory: the exercise is written, reviewed, findings applied, committed and pushed; and the next concept in the roadmap.
+3. Commit and push, without waiting for the user, if every check passed and nothing under **When to stop early** applies.
+   - Look at `git status` and `git diff` first, and stage only this cycle's files, by name.
+     Leave out, and mention in the report, any change that this cycle did not make.
+   - Use one commit for the cycle, with a message such as "Add the lists concept and elyses-enchantments".
+   - Push to `origin master`, never with force.
+     If the push is rejected, stop and tell the user.
+4. Write one report with these sections:
    - **Concept**: what the docs cover, and anything that depends on the J version or the test runner.
    - **Exercise**: the tasks, the source it was adapted from, and what changed from the source.
    - **Review findings applied**: the findings in one line each, with their severity.
    - **Decisions made for you**: every choice taken without asking, with how to reverse it.
    - **Checks**: each check that ran and its result, and any that could not run, with the J wiki links for the user to click.
-   - **Files changed**: all uncommitted, for the user to review.
-4. Stop.
-   Do not commit or push unless asked: the user usually reviews and commits in GitKraken, then starts the next cycle.
-   If the user asked for a loop, commit and push each cycle, and go straight on to the next concept until one of the reasons under **When to stop early** applies.
+   - **Files changed**: with the commit, and whether it was pushed.
+5. Stop: the user starts the next cycle.
+   If the user asked for a loop, go straight on to the next concept until one of the reasons under **When to stop early** applies.

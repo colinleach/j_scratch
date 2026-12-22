@@ -6,7 +6,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 A private hard fork of the Exercism J track, used for experimentation, mainly to develop a concept syllabus: the track has practice exercises only, and upstream has no concepts or concept exercises.
 Work goes directly on `master`; there is no PR workflow here, and no `.github/` (so no CI runs on push).
-The user reviews and commits: leave changes uncommitted unless asked, and push only when asked.
+At the end of a `concept-cycle`, commit and push without asking (the user's decision, 2026-12-22).
+Leave any other changes uncommitted unless asked, and push them only when asked.
 
 Related directories:
 
