@@ -518,6 +518,18 @@
           "boxes"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "booking-up-for-beauty",
+        "name": "Booking up for Beauty",
+        "uuid": "c5c3c6c7-1fa2-4bb8-ba18-5d7b527c9f19",
+        "concepts": [
+          "dates-times"
+        ],
+        "prerequisites": [
+          "formatting"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1131,6 +1143,11 @@
       "uuid": "1e1b7166-356d-4beb-9775-7346c94725a1",
       "slug": "regular-expressions",
       "name": "Regular Expressions"
+    },
+    {
+      "uuid": "f1d35d69-c676-4f5c-93bb-040cec1aa00d",
+      "slug": "dates-times",
+      "name": "Dates and Times"
     }
   ],
   "key_features": [

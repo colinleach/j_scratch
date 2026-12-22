@@ -97,6 +97,7 @@ FEATURES = {
     "matrix-algebra": r"\s\.\s|%\.",
     "randomness": r"\?",
     "regular-expressions": r"\brx[a-z]+\b",
+    "dates-times": r"\btodayno\b|\btodate\b|\bgetdate\b|\bweekday\b|6!:0",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.

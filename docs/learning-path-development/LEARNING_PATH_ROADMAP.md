@@ -368,7 +368,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Regular Chatbot* (`regular-chatbot`, existing story, from `julia/regular-chatbot`): check commands and phone numbers, and extract names and links.
 - **Note**: Emojis take several bytes, so check that the task on them works as described.
 
-### `dates-times`
+### `dates-times` ✅
 
 - **Prerequisites**: `formatting`
 - **Teaches**: `require 'dates'`, a date as a list of numbers, `todayno` and `todate`, `getdate`, `weekday`, date arithmetic with day numbers, and `6!:0` for the current time.

@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "booking-up-for-beauty.ijs"
+    ],
+    "test": [
+      "test.ijs"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ijs"
+    ]
+  },
+  "forked_from": [
+    "julia/booking-up-for-beauty"
+  ],
+  "blurb": "Learn about dates and times by managing the appointments of a beauty salon."
+}

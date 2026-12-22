@@ -142,4 +142,5 @@ boxes -->|regular-expressions| regular-expressions["regular-chatbot"]
 style regular-expressions fill:#0f0
 
 formatting -->|dates-times| dates-times["booking-up-for-beauty"]
+style dates-times fill:#0f0
 ```
