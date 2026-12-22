@@ -30,7 +30,8 @@ Under `concepts/<slug>/`:
   It can start as a stub with only a `# Introduction` heading.
   Fill it in when the concept exercise is written, since the exercise's `.docs/introduction.md` is generated from it.
 - `links.json`: an array of `{"url": ..., "description": ...}` objects.
-- `.meta/config.json`: `blurb` (at most 350 characters), `authors` (GitHub usernames) and `contributors` (may be empty).
+- `.meta/config.json`: `authors` (GitHub usernames), `contributors` (may be empty) and `blurb` (at most 350 characters), in that order.
+  `bin/configlet fmt` does not check concept configs, so nothing else will show a wrong order.
 
 Then add an entry to `concepts[]` in the top-level `config.json`:
 

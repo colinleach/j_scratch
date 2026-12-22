@@ -37,7 +37,7 @@ Choices to make while writing one exercise are in that concept's **Note**.
 
 A ✅ marks a concept whose docs and exercise both exist, or whose docs exist for a docs-only concept.
 
-### `basics`
+### `basics` ✅
 
 - **Prerequisites**: None
 - **Teaches**: Naming values with `=:`, `+`, `-` and `*`, evaluation from right to left without precedence, nouns and verbs, defining a verb with `monad define` or `dyad define` ended by `)`, `{{ }}` as the short form, `y` and `x`, a monad as a verb with one argument and a dyad as a verb with two, `NB.` comments, and `snake_case` names.

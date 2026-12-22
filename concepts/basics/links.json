@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://www.jsoftware.com/help/learning/01.htm",
+    "description": "Basics, the first chapter of Learning J"
+  },
+  {
+    "url": "https://www.jsoftware.com/help/learning/04.htm",
+    "description": "Scripts and Explicit Functions, in Learning J"
+  },
+  {
+    "url": "https://www.jsoftware.com/help/primer/contents.htm",
+    "description": "The J Primer, a tour of the language in very small steps"
+  },
+  {
+    "url": "https://www.jsoftware.com/help/jforc/culture_shock.htm",
+    "description": "Culture Shock, in J for C Programmers"
+  },
+  {
+    "url": "https://code.jsoftware.com/wiki/NuVoc",
+    "description": "NuVoc, the reference for every primitive"
+  },
+  {
+    "url": "https://www.hillelwayne.com/post/j-notation/",
+    "description": "J Notation as a Tool of Thought, an article by Hillel Wayne"
+  }
+]

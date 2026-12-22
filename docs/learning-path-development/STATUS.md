@@ -9,8 +9,8 @@ It was started on 2026-12-22.
 - The fork has its `CLAUDE.md`, skills and helper scripts in `bin/`, adapted from the OCaml fork.
 - `LEARNING_PATH_ROADMAP.md` plans 43 concepts: 41 with an exercise, and 2 that are docs only.
   `flowchart.md` is generated from it.
-- No concept or concept exercise is written yet.
-  The next step is the `concept-cycle` skill, starting with `basics`.
+- `basics`, with the exercise `lasagna`, is written; the ✅ marks in the roadmap show what is done.
+  The next step is the `concept-cycle` skill, once for each concept.
 - All 51 practice exercises pass in the test runner's image, with `bin/test-all-exercises`, as of 2026-12-22.
 
 ## Decisions
