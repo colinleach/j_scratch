@@ -360,7 +360,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Captain's Log* (`captains-log`, existing story, from `julia/captains-log`): generate random planets, registry numbers and stardates.
 - **Note**: Each new J session starts from the same seed, so `?` gives the same numbers in every run: the tests must not depend on them, and `about.md` should explain it.
 
-### `regular-expressions`
+### `regular-expressions` ✅
 
 - **Prerequisites**: `boxes`
 - **Teaches**: `require 'regex'`, `rxeq`, `rxin`, `rxfirst`, `rxall` and `rxrplc`, the common syntax of patterns, and a list of boxes as the result.

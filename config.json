@@ -506,6 +506,18 @@
           "formatting"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "regular-chatbot",
+        "name": "Regular Chatbot",
+        "uuid": "6b8a564e-1817-4fe9-b919-272618333d07",
+        "concepts": [
+          "regular-expressions"
+        ],
+        "prerequisites": [
+          "boxes"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1114,6 +1126,11 @@
       "uuid": "78715043-559f-4b93-a14a-44c0805d02e8",
       "slug": "randomness",
       "name": "Randomness"
+    },
+    {
+      "uuid": "1e1b7166-356d-4beb-9775-7346c94725a1",
+      "slug": "regular-expressions",
+      "name": "Regular Expressions"
     }
   ],
   "key_features": [

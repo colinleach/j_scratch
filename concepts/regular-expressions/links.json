@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://www.pcre.org/current/doc/html/pcre2syntax.html",
+    "description": "The syntax of patterns, in the PCRE documentation"
+  },
+  {
+    "url": "https://regex101.com/",
+    "description": "regex101, which explains and tests patterns"
+  },
+  {
+    "url": "https://www.regular-expressions.info/",
+    "description": "A tutorial about regular expressions"
+  }
+]

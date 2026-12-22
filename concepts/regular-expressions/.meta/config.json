@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Search strings for a pattern, and replace what matches, with the verbs of the regex script."
+}
