@@ -1148,6 +1148,11 @@
       "uuid": "f1d35d69-c676-4f5c-93bb-040cec1aa00d",
       "slug": "dates-times",
       "name": "Dates and Times"
+    },
+    {
+      "uuid": "2b251d89-bc26-4963-9e03-a4448aebc187",
+      "slug": "polynomials",
+      "name": "Polynomials"
     }
   ],
   "key_features": [

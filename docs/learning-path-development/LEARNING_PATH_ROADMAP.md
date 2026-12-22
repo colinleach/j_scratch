@@ -376,7 +376,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Booking up for Beauty* (`booking-up-for-beauty`, existing story, from `julia/booking-up-for-beauty`): parse, check and describe appointments.
 - **Note**: `types/datetime` is not in the test runner's image: use only the standard `dates` script.
 
-### `polynomials`
+### `polynomials` ✅
 
 - **Prerequisites**: `numbers`
 - **Teaches**: `p.` for evaluating a polynomial from its coefficients and for finding its roots, the boxed form with a multiplier and roots, and `p..` for its derivative.
