@@ -92,6 +92,7 @@ FEATURES = {
     "errors": r"13!:|\btry\.|\bassert\b",
     "objects": r"\bcoclass\b|\bconew\b|\w__\w",
     "rational-numbers": r"\bx:|\b\d+r\d+\b|\b\d+x\b",
+    "complex-numbers": r"\bj\.|\br\.|\d\s*o\.",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.
@@ -100,6 +101,7 @@ ALLOWED = {
     ("coordinate-transformation", "ranges"): "the instructions explain `|.` (reverse)",
     ("interest-is-interesting", "ranges"): "the introduction of `loops` explains `i.` with one argument",
     ("interest-is-interesting", "filtering"): "the introduction of `loops` explains `i.` with one argument, which looks like `i.` (index of)",
+    ("tracking-turntable", "booleans"): "the introduction of `complex-numbers` explains `+.` with one argument",
 }
 
 

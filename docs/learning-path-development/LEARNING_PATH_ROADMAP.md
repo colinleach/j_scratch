@@ -331,7 +331,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
   `about.md` also covers `2 x:` for the numerator and denominator, `!` and `^` with exact numbers, and their cost.
 - **Concept Exercise**: *Problematic Probabilities* (`problematic-probabilities`, existing story, from `julia/problematic-probabilities`): compare exact and inexact probabilities.
 
-### `complex-numbers`
+### `complex-numbers` ✅
 
 - **Prerequisites**: `numbers`
 - **Teaches**: Literals such as `3j4`, arithmetic, `+.` (real and imaginary parts) and `*.` (length and angle) with one argument, `|` (magnitude), `+` (conjugate), `j.` for making one from parts, and `r.` for one from an angle.

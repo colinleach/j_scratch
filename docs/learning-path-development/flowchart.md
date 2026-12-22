@@ -127,6 +127,7 @@ insert-and-scan -->|rational-numbers| rational-numbers["problematic-probabilitie
 style rational-numbers fill:#0f0
 
 numbers -->|complex-numbers| complex-numbers["tracking-turntable"]
+style complex-numbers fill:#0f0
 
 comparison -->|bitwise-operations| bitwise-operations["secrets"]
 

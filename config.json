@@ -458,6 +458,18 @@
           "insert-and-scan"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "tracking-turntable",
+        "name": "Tracking Turntable",
+        "uuid": "2ac237df-572e-44c9-9c10-23ea1e2bf7a0",
+        "concepts": [
+          "complex-numbers"
+        ],
+        "prerequisites": [
+          "numbers"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1046,6 +1058,11 @@
       "uuid": "aee21023-3133-442b-97e3-d064bd6d2a71",
       "slug": "rational-numbers",
       "name": "Rational Numbers"
+    },
+    {
+      "uuid": "9a2aecf6-679c-4a75-9b32-78afa195911a",
+      "slug": "complex-numbers",
+      "name": "Complex Numbers"
     }
   ],
   "key_features": [
